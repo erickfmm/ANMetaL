@@ -1,0 +1,20 @@
+{
+  "id": "bat",
+  "version": "2.0.0",
+  "category": "metaheuristic",
+  "subcategory": "swarm-intelligence",
+  "domain": "real",
+  "shortName": "Bat",
+  "name": {
+    "en": "Bat Algorithm",
+    "es": "Algoritmo del Murciélago"
+  },
+  "description": {
+    "en": "Nature-inspired metaheuristic based on the echolocation behavior of microbats using frequency tuning, loudness, and pulse emission rates.",
+    "es": "Metaheurística bioinspirada basada en la ecolocalización de los micromurciélagos mediante ajuste de frecuencia, intensidad sonora y tasa de emisión de pulsos."
+  },
+  "author": "Erick Merino",
+  "tags": ["population", "real", "swarm", "continuous", "nature-inspired"],
+  "supportsYielded": true,
+  "hasLeap": false
+}

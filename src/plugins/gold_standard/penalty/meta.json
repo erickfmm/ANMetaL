@@ -1,0 +1,21 @@
+{
+  "id": "penalty",
+  "version": "2.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-nd",
+  "domain": "real",
+  "shortName": "Penalty",
+  "name": {
+    "en": "Generalized Penalized Function (N-D)",
+    "es": "Función Penalizada Generalizada (N-D)"
+  },
+  "description": {
+    "en": "N-dimensional multimodal benchmark function on [-50, 50]^n with boundary penalty terms outside [-10, 10].",
+    "es": "Función benchmark multimodal N-dimensional en [-50, 50]^n con términos de penalización fuera de [-10, 10]."
+  },
+  "tags": ["gold-standard", "benchmark", "nonlinear", "nd", "real", "minimization"],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": 0.0,
+  "defaultLimits": { "min": -50, "max": 50 }
+}

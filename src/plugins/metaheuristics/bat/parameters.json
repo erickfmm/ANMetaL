@@ -1,0 +1,107 @@
+{
+  "parameters": [
+    {
+      "name": "iterations",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Iterations", "es": "Iteraciones" },
+      "description": {
+        "en": "Maximum number of iterations to execute.",
+        "es": "Número máximo de iteraciones a ejecutar."
+      }
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "default": 50,
+      "min": 2,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Population", "es": "Población" },
+      "description": {
+        "en": "Number of bats in the population.",
+        "es": "Número de murciélagos en la población."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 0,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Seed", "es": "Semilla" },
+      "description": {
+        "en": "Pseudo-random number generator seed for reproducible runs.",
+        "es": "Semilla del generador de números pseudoaleatorios para ejecuciones reproducibles."
+      }
+    },
+    {
+      "name": "verbose",
+      "type": "boolean",
+      "default": false,
+      "group": "common",
+      "label": { "en": "Verbose", "es": "Detallado" },
+      "description": {
+        "en": "Log iteration progress to the console when enabled.",
+        "es": "Registra el progreso de cada iteración en la consola cuando está habilitado."
+      }
+    },
+    {
+      "name": "fmin",
+      "type": "float",
+      "default": 0,
+      "min": 0,
+      "step": 0.05,
+      "group": "algorithm",
+      "label": { "en": "Min Frequency (fmin)", "es": "Frecuencia Mínima (fmin)" },
+      "description": {
+        "en": "Minimum acoustic frequency used to update bat velocity.",
+        "es": "Frecuencia acústica mínima utilizada para actualizar la velocidad de los murciélagos."
+      }
+    },
+    {
+      "name": "fmax",
+      "type": "float",
+      "default": 2,
+      "min": 0.01,
+      "step": 0.05,
+      "group": "algorithm",
+      "label": { "en": "Max Frequency (fmax)", "es": "Frecuencia Máxima (fmax)" },
+      "description": {
+        "en": "Maximum acoustic frequency used to update bat velocity.",
+        "es": "Frecuencia acústica máxima utilizada para actualizar la velocidad de los murciélagos."
+      }
+    },
+    {
+      "name": "A",
+      "type": "float",
+      "default": 0.5,
+      "min": 0,
+      "max": 2,
+      "step": 0.05,
+      "group": "algorithm",
+      "label": { "en": "Loudness (A)", "es": "Intensidad Sonora (A)" },
+      "description": {
+        "en": "Initial loudness controlling solution acceptance probability and local random walk scale.",
+        "es": "Intensidad sonora inicial que controla la probabilidad de aceptación de soluciones y la escala de búsqueda local."
+      }
+    },
+    {
+      "name": "r0",
+      "type": "float",
+      "default": 0.5,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "group": "algorithm",
+      "label": { "en": "Pulse Emission Rate (r0)", "es": "Tasa de Emisión de Pulsos (r0)" },
+      "description": {
+        "en": "Initial pulse rate balancing global exploration and local random walk exploitation.",
+        "es": "Tasa inicial de pulsos que equilibra la exploración global y la explotación mediante caminata aleatoria local."
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "f15n",
+  "version": "2.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-nd",
+  "domain": "real",
+  "shortName": "F15n",
+  "name": {
+    "en": "F15n Function (N-D)",
+    "es": "Función F15n (N-D)"
+  },
+  "description": {
+    "en": "N-dimensional Levy-style multimodal benchmark function on [-10, 10]^n with global minimum 0 at x = (1, ..., 1).",
+    "es": "Función benchmark multimodal tipo Levy N-dimensional en [-10, 10]^n con mínimo global 0 en x = (1, ..., 1)."
+  },
+  "tags": ["gold-standard", "benchmark", "nonlinear", "nd", "real", "minimization"],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": 0.0,
+  "defaultLimits": { "min": -10, "max": 10 }
+}

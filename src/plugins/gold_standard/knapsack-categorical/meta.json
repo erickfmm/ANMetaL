@@ -1,0 +1,20 @@
+{
+  "id": "knapsack-categorical",
+  "version": "2.0.0",
+  "category": "gold_standard",
+  "subcategory": "nphard-categorical",
+  "domain": "categorical",
+  "shortName": "Knapsack",
+  "name": {
+    "en": "0/1 Knapsack Problem (Categorical)",
+    "es": "Problema de la Mochila 0/1 (Categórico)"
+  },
+  "description": {
+    "en": "NP-hard combinatorial maximization problem selecting items ('is'/'not') to maximize total value within a weight/cost capacity limit.",
+    "es": "Problema combinatorio NP-duro de maximización que selecciona elementos ('is'/'not') para maximizar el valor total dentro de un límite de capacidad de costo/peso."
+  },
+  "tags": ["gold-standard", "np-hard", "categorical", "combinatorial", "maximization"],
+  "dimensions": "n",
+  "optimizationType": "max",
+  "theoreticalOptimum": null
+}

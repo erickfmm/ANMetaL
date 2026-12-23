@@ -1,0 +1,20 @@
+{
+  "id": "blackhole",
+  "version": "2.0.0",
+  "category": "metaheuristic",
+  "subcategory": "physics-inspired",
+  "domain": "real",
+  "shortName": "BlackHole",
+  "name": {
+    "en": "Black Hole Algorithm",
+    "es": "Algoritmo del Agujero Negro"
+  },
+  "description": {
+    "en": "Parameter-free astrophysics-inspired metaheuristic where candidate stars gravitate toward the best solution (black hole) and respawn upon crossing its event horizon.",
+    "es": "Metaheurística sin parámetros inspirada en la astrofísica donde las estrellas candidatas gravitan hacia la mejor solución (agujero negro) y reaparecen al cruzar su horizonte de sucesos."
+  },
+  "author": "Erick Merino",
+  "tags": ["population", "real", "physics-inspired", "continuous"],
+  "supportsYielded": true,
+  "hasLeap": false
+}

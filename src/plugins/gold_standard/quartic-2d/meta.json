@@ -1,0 +1,21 @@
+{
+  "id": "quartic-2d",
+  "version": "2.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-2d",
+  "domain": "real",
+  "shortName": "Quartic 2D",
+  "name": {
+    "en": "Quartic 2D Function",
+    "es": "Función Cuártica 2D"
+  },
+  "description": {
+    "en": "Two-dimensional quartic polynomial benchmark function on [-10, 10]^2 with theoretical minimum -0.35239.",
+    "es": "Función benchmark polinomial cuártica bidimensional en [-10, 10]^2 con mínimo teórico -0.35239."
+  },
+  "tags": ["gold-standard", "benchmark", "nonlinear", "2d", "real", "minimization"],
+  "dimensions": 2,
+  "optimizationType": "min",
+  "theoreticalOptimum": -0.35239,
+  "defaultLimits": { "min": [-10, -10], "max": [10, 10] }
+}

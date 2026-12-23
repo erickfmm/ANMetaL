@@ -1,0 +1,21 @@
+{
+  "id": "quartic",
+  "version": "2.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-nd",
+  "domain": "real",
+  "shortName": "Quartic",
+  "name": {
+    "en": "Quartic Function (N-D)",
+    "es": "Función Cuártica (N-D)"
+  },
+  "description": {
+    "en": "N-dimensional quartic benchmark function on [-1.28, 1.28]^n summing weighted fourth powers with deterministic offset terms.",
+    "es": "Función benchmark cuártica N-dimensional en [-1.28, 1.28]^n que suma cuartas potencias ponderadas con términos de desplazamiento deterministas."
+  },
+  "tags": ["gold-standard", "benchmark", "nonlinear", "nd", "real", "minimization"],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": 0.0,
+  "defaultLimits": { "min": -1.28, "max": 1.28 }
+}

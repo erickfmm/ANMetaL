@@ -1,0 +1,20 @@
+{
+  "id": "aco",
+  "version": "2.0.0",
+  "category": "metaheuristic",
+  "subcategory": "swarm-intelligence",
+  "domain": "real",
+  "shortName": "ACO",
+  "name": {
+    "en": "Ant Colony Optimization (ACO)",
+    "es": "Optimización por Colonia de Hormigas (ACO)"
+  },
+  "description": {
+    "en": "Probabilistic metaheuristic inspired by pheromone trail laying and following behavior of ants adapted for continuous domains.",
+    "es": "Metaheurística probabilística inspirada en el depósito y seguimiento de rastros de feromonas de las hormigas adaptada a dominios continuos."
+  },
+  "author": "Erick Merino",
+  "tags": ["population", "real", "swarm", "continuous"],
+  "supportsYielded": true,
+  "hasLeap": false
+}

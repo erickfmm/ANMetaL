@@ -1,0 +1,20 @@
+{
+  "id": "pso-with-leap",
+  "version": "2.0.0",
+  "category": "metaheuristic",
+  "subcategory": "swarm-intelligence",
+  "domain": "real",
+  "shortName": "PSOWL",
+  "name": {
+    "en": "Particle Swarm Optimization with Leap (PSOWL)",
+    "es": "Optimización por Enjambre de Partículas con Salto (PSOWL)"
+  },
+  "description": {
+    "en": "PSO variant that detects fitness stagnation and randomly relocates a fraction of particles to escape local optima.",
+    "es": "Variante de PSO que detecta el estancamiento del fitness y reubica aleatoriamente una fracción de las partículas para escapar de óptimos locales."
+  },
+  "author": "Erick Merino",
+  "tags": ["population", "real", "swarm", "continuous", "leap"],
+  "supportsYielded": true,
+  "hasLeap": true
+}

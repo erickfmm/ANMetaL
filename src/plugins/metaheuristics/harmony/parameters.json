@@ -1,0 +1,95 @@
+{
+  "parameters": [
+    {
+      "name": "iterations",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Iterations", "es": "Iteraciones" },
+      "description": {
+        "en": "Maximum number of improvisations to perform.",
+        "es": "Número máximo de improvisaciones a realizar."
+      }
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "default": 30,
+      "min": 2,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Harmony Memory Size", "es": "Tamaño de Memoria Armónica" },
+      "description": {
+        "en": "Number of solution vectors stored in the harmony memory.",
+        "es": "Número de vectores de solución almacenados en la memoria armónica."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 0,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Seed", "es": "Semilla" },
+      "description": {
+        "en": "Pseudo-random number generator seed for reproducible runs.",
+        "es": "Semilla del generador de números pseudoaleatorios para ejecuciones reproducibles."
+      }
+    },
+    {
+      "name": "verbose",
+      "type": "boolean",
+      "default": false,
+      "group": "common",
+      "label": { "en": "Verbose", "es": "Detallado" },
+      "description": {
+        "en": "Log iteration progress to the console when enabled.",
+        "es": "Registra el progreso de cada iteración en la consola cuando está habilitado."
+      }
+    },
+    {
+      "name": "hmcr",
+      "type": "float",
+      "default": 0.9,
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": { "en": "Memory Consideration Rate (HMCR)", "es": "Tasa de Consideración de Memoria (HMCR)" },
+      "description": {
+        "en": "Probability of choosing a variable value from existing harmony memory instead of randomly.",
+        "es": "Probabilidad de elegir el valor de una variable de la memoria armónica existente en lugar de aleatoriamente."
+      }
+    },
+    {
+      "name": "par",
+      "type": "float",
+      "default": 0.3,
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": { "en": "Pitch Adjusting Rate (PAR)", "es": "Tasa de Ajuste de Tono (PAR)" },
+      "description": {
+        "en": "Probability of fine-tuning a value selected from harmony memory.",
+        "es": "Probabilidad de ajustar finamente un valor seleccionado de la memoria armónica."
+      }
+    },
+    {
+      "name": "bw",
+      "type": "float",
+      "default": 0.2,
+      "min": 0,
+      "max": 5,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": { "en": "Bandwidth (bw)", "es": "Ancho de Banda (bw)" },
+      "description": {
+        "en": "Maximum step magnitude applied during pitch adjustment.",
+        "es": "Magnitud máxima del paso aplicada durante el ajuste de tono."
+      }
+    }
+  ]
+}

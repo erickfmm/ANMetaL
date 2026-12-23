@@ -1,0 +1,84 @@
+{
+  "parameters": [
+    {
+      "name": "iterations",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Iterations", "es": "Iteraciones" },
+      "description": {
+        "en": "Maximum number of optimization iterations to execute.",
+        "es": "Número máximo de iteraciones de optimización a ejecutar."
+      }
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "default": 30,
+      "min": 2,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Population", "es": "Población" },
+      "description": {
+        "en": "Number of particles in the swarm.",
+        "es": "Número de partículas en el enjambre."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 42,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Seed", "es": "Semilla" },
+      "description": {
+        "en": "Pseudo-random number generator seed for reproducible runs.",
+        "es": "Semilla del generador de números pseudoaleatorios para ejecuciones reproducibles."
+      }
+    },
+    {
+      "name": "omega",
+      "type": "float",
+      "default": 0.5,
+      "min": 0,
+      "max": 2,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": { "en": "Inertia Weight (Omega)", "es": "Peso de Inercia (Omega)" },
+      "description": {
+        "en": "Controls how much of each particle's previous velocity is preserved.",
+        "es": "Controla qué proporción de la velocidad previa de cada partícula se conserva."
+      }
+    },
+    {
+      "name": "phiP",
+      "type": "float",
+      "default": 1,
+      "min": 0,
+      "max": 4,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": { "en": "Cognitive Coefficient (Phi P)", "es": "Coeficiente Cognitivo (Phi P)" },
+      "description": {
+        "en": "Attraction weight toward each particle's own personal best position.",
+        "es": "Peso de atracción hacia la mejor posición personal de cada partícula."
+      }
+    },
+    {
+      "name": "phiG",
+      "type": "float",
+      "default": 1,
+      "min": 0,
+      "max": 4,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": { "en": "Social Coefficient (Phi G)", "es": "Coeficiente Social (Phi G)" },
+      "description": {
+        "en": "Attraction weight toward the global best position found by the swarm.",
+        "es": "Peso de atracción hacia la mejor posición global encontrada por el enjambre."
+      }
+    }
+  ]
+}

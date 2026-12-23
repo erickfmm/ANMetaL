@@ -1,0 +1,20 @@
+{
+  "id": "firefly",
+  "version": "2.0.0",
+  "category": "metaheuristic",
+  "subcategory": "swarm-intelligence",
+  "domain": "real",
+  "shortName": "Firefly",
+  "name": {
+    "en": "Firefly Algorithm",
+    "es": "Algoritmo de Luciérnagas"
+  },
+  "description": {
+    "en": "Swarm intelligence algorithm inspired by the flashing attraction behavior of fireflies, where brightness corresponds to objective quality.",
+    "es": "Algoritmo de inteligencia de enjambre inspirado en la atracción bioluminiscente de las luciérnagas, donde el brillo corresponde a la calidad del objetivo."
+  },
+  "author": "Erick Merino",
+  "tags": ["population", "real", "swarm", "continuous", "nature-inspired"],
+  "supportsYielded": true,
+  "hasLeap": false
+}

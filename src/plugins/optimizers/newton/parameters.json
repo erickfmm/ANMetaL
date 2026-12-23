@@ -1,0 +1,64 @@
+{
+  "parameters": [
+    {
+      "name": "func",
+      "type": "function",
+      "required": true,
+      "group": "problem",
+      "label": { "en": "Objective Function (f)", "es": "Función Objetivo (f)" },
+      "description": {
+        "en": "Callable function (x) => f(x) whose root is to be found.",
+        "es": "Función invocable (x) => f(x) cuya raíz se desea encontrar."
+      }
+    },
+    {
+      "name": "derivativeFunc",
+      "type": "function",
+      "required": true,
+      "group": "problem",
+      "label": { "en": "Derivative Function (f')", "es": "Función Derivada (f')" },
+      "description": {
+        "en": "First derivative (x) => f'(x) of the target function.",
+        "es": "Primera derivada (x) => f'(x) de la función objetivo."
+      }
+    },
+    {
+      "name": "xStart",
+      "type": "float",
+      "default": 1,
+      "step": 0.1,
+      "group": "algorithm",
+      "label": { "en": "Initial Guess (xStart)", "es": "Estimación Inicial (xStart)" },
+      "description": {
+        "en": "Starting point for the Newton-Raphson iteration.",
+        "es": "Punto inicial para la iteración de Newton-Raphson."
+      }
+    },
+    {
+      "name": "nIterations",
+      "type": "integer",
+      "default": 20,
+      "min": 1,
+      "step": 1,
+      "group": "algorithm",
+      "label": { "en": "Iterations (nIterations)", "es": "Iteraciones (nIterations)" },
+      "description": {
+        "en": "Number of Newton-Raphson update iterations to perform.",
+        "es": "Número de iteraciones de actualización de Newton-Raphson a ejecutar."
+      }
+    },
+    {
+      "name": "m",
+      "type": "float",
+      "default": 1,
+      "min": 0.01,
+      "step": 0.1,
+      "group": "algorithm",
+      "label": { "en": "Multiplicity Factor (m)", "es": "Factor de Multiplicidad (m)" },
+      "description": {
+        "en": "Root multiplicity multiplier (m = 1 for simple roots).",
+        "es": "Multiplicador de multiplicidad de la raíz (m = 1 para raíces simples)."
+      }
+    }
+  ]
+}

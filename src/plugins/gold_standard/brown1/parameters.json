@@ -1,0 +1,17 @@
+{
+  "parameters": [
+    {
+      "name": "dimensions",
+      "type": "integer",
+      "default": 2,
+      "min": 2,
+      "step": 1,
+      "group": "problem",
+      "label": { "en": "Dimensions", "es": "Dimensiones" },
+      "description": {
+        "en": "Number of input dimensions for the N-dimensional search space.",
+        "es": "Número de dimensiones de entrada para el espacio de búsqueda N-dimensional."
+      }
+    }
+  ]
+}

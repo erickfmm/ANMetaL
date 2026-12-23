@@ -1,0 +1,20 @@
+{
+  "id": "partition-real",
+  "version": "2.0.0",
+  "category": "gold_standard",
+  "subcategory": "nphard-real",
+  "domain": "real",
+  "shortName": "Partition Sum",
+  "name": {
+    "en": "Number Partition Problem (Real Encoding)",
+    "es": "Problema de Partición de Números (Codificación Real)"
+  },
+  "description": {
+    "en": "NP-hard problem seeking to split a multiset of numbers into two subsets with minimal absolute difference between their sums.",
+    "es": "Problema NP-duro que busca dividir un multiconjunto de números en dos subconjuntos con la mínima diferencia absoluta entre sus sumas."
+  },
+  "tags": ["gold-standard", "np-hard", "real", "combinatorial", "minimization"],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": 0
+}

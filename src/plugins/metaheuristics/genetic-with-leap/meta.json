@@ -1,0 +1,20 @@
+{
+  "id": "genetic-with-leap",
+  "version": "2.0.0",
+  "category": "metaheuristic",
+  "subcategory": "evolutionary",
+  "domain": "categorical",
+  "shortName": "GeneticWL",
+  "name": {
+    "en": "Categorical Genetic Algorithm with Leap",
+    "es": "Algoritmo Genético Categórico con Salto"
+  },
+  "description": {
+    "en": "Categorical genetic algorithm enhanced with stagnation detection that replaces a fraction of the population with fresh random individuals.",
+    "es": "Algoritmo genético categórico mejorado con detección de estancamiento que reemplaza una fracción de la población con nuevos individuos aleatorios."
+  },
+  "author": "Erick Merino",
+  "tags": ["population", "categorical", "evolutionary", "discrete", "leap"],
+  "supportsYielded": true,
+  "hasLeap": true
+}

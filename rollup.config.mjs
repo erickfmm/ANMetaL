@@ -1,5 +1,6 @@
 import typescript from "@rollup/plugin-typescript";
 import terser from "@rollup/plugin-terser";
+import discoverAnmetalPlugins from "./scripts/rollup-plugin-discover-plugins.mjs";
 
 export default {
   input: "src/index.ts",
@@ -17,5 +18,9 @@ export default {
       sourcemap: false,
     },
   ],
-  plugins: [typescript({ tsconfig: "./tsconfig.json" }), terser()],
+  plugins: [
+    discoverAnmetalPlugins({ pluginsDir: "src/plugins" }),
+    typescript({ tsconfig: "./tsconfig.json" }),
+    terser(),
+  ],
 };

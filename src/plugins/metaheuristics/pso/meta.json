@@ -1,0 +1,20 @@
+{
+  "id": "pso",
+  "version": "2.0.0",
+  "category": "metaheuristic",
+  "subcategory": "swarm-intelligence",
+  "domain": "real",
+  "shortName": "PSO",
+  "name": {
+    "en": "Particle Swarm Optimization (PSO)",
+    "es": "Optimización por Enjambre de Partículas (PSO)"
+  },
+  "description": {
+    "en": "Population-based swarm intelligence metaheuristic inspired by the collective movement of bird flocks and fish schools.",
+    "es": "Metaheurística poblacional de inteligencia de enjambre inspirada en el movimiento colectivo de bandadas de aves y bancos de peces."
+  },
+  "author": "Erick Merino",
+  "tags": ["population", "real", "swarm", "continuous"],
+  "supportsYielded": true,
+  "hasLeap": false
+}

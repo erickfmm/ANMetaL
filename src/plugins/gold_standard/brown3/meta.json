@@ -1,0 +1,21 @@
+{
+  "id": "brown3",
+  "version": "2.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-nd",
+  "domain": "real",
+  "shortName": "Brown3",
+  "name": {
+    "en": "Brown 3 Function (N-D)",
+    "es": "Función Brown 3 (N-D)"
+  },
+  "description": {
+    "en": "N-dimensional unimodal benchmark function on [-1, 4]^n with global minimum 0 at the origin.",
+    "es": "Función benchmark unimodal N-dimensional en [-1, 4]^n con mínimo global 0 en el origen."
+  },
+  "tags": ["gold-standard", "benchmark", "nonlinear", "nd", "real", "minimization"],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": 0.0,
+  "defaultLimits": { "min": -1, "max": 4 }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "sudoku-optimized",
+  "version": "2.0.0",
+  "category": "gold_standard",
+  "subcategory": "nphard-categorical",
+  "domain": "categorical",
+  "shortName": "Sudoku Optimized",
+  "name": {
+    "en": "Sudoku Optimized (Constraint Propagation & Subgrid Repair)",
+    "es": "Sudoku Optimizado (Propagación de Restricciones y Reparación por Subcuadrícula)"
+  },
+  "description": {
+    "en": "Enhanced 9x9 Sudoku formulation with naked-single constraint propagation, fixed-clue masking, and 3x3 box permutation repair.",
+    "es": "Formulación mejorada de Sudoku 9x9 con propagación de restricciones, máscara de pistas fijas y reparación por permutación de subcuadrículas 3x3."
+  },
+  "tags": ["gold-standard", "np-hard", "categorical", "combinatorial", "constraint-satisfaction", "minimization"],
+  "dimensions": 81,
+  "optimizationType": "min",
+  "theoreticalOptimum": 0
+}

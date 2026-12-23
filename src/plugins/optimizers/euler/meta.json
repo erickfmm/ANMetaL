@@ -1,0 +1,18 @@
+{
+  "id": "euler",
+  "version": "2.0.0",
+  "category": "optimizer",
+  "subcategory": "ode-integration",
+  "domain": "scalar",
+  "shortName": "Euler",
+  "name": {
+    "en": "Euler's Numerical Integration Method",
+    "es": "Método de Integración Numérica de Euler"
+  },
+  "description": {
+    "en": "First-order explicit numerical procedure for solving ordinary differential equations (ODEs) given an initial value.",
+    "es": "Procedimiento numérico explícito de primer orden para resolver ecuaciones diferenciales ordinarias (EDO) dado un valor inicial."
+  },
+  "author": "Erick Merino",
+  "tags": ["single-solution", "numeric", "ode", "scalar"]
+}

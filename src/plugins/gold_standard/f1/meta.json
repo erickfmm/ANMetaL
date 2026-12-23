@@ -1,0 +1,21 @@
+{
+  "id": "f1",
+  "version": "2.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-1d",
+  "domain": "real",
+  "shortName": "F1",
+  "name": {
+    "en": "F1 (1D Nonlinear Benchmark)",
+    "es": "F1 (Benchmark No Lineal 1D)"
+  },
+  "description": {
+    "en": "One-dimensional multimodal benchmark function defined on [0, 1] with theoretical minimum -1.12323.",
+    "es": "Función benchmark multimodal unidimensional definida en [0, 1] con mínimo teórico -1.12323."
+  },
+  "tags": ["gold-standard", "benchmark", "nonlinear", "1d", "real", "minimization"],
+  "dimensions": 1,
+  "optimizationType": "min",
+  "theoreticalOptimum": -1.12323,
+  "defaultLimits": { "min": 0, "max": 1 }
+}

@@ -1,0 +1,64 @@
+{
+  "parameters": [
+    {
+      "name": "dyTimesDxFunc",
+      "type": "function",
+      "required": true,
+      "group": "problem",
+      "label": { "en": "Derivative Function (dy/dx)", "es": "Función Derivada (dy/dx)" },
+      "description": {
+        "en": "Callable function (x, y) => dy/dx defining the differential equation.",
+        "es": "Función invocable (x, y) => dy/dx que define la ecuación diferencial."
+      }
+    },
+    {
+      "name": "xStart",
+      "type": "float",
+      "default": 0,
+      "step": 0.1,
+      "group": "algorithm",
+      "label": { "en": "Start X (xStart)", "es": "X Inicial (xStart)" },
+      "description": {
+        "en": "Initial value of the independent variable x.",
+        "es": "Valor inicial de la variable independiente x."
+      }
+    },
+    {
+      "name": "xEnd",
+      "type": "float",
+      "default": 1,
+      "step": 0.1,
+      "group": "algorithm",
+      "label": { "en": "End X (xEnd)", "es": "X Final (xEnd)" },
+      "description": {
+        "en": "Target value of the independent variable x where y is approximated.",
+        "es": "Valor objetivo de la variable independiente x donde se aproxima y."
+      }
+    },
+    {
+      "name": "y0",
+      "type": "float",
+      "default": 1,
+      "step": 0.1,
+      "group": "algorithm",
+      "label": { "en": "Initial Y (y0)", "es": "Y Inicial (y0)" },
+      "description": {
+        "en": "Initial condition y(xStart).",
+        "es": "Condición inicial y(xStart)."
+      }
+    },
+    {
+      "name": "nSteps",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "algorithm",
+      "label": { "en": "Number of Steps (nSteps)", "es": "Número de Pasos (nSteps)" },
+      "description": {
+        "en": "Number of uniform integration subintervals between xStart and xEnd.",
+        "es": "Número de subintervalos uniformes de integración entre xStart y xEnd."
+      }
+    }
+  ]
+}

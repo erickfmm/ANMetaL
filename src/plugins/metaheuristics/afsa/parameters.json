@@ -1,0 +1,150 @@
+{
+  "parameters": [
+    {
+      "name": "iterations",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Iterations", "es": "Iteraciones" },
+      "description": {
+        "en": "Maximum number of optimization iterations to execute.",
+        "es": "Número máximo de iteraciones de optimización a ejecutar."
+      }
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "default": 30,
+      "min": 2,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Population", "es": "Población" },
+      "description": {
+        "en": "Number of artificial fish in the swarm.",
+        "es": "Número de peces artificiales en el enjambre."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 0,
+      "step": 1,
+      "nullable": true,
+      "group": "common",
+      "label": { "en": "Seed", "es": "Semilla" },
+      "description": {
+        "en": "Pseudo-random number generator seed for reproducible runs.",
+        "es": "Semilla del generador de números pseudoaleatorios para ejecuciones reproducibles."
+      }
+    },
+    {
+      "name": "verbose",
+      "type": "boolean",
+      "default": false,
+      "group": "common",
+      "label": { "en": "Verbose", "es": "Detallado" },
+      "description": {
+        "en": "Log iteration progress to the console when enabled.",
+        "es": "Registra el progreso de cada iteración en la consola cuando está habilitado."
+      }
+    },
+    {
+      "name": "visualDistancePercentage",
+      "type": "float",
+      "default": 0.1,
+      "min": 0.01,
+      "max": 1,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": { "en": "Visual Distance %", "es": "% Distancia Visual" },
+      "description": {
+        "en": "Visual perception radius expressed as a fraction of the search space diagonal.",
+        "es": "Radio de percepción visual expresado como una fracción de la diagonal del espacio de búsqueda."
+      }
+    },
+    {
+      "name": "velocityPercentage",
+      "type": "float",
+      "default": 0.3,
+      "min": 0.01,
+      "max": 2,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": { "en": "Velocity %", "es": "% Velocidad" },
+      "description": {
+        "en": "Step scale factor applied when a fish moves toward a target position.",
+        "es": "Factor de escala del paso aplicado cuando un pez se mueve hacia una posición objetivo."
+      }
+    },
+    {
+      "name": "nPointsToChoose",
+      "type": "integer",
+      "default": 1,
+      "min": 1,
+      "step": 1,
+      "group": "algorithm",
+      "label": { "en": "Points to Choose", "es": "Puntos a Elegir" },
+      "description": {
+        "en": "Number of candidate positions sampled during random movement or following.",
+        "es": "Número de posiciones candidatas muestreadas durante el movimiento aleatorio o seguimiento."
+      }
+    },
+    {
+      "name": "crowdedPercentage",
+      "type": "float",
+      "default": 0.9,
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": { "en": "Crowded %", "es": "% Aglomeración" },
+      "description": {
+        "en": "Neighborhood density threshold above which fish switch to following behavior.",
+        "es": "Umbral de densidad del vecindario por encima del cual los peces cambian a comportamiento de seguimiento."
+      }
+    },
+    {
+      "name": "stagnationVariation",
+      "type": "float",
+      "default": 0.2,
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": { "en": "Stagnation Variation", "es": "Variación de Estancamiento" },
+      "description": {
+        "en": "Minimum relative fitness change required before triggering a leap.",
+        "es": "Cambio relativo mínimo en el fitness requerido antes de activar un salto."
+      }
+    },
+    {
+      "name": "itsStagnation",
+      "type": "integer",
+      "default": 5,
+      "min": 1,
+      "step": 1,
+      "group": "algorithm",
+      "label": { "en": "Stagnation Iterations", "es": "Iteraciones de Estancamiento" },
+      "description": {
+        "en": "Interval of iterations between stagnation checks.",
+        "es": "Intervalo de iteraciones entre comprobaciones de estancamiento."
+      }
+    },
+    {
+      "name": "leapPercentage",
+      "type": "float",
+      "default": 0.5,
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": { "en": "Leap Percentage", "es": "Porcentaje de Salto" },
+      "description": {
+        "en": "Fraction of fish randomly relocated when stagnation is detected.",
+        "es": "Fracción de peces reubicados aleatoriamente cuando se detecta estancamiento."
+      }
+    }
+  ]
+}

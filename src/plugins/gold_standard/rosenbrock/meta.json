@@ -1,0 +1,21 @@
+{
+  "id": "rosenbrock",
+  "version": "2.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-nd",
+  "domain": "real",
+  "shortName": "Rosenbrock",
+  "name": {
+    "en": "Rosenbrock Valley Function (N-D)",
+    "es": "Función Valle de Rosenbrock (N-D)"
+  },
+  "description": {
+    "en": "Classic non-convex N-dimensional benchmark featuring a narrow curved parabolic valley with global minimum 0 at x = (1, ..., 1).",
+    "es": "Función benchmark clásica no convexa N-dimensional con un estrecho valle parabólico curvo y mínimo global 0 en x = (1, ..., 1)."
+  },
+  "tags": ["gold-standard", "benchmark", "nonlinear", "nd", "real", "minimization"],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": 0.0,
+  "defaultLimits": { "min": -30, "max": 30 }
+}

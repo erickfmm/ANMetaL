@@ -1,0 +1,21 @@
+{
+  "id": "camelback",
+  "version": "2.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-2d",
+  "domain": "real",
+  "shortName": "Camelback",
+  "name": {
+    "en": "Six-Hump Camelback Function",
+    "es": "Función Camelback de Seis Jorobas"
+  },
+  "description": {
+    "en": "Classic 2D benchmark function with six local minima, two of which are global minima near -1.03163.",
+    "es": "Función benchmark clásica 2D con seis mínimos locales, dos de los cuales son mínimos globales cercanos a -1.03163."
+  },
+  "tags": ["gold-standard", "benchmark", "nonlinear", "2d", "real", "minimization"],
+  "dimensions": 2,
+  "optimizationType": "min",
+  "theoreticalOptimum": -1.03163,
+  "defaultLimits": { "min": [-3, -2], "max": [3, 2] }
+}

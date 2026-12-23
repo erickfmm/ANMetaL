@@ -1,0 +1,21 @@
+{
+  "id": "michalewicz",
+  "version": "2.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-nd",
+  "domain": "real",
+  "shortName": "Michalewicz",
+  "name": {
+    "en": "Michalewicz Function (N-D)",
+    "es": "Función de Michalewicz (N-D)"
+  },
+  "description": {
+    "en": "Multimodal N-dimensional benchmark function on [0, pi]^n characterized by steep ridges and valleys controlled by steepness m = 10.",
+    "es": "Función benchmark multimodal N-dimensional en [0, pi]^n caracterizada por crestas y valles pronunciados controlados por m = 10."
+  },
+  "tags": ["gold-standard", "benchmark", "nonlinear", "nd", "real", "minimization"],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": 0.0,
+  "defaultLimits": { "min": 0, "max": 3.141592653589793 }
+}

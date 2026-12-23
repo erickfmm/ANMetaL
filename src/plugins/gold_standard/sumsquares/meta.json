@@ -1,0 +1,21 @@
+{
+  "id": "sumsquares",
+  "version": "2.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-nd",
+  "domain": "real",
+  "shortName": "Sumsquares",
+  "name": {
+    "en": "Sum of Squares Function (N-D)",
+    "es": "Función Suma de Cuadrados Ponderados (N-D)"
+  },
+  "description": {
+    "en": "Convex, unimodal N-dimensional benchmark weighting each squared coordinate by its dimension index, with global minimum 0 at the origin.",
+    "es": "Función benchmark N-dimensional convexa y unimodal que pondera cada coordenada al cuadrado por su índice de dimensión, con mínimo global 0 en el origen."
+  },
+  "tags": ["gold-standard", "benchmark", "nonlinear", "nd", "real", "minimization", "convex"],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": 0.0,
+  "defaultLimits": { "min": -10, "max": 10 }
+}

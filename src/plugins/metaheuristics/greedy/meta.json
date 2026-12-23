@@ -1,0 +1,20 @@
+{
+  "id": "greedy",
+  "version": "2.0.0",
+  "category": "metaheuristic",
+  "subcategory": "greedy",
+  "domain": "real",
+  "shortName": "Greedy",
+  "name": {
+    "en": "Greedy Population Search",
+    "es": "Búsqueda Voraz Poblacional"
+  },
+  "description": {
+    "en": "Population-based greedy metaheuristic that iteratively moves candidate solutions relative to the current best solution.",
+    "es": "Metaheurística voraz basada en población que mueve iterativamente las soluciones candidatas con respecto a la mejor solución actual."
+  },
+  "author": "Erick Merino",
+  "tags": ["population", "real", "greedy", "continuous"],
+  "supportsYielded": true,
+  "hasLeap": false
+}

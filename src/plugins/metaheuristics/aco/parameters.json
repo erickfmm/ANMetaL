@@ -1,0 +1,95 @@
+{
+  "parameters": [
+    {
+      "name": "iterations",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Iterations", "es": "Iteraciones" },
+      "description": {
+        "en": "Maximum number of colony iterations to execute.",
+        "es": "Número máximo de iteraciones de la colonia a ejecutar."
+      }
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "default": 50,
+      "min": 2,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Population", "es": "Población" },
+      "description": {
+        "en": "Number of ants constructing solutions per iteration.",
+        "es": "Número de hormigas que construyen soluciones por iteración."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 0,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Seed", "es": "Semilla" },
+      "description": {
+        "en": "Pseudo-random number generator seed for reproducible runs.",
+        "es": "Semilla del generador de números pseudoaleatorios para ejecuciones reproducibles."
+      }
+    },
+    {
+      "name": "verbose",
+      "type": "boolean",
+      "default": false,
+      "group": "common",
+      "label": { "en": "Verbose", "es": "Detallado" },
+      "description": {
+        "en": "Log iteration progress to the console when enabled.",
+        "es": "Registra el progreso de cada iteración en la consola cuando está habilitado."
+      }
+    },
+    {
+      "name": "evaporationRate",
+      "type": "float",
+      "default": 0.1,
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": { "en": "Evaporation Rate", "es": "Tasa de Evaporación" },
+      "description": {
+        "en": "Fraction of pheromone that evaporates after each iteration.",
+        "es": "Fracción de feromona que se evapora después de cada iteración."
+      }
+    },
+    {
+      "name": "alpha",
+      "type": "float",
+      "default": 1.0,
+      "min": 0,
+      "max": 5,
+      "step": 0.05,
+      "group": "algorithm",
+      "label": { "en": "Pheromone Influence (Alpha)", "es": "Influencia de Feromona (Alpha)" },
+      "description": {
+        "en": "Exponent controlling the relative importance of pheromone trails.",
+        "es": "Exponente que controla la importancia relativa de los rastros de feromona."
+      }
+    },
+    {
+      "name": "beta",
+      "type": "float",
+      "default": 2.0,
+      "min": 0,
+      "max": 5,
+      "step": 0.05,
+      "group": "algorithm",
+      "label": { "en": "Heuristic Influence (Beta)", "es": "Influencia Heurística (Beta)" },
+      "description": {
+        "en": "Exponent controlling the relative importance of heuristic desirability.",
+        "es": "Exponente que controla la importancia relativa de la deseabilidad heurística."
+      }
+    }
+  ]
+}

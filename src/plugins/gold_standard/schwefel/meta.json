@@ -1,0 +1,21 @@
+{
+  "id": "schwefel",
+  "version": "2.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-nd",
+  "domain": "real",
+  "shortName": "Schwefel",
+  "name": {
+    "en": "Schwefel Function (N-D)",
+    "es": "Función de Schwefel (N-D)"
+  },
+  "description": {
+    "en": "Deceptive multimodal N-dimensional benchmark on [-500, 500]^n where the global minimum (0) is geometrically distant from the next best local minima.",
+    "es": "Función benchmark multimodal engañosa N-dimensional en [-500, 500]^n donde el mínimo global (0) está geométricamente distante de los siguientes mejores mínimos locales."
+  },
+  "tags": ["gold-standard", "benchmark", "nonlinear", "nd", "real", "minimization"],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": 0.0,
+  "defaultLimits": { "min": -500, "max": 500 }
+}

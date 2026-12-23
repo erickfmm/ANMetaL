@@ -1,0 +1,79 @@
+{
+  "parameters": [
+    {
+      "name": "knapsackCapacity",
+      "type": "float",
+      "default": 50,
+      "min": 1,
+      "step": 1,
+      "group": "problem",
+      "label": { "en": "Knapsack Capacity", "es": "Capacidad de la Mochila" },
+      "description": {
+        "en": "Maximum total cost or weight allowed inside the knapsack.",
+        "es": "Costo o peso total máximo permitido dentro de la mochila."
+      }
+    },
+    {
+      "name": "totalPossibleElements",
+      "type": "integer",
+      "default": 20,
+      "min": 2,
+      "step": 1,
+      "group": "problem",
+      "label": { "en": "Number of Items", "es": "Número de Elementos" },
+      "description": {
+        "en": "Total number of candidate items available for selection.",
+        "es": "Número total de elementos candidatos disponibles para seleccionar."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 0,
+      "step": 1,
+      "group": "problem",
+      "label": { "en": "Seed", "es": "Semilla" },
+      "description": {
+        "en": "Random seed used to generate item values and costs when custom elements are not provided.",
+        "es": "Semilla aleatoria usada para generar los valores y costos de los elementos cuando no se proveen elementos personalizados."
+      }
+    },
+    {
+      "name": "maxCost",
+      "type": "float",
+      "default": 20,
+      "min": 0.1,
+      "step": 1,
+      "group": "problem",
+      "label": { "en": "Max Item Cost", "es": "Costo Máximo por Elemento" },
+      "description": {
+        "en": "Upper bound for randomly generated item costs.",
+        "es": "Límite superior para los costos generados aleatoriamente de cada elemento."
+      }
+    },
+    {
+      "name": "maxValue",
+      "type": "float",
+      "default": 20,
+      "min": 0.1,
+      "step": 1,
+      "group": "problem",
+      "label": { "en": "Max Item Value", "es": "Valor Máximo por Elemento" },
+      "description": {
+        "en": "Upper bound for randomly generated item values.",
+        "es": "Límite superior para los valores generados aleatoriamente de cada elemento."
+      }
+    },
+    {
+      "name": "elements",
+      "type": "array",
+      "nullable": true,
+      "group": "problem",
+      "label": { "en": "Custom Elements", "es": "Elementos Personalizados" },
+      "description": {
+        "en": "Optional explicit list of { value, cost } item objects.",
+        "es": "Lista opcional explícita de objetos de elemento { value, cost }."
+      }
+    }
+  ]
+}

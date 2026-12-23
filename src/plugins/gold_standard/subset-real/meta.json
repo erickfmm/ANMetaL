@@ -1,0 +1,20 @@
+{
+  "id": "subset-real",
+  "version": "2.0.0",
+  "category": "gold_standard",
+  "subcategory": "nphard-real",
+  "domain": "real",
+  "shortName": "Subset Sum",
+  "name": {
+    "en": "Subset Sum Problem (Real Encoding)",
+    "es": "Problema de Suma de Subconjuntos (Codificación Real)"
+  },
+  "description": {
+    "en": "NP-hard problem seeking a subset of numbers whose sum minimizes the absolute deviation from zero.",
+    "es": "Problema NP-duro que busca un subconjunto de números cuya suma minimice la desviación absoluta respecto a cero."
+  },
+  "tags": ["gold-standard", "np-hard", "real", "combinatorial", "minimization"],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": 0
+}

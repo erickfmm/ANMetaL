@@ -1,0 +1,20 @@
+{
+  "id": "sudoku",
+  "version": "2.0.0",
+  "category": "gold_standard",
+  "subcategory": "nphard-categorical",
+  "domain": "categorical",
+  "shortName": "Sudoku",
+  "name": {
+    "en": "Sudoku Constraint Problem",
+    "es": "Problema de Restricciones Sudoku"
+  },
+  "description": {
+    "en": "Classic 9x9 Sudoku constraint satisfaction problem minimizing row, column, and 3x3 subgrid duplicate violations.",
+    "es": "Problema clásico de satisfacción de restricciones Sudoku 9x9 que minimiza las violaciones por duplicados en filas, columnas y subcuadrículas 3x3."
+  },
+  "tags": ["gold-standard", "np-hard", "categorical", "combinatorial", "constraint-satisfaction", "minimization"],
+  "dimensions": 81,
+  "optimizationType": "min",
+  "theoreticalOptimum": 0
+}

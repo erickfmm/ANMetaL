@@ -1,0 +1,40 @@
+{
+  "parameters": [
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 0,
+      "step": 1,
+      "group": "problem",
+      "label": { "en": "Seed", "es": "Semilla" },
+      "description": {
+        "en": "Random seed used to generate the numeric dataset when custom data is not provided.",
+        "es": "Semilla aleatoria usada para generar el conjunto de datos numérico cuando no se proveen datos personalizados."
+      }
+    },
+    {
+      "name": "numDims",
+      "type": "integer",
+      "default": 10,
+      "min": 2,
+      "step": 1,
+      "group": "problem",
+      "label": { "en": "Number of Elements (numDims)", "es": "Número de Elementos (numDims)" },
+      "description": {
+        "en": "Number of numeric items in the dataset (search space has numDims + 2 dimensions).",
+        "es": "Número de elementos numéricos en el conjunto de datos (el espacio de búsqueda tiene numDims + 2 dimensiones)."
+      }
+    },
+    {
+      "name": "data",
+      "type": "array",
+      "nullable": true,
+      "group": "problem",
+      "label": { "en": "Custom Data Array", "es": "Arreglo de Datos Personalizado" },
+      "description": {
+        "en": "Optional explicit array of numbers instead of generating random values.",
+        "es": "Arreglo opcional explícito de números en lugar de generar valores aleatorios."
+      }
+    }
+  ]
+}

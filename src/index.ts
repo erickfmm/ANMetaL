@@ -1,29 +1,49 @@
-export { IProblem } from "./problems/IProblem";
-export { PartitionSubsetAbstract, PartitionReal, SubsetReal } from "./problems/nphard_real/partitionSubsetSum";
-export { KnapsackCategorical } from "./problems/nphard_categorical/knapsack";
-export type { KnapsackElement } from "./problems/nphard_categorical/knapsack";
-export { Sudoku } from "./problems/nphard_categorical/sudoku";
-export { SudokuOptimized } from "./problems/nphard_categorical/sudokuOptimized";
-export { F1, F3 } from "./problems/nonlinear_functions/oneInput";
-export { Camelback, Goldsteinprice, Pshubert1, Pshubert2, Shubert, Quartic as Quartic2D } from "./problems/nonlinear_functions/twoInputs";
-export { Brown1, Brown3, F10n, F15n, Sphere, Rosenbrock, Griewank, Rastrigrin, Sumsquares, Michalewicz, Quartic, Schwefel, Penalty } from "./problems/nonlinear_functions/nInputs";
-export { IMetaheuristic, YieldResult, RunResult } from "./optimizer/IMetaheuristic";
-export { SolutionBasic, SolutionWithId, SolutionParticle } from "./optimizer/ISolution";
-export { eulerMethod, newtonMethod } from "./optimizer/single_solution/iterativeMethods";
-export { PSOMH_Real } from "./optimizer/population/pso/PSOMH_Real";
-export { PSOMH_Real_WithLeap } from "./optimizer/population/pso/PSOMH_Real_WithLeap";
-export { GreedyMH_Real } from "./optimizer/population/greedy/GreedyMH_Real";
-export { GreedyMH_Real_WithLeap } from "./optimizer/population/greedy/GreedyMH_Real_WithLeap";
-export { AFSAMH_Real } from "./optimizer/population/afsa/AFSAMH_Real";
-export { ArtificialBeeColony } from "./optimizer/population/abc/ArtificialBeeColony";
-export { AntColony } from "./optimizer/population/aco/AntColony";
-export { BatAlgorithm } from "./optimizer/population/bat/BatAlgorithm";
-export { BlackHole } from "./optimizer/population/blackhole/BlackHole";
-export { CuckooSearch } from "./optimizer/population/cuckoo/CuckooSearch";
-export { FireflyAlgorithm } from "./optimizer/population/firefly/FireflyAlgorithm";
-export { HarmonySearch } from "./optimizer/population/harmony/HarmonySearch";
-export { GeneticMH_Categorical } from "./optimizer/population/genetic/GeneticMH_Categorical";
-export { GeneticMH_Categorical_WithLeap } from "./optimizer/population/genetic/GeneticMH_Categorical_WithLeap";
+export { PluginManager, createPluginManager, plugins } from "./core/PluginManager";
+export type { PluginManagerOptions } from "./core/PluginManager";
+
+export {
+  assemblePlugin,
+  getLocalizedText,
+  normalizeProblemConfig,
+  resolveParameters,
+  validateLocalizedText,
+  validateParametersSchema,
+  validatePluginMeta,
+} from "./core/validation";
+
+export type {
+  AnyPlugin,
+  BasePlugin,
+  GoldStandardInstance,
+  GoldStandardPlugin,
+  GoldStandardPluginImpl,
+  LocalizedParameterDescription,
+  LocalizedPluginDescription,
+  LocalizedText,
+  MetaheuristicInstance,
+  MetaheuristicPlugin,
+  MetaheuristicPluginImpl,
+  MetaheuristicProblemConfig,
+  NormalizedMetaheuristicProblem,
+  OptimizerPlugin,
+  OptimizerPluginImpl,
+  ParameterDefinition,
+  ParametersSchema,
+  ParameterType,
+  PluginCategory,
+  PluginDomain,
+  PluginFilter,
+  PluginImpl,
+  PluginLimits,
+  PluginMeta,
+  RunResult,
+  YieldResult,
+} from "./core/types";
+
+export { IMetaheuristic } from "./core/IMetaheuristic";
+export { SolutionBasic, SolutionWithId, SolutionParticle } from "./core/ISolution";
+export { IProblem } from "./core/IProblem";
+
 export { SeededRandom } from "./utils/random";
 export { nsphereToCartesian, distance, distanceSquared, distanceTaxicab } from "./utils/pointsUtils";
 export { sShape1, sShape2, sShape3, sShape4, vShape1, vShape2, vShape3, vShape4, erf } from "./utils/binarizationFloat";

@@ -1,0 +1,20 @@
+{
+  "id": "harmony",
+  "version": "2.0.0",
+  "category": "metaheuristic",
+  "subcategory": "music-inspired",
+  "domain": "real",
+  "shortName": "Harmony",
+  "name": {
+    "en": "Harmony Search",
+    "es": "Búsqueda Armónica"
+  },
+  "description": {
+    "en": "Music-inspired metaheuristic that improvises new solutions using memory consideration, pitch adjustment, and random selection.",
+    "es": "Metaheurística inspirada en la improvisación musical que genera nuevas soluciones mediante consideración de memoria, ajuste de tono y selección aleatoria."
+  },
+  "author": "Erick Merino",
+  "tags": ["population", "real", "music-inspired", "continuous"],
+  "supportsYielded": true,
+  "hasLeap": false
+}

@@ -1,10 +1,7 @@
 import { describe, it, expect } from "vitest";
 import * as ANMetaL from "anmetal";
 
-const objFunc = (p: number[]) => ANMetaL.Goldsteinprice.func(p);
-const repair = (p: number[]) => p;
-const preprocess = (p: number[]) => p;
-const limits = ANMetaL.Goldsteinprice.getLimits();
+const goldstein = ANMetaL.plugins.getGoldStandard("goldsteinprice").create();
 
 function expectValidResult(result: ANMetaL.RunResult, ndims: number) {
   expect(result).toHaveProperty("fitness");
@@ -15,198 +12,145 @@ function expectValidResult(result: ANMetaL.RunResult, ndims: number) {
   expect(result.point.length).toBe(ndims);
 }
 
-describe("PSO", () => {
-  it("should initialize without throwing", () => {
-    expect(() => new ANMetaL.PSOMH_Real(limits.min[0], limits.max[0], 2, false, objFunc, repair, preprocess)).not.toThrow();
-  });
+describe("Real-domain Metaheuristic Plugins", () => {
+  const realConfigs: Array<[string, Record<string, unknown>]> = [
+    ["pso", { iterations: 10, population: 15, seed: 42, omega: 0.8, phiP: 0.5, phiG: 0.5 }],
+    [
+      "pso-with-leap",
+      {
+        iterations: 10,
+        population: 15,
+        seed: 42,
+        omega: 0.8,
+        phiP: 0.5,
+        phiG: 0.5,
+        stagnationVariation: 0.2,
+        itsStagnation: 5,
+        leapPercentage: 0.5,
+      },
+    ],
+    ["greedy", { iterations: 10, population: 15, seed: 42 }],
+    [
+      "greedy-with-leap",
+      {
+        iterations: 10,
+        population: 15,
+        seed: 42,
+        stagnationVariation: 0.2,
+        itsStagnation: 5,
+        leapPercentage: 0.5,
+      },
+    ],
+    [
+      "afsa",
+      {
+        iterations: 10,
+        population: 15,
+        verbose: false,
+        stagnationVariation: 0.2,
+        itsStagnation: 5,
+        leapPercentage: 0.5,
+        velocityPercentage: 0.3,
+        nPointsToChoose: 1,
+        crowdedPercentage: 0.9,
+        visualDistancePercentage: 0.1,
+        seed: 42,
+      },
+    ],
+    ["abc", { iterations: 10, population: 20, limit: 5, seed: 42 }],
+    ["aco", { iterations: 10, population: 15, evaporationRate: 0.1, alpha: 1.0, beta: 2.0, seed: 42 }],
+    ["bat", { iterations: 10, population: 15, fmin: 0, fmax: 2, A: 0.5, r0: 0.5, seed: 42 }],
+    ["blackhole", { iterations: 10, population: 15, seed: 42 }],
+    ["cuckoo", { iterations: 10, population: 15, pa: 0.25, seed: 42 }],
+    ["firefly", { iterations: 10, population: 15, alpha: 0.5, beta0: 1.0, gamma: 1.0, seed: 42 }],
+    ["harmony", { iterations: 10, population: 15, hmcr: 0.9, par: 0.3, bw: 0.2, seed: 42 }],
+  ];
 
-  it("should return a valid result from run()", () => {
-    const pso = new ANMetaL.PSOMH_Real(limits.min[0], limits.max[0], 2, false, objFunc, repair, preprocess);
-    const result = pso.run(10, 15, 42, 0.8, 0.5, 0.5);
-    expectValidResult(result, 2);
-  });
+  for (const [id, params] of realConfigs) {
+    describe(id, () => {
+      it("creates an instance without throwing", () => {
+        const plugin = ANMetaL.plugins.getMetaheuristic(id);
+        expect(() => plugin.create(goldstein)).not.toThrow();
+      });
+
+      it("returns a valid result from run()", () => {
+        const plugin = ANMetaL.plugins.getMetaheuristic(id);
+        const result = plugin.run(goldstein, params);
+        expectValidResult(result, 2);
+      });
+    });
+  }
 });
 
-describe("PSOWL", () => {
-  it("should initialize without throwing", () => {
-    expect(() => new ANMetaL.PSOMH_Real_WithLeap(limits.min[0], limits.max[0], 2, false, objFunc, repair, preprocess)).not.toThrow();
-  });
-
-  it("should return a valid result from run()", () => {
-    const pso = new ANMetaL.PSOMH_Real_WithLeap(limits.min[0], limits.max[0], 2, false, objFunc, repair, preprocess);
-    const result = pso.run(10, 15, 42, 0.8, 0.5, 0.5, 0.2, 5, 0.5);
-    expectValidResult(result, 2);
-  });
-});
-
-describe("Greedy", () => {
-  it("should initialize without throwing", () => {
-    expect(() => new ANMetaL.GreedyMH_Real(limits.min[0], limits.max[0], 2, false, objFunc, repair, preprocess)).not.toThrow();
-  });
-
-  it("should return a valid result from run()", () => {
-    const greedy = new ANMetaL.GreedyMH_Real(limits.min[0], limits.max[0], 2, false, objFunc, repair, preprocess);
-    const result = greedy.run(10, 15, 42);
-    expectValidResult(result, 2);
-  });
-});
-
-describe("GreedyWL", () => {
-  it("should initialize without throwing", () => {
-    expect(() => new ANMetaL.GreedyMH_Real_WithLeap(limits.min[0], limits.max[0], 2, false, objFunc, repair, preprocess)).not.toThrow();
-  });
-
-  it("should return a valid result from run()", () => {
-    const greedy = new ANMetaL.GreedyMH_Real_WithLeap(limits.min[0], limits.max[0], 2, false, objFunc, repair, preprocess);
-    const result = greedy.run(10, 15, 42, 0.2, 5, 0.5);
-    expectValidResult(result, 2);
-  });
-});
-
-describe("AFSA", () => {
-  it("should initialize without throwing", () => {
-    expect(() => new ANMetaL.AFSAMH_Real(limits.min[0], limits.max[0], 2, false, objFunc, repair, preprocess)).not.toThrow();
-  });
-
-  it("should return a valid result from run()", () => {
-    const afsa = new ANMetaL.AFSAMH_Real(limits.min[0], limits.max[0], 2, false, objFunc, repair, preprocess);
-    const result = afsa.run(10, 15, false, 0.2, 5, 0.5, 0.3, 1, 0.9, 0.1, 42);
-    expectValidResult(result, 2);
-  });
-});
-
-describe("ABC", () => {
-  it("should initialize without throwing", () => {
-    expect(() => new ANMetaL.ArtificialBeeColony(limits.min[0], limits.max[0], 2, false, objFunc, repair, preprocess)).not.toThrow();
-  });
-
-  it("should return a valid result from run()", () => {
-    const abc = new ANMetaL.ArtificialBeeColony(limits.min[0], limits.max[0], 2, false, objFunc, repair, preprocess);
-    const result = abc.run(10, 20, 5, 42);
-    expectValidResult(result, 2);
-  });
-});
-
-describe("ACO", () => {
-  it("should initialize without throwing", () => {
-    expect(() => new ANMetaL.AntColony(limits.min[0], limits.max[0], 2, false, objFunc, repair, preprocess)).not.toThrow();
-  });
-
-  it("should return a valid result from run()", () => {
-    const aco = new ANMetaL.AntColony(limits.min[0], limits.max[0], 2, false, objFunc, repair, preprocess);
-    const result = aco.run(10, 15, 0.1, 1.0, 2.0, 42);
-    expectValidResult(result, 2);
-  });
-});
-
-describe("Bat", () => {
-  it("should initialize without throwing", () => {
-    expect(() => new ANMetaL.BatAlgorithm(limits.min[0], limits.max[0], 2, false, objFunc, repair, preprocess)).not.toThrow();
-  });
-
-  it("should return a valid result from run()", () => {
-    const bat = new ANMetaL.BatAlgorithm(limits.min[0], limits.max[0], 2, false, objFunc, repair, preprocess);
-    const result = bat.run(10, 15, 0, 2, 0.5, 0.5, 42);
-    expectValidResult(result, 2);
-  });
-});
-
-describe("BlackHole", () => {
-  it("should initialize without throwing", () => {
-    expect(() => new ANMetaL.BlackHole(limits.min[0], limits.max[0], 2, false, objFunc, repair, preprocess)).not.toThrow();
-  });
-
-  it("should return a valid result from run()", () => {
-    const bh = new ANMetaL.BlackHole(limits.min[0], limits.max[0], 2, false, objFunc, repair, preprocess);
-    const result = bh.run(10, 15, 42);
-    expectValidResult(result, 2);
-  });
-});
-
-describe("Cuckoo", () => {
-  it("should initialize without throwing", () => {
-    expect(() => new ANMetaL.CuckooSearch(limits.min[0], limits.max[0], 2, false, objFunc, repair, preprocess)).not.toThrow();
-  });
-
-  it("should return a valid result from run()", () => {
-    const cuckoo = new ANMetaL.CuckooSearch(limits.min[0], limits.max[0], 2, false, objFunc, repair, preprocess);
-    const result = cuckoo.run(10, 15, 0.25, 42);
-    expectValidResult(result, 2);
-  });
-});
-
-describe("Firefly", () => {
-  it("should initialize without throwing", () => {
-    expect(() => new ANMetaL.FireflyAlgorithm(limits.min[0], limits.max[0], 2, false, objFunc, repair, preprocess)).not.toThrow();
-  });
-
-  it("should return a valid result from run()", () => {
-    const firefly = new ANMetaL.FireflyAlgorithm(limits.min[0], limits.max[0], 2, false, objFunc, repair, preprocess);
-    const result = firefly.run(10, 15, 0.5, 1.0, 1.0, 42);
-    expectValidResult(result, 2);
-  });
-});
-
-describe("Harmony", () => {
-  it("should initialize without throwing", () => {
-    expect(() => new ANMetaL.HarmonySearch(limits.min[0], limits.max[0], 2, false, objFunc, repair, preprocess)).not.toThrow();
-  });
-
-  it("should return a valid result from run()", () => {
-    const harmony = new ANMetaL.HarmonySearch(limits.min[0], limits.max[0], 2, false, objFunc, repair, preprocess);
-    const result = harmony.run(10, 15, 0.9, 0.3, 0.2, 42);
-    expectValidResult(result, 2);
-  });
-});
-
-describe("Genetic", () => {
+describe("Categorical Metaheuristic Plugins", () => {
   const categorics: (string | number)[][] = Array.from({ length: 5 }, () => ["is", "not"]);
-  const geneticObjFunc = (p: number[]) => (p as unknown as string[]).filter((x) => x === "is").length;
-  const geneticRepair = (p: number[]) => p;
-  const geneticPreprocess = (p: number[]) => p;
+  const problem: ANMetaL.MetaheuristicProblemConfig = {
+    categorics,
+    ndims: 5,
+    toMax: true,
+    objectiveFunction: (p: any[]) => (p as string[]).filter((x) => x === "is").length,
+    repairFunction: (p: any[]) => p,
+    preprocessFunction: (p: any[]) => p,
+  };
 
-  it("should initialize without throwing", () => {
-    expect(() => new ANMetaL.GeneticMH_Categorical(categorics, 5, true, geneticObjFunc, geneticRepair, geneticPreprocess)).not.toThrow();
+  it("genetic plugin returns a valid result", () => {
+    const genetic = ANMetaL.plugins.getMetaheuristic("genetic");
+    const result = genetic.run(problem, {
+      iterations: 10,
+      population: 15,
+      elitistPercentage: 0.3,
+      mutability: 0.1,
+      fidelity: true,
+      mutationInParents: true,
+      seed: 42,
+    });
+    expectValidResult(result, 5);
   });
 
-  it("should return a valid result from run()", () => {
-    const genetic = new ANMetaL.GeneticMH_Categorical(categorics, 5, true, geneticObjFunc, geneticRepair, geneticPreprocess);
-    const result = genetic.run(10, 15, 0.3, 0.1, true, true, 42);
-    expect(result).toHaveProperty("fitness");
-    expect(result).toHaveProperty("point");
-    expect(typeof result.fitness).toBe("number");
-    expect(Number.isFinite(result.fitness)).toBe(true);
-    expect(result.point.length).toBe(5);
-  });
-});
-
-describe("GeneticWithLeap", () => {
-  const categorics: (string | number)[][] = Array.from({ length: 5 }, () => ["is", "not"]);
-  const geneticObjFunc = (p: number[]) => (p as unknown as string[]).filter((x) => x === "is").length;
-  const geneticRepair = (p: number[]) => p;
-  const geneticPreprocess = (p: number[]) => p;
-
-  it("should initialize without throwing", () => {
-    expect(() => new ANMetaL.GeneticMH_Categorical_WithLeap(categorics, 5, true, geneticObjFunc, geneticRepair, geneticPreprocess)).not.toThrow();
+  it("genetic-with-leap plugin returns a valid result", () => {
+    const geneticWL = ANMetaL.plugins.getMetaheuristic("genetic-with-leap");
+    const result = geneticWL.run(problem, {
+      iterations: 10,
+      population: 15,
+      elitistPercentage: 0.3,
+      mutability: 0.1,
+      fidelity: true,
+      mutationInParents: true,
+      seed: 42,
+      verbose: false,
+      stagnationVariation: 0.2,
+      itsStagnation: 5,
+      leapPercentage: 0.5,
+    });
+    expectValidResult(result, 5);
   });
 
-  it("should return a valid result from run()", () => {
-    const genetic = new ANMetaL.GeneticMH_Categorical_WithLeap(categorics, 5, true, geneticObjFunc, geneticRepair, geneticPreprocess);
-    const result = genetic.run(10, 15, 0.3, 0.1, true, true, 42, false, 0.2, 5, 0.5);
-    expect(result).toHaveProperty("fitness");
-    expect(result).toHaveProperty("point");
-    expect(typeof result.fitness).toBe("number");
-    expect(Number.isFinite(result.fitness)).toBe(true);
-    expect(result.point.length).toBe(5);
+  it("genetic plugin directly solves knapsack-categorical gold standard plugin", () => {
+    const knapsack = ANMetaL.plugins.getGoldStandard("knapsack-categorical").create({
+      knapsackCapacity: 50,
+      totalPossibleElements: 10,
+      seed: 42,
+      maxCost: 10,
+      maxValue: 10,
+    });
+    const genetic = ANMetaL.plugins.getMetaheuristic("genetic");
+    const result = genetic.run(knapsack, { iterations: 10, population: 15, seed: 42 });
+    expectValidResult(result, 10);
   });
 });
 
 describe("runYielded", () => {
-  it("PSO with iterations=5 should yield 7 times", () => {
-    const pso = new ANMetaL.PSOMH_Real(limits.min[0], limits.max[0], 2, false, objFunc, repair, preprocess);
-    const gen = pso.runYielded(5, 15, 42, 0.8, 0.5, 0.5);
+  it("pso plugin with iterations=5 yields 7 times", () => {
+    const pso = ANMetaL.plugins.getMetaheuristic("pso");
     const results: ANMetaL.YieldResult[] = [];
-    for (const state of gen) {
+    for (const state of pso.runYielded(goldstein, {
+      iterations: 5,
+      population: 15,
+      seed: 42,
+      omega: 0.8,
+      phiP: 0.5,
+      phiG: 0.5,
+    })) {
       results.push(state);
     }
     expect(results.length).toBe(7);

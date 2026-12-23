@@ -1,0 +1,103 @@
+{
+  "parameters": [
+    {
+      "name": "iterations",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Iterations", "es": "Iteraciones" },
+      "description": {
+        "en": "Maximum number of evolutionary generations to run.",
+        "es": "Número máximo de generaciones evolutivas a ejecutar."
+      }
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "default": 30,
+      "min": 4,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Population", "es": "Población" },
+      "description": {
+        "en": "Number of individuals in each generation.",
+        "es": "Número de individuos en cada generación."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 42,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Seed", "es": "Semilla" },
+      "description": {
+        "en": "Pseudo-random number generator seed for reproducible runs.",
+        "es": "Semilla del generador de números pseudoaleatorios para ejecuciones reproducibles."
+      }
+    },
+    {
+      "name": "verbose",
+      "type": "boolean",
+      "default": false,
+      "group": "common",
+      "label": { "en": "Verbose", "es": "Detallado" },
+      "description": {
+        "en": "Log generation progress to the console when enabled.",
+        "es": "Registra el progreso de cada generación en la consola cuando está habilitado."
+      }
+    },
+    {
+      "name": "elitistPercentage",
+      "type": "float",
+      "default": 0.3,
+      "min": 0.05,
+      "max": 1,
+      "step": 0.05,
+      "group": "algorithm",
+      "label": { "en": "Elitist %", "es": "% Elitista" },
+      "description": {
+        "en": "Fraction of top individuals selected to serve as parents for recombination.",
+        "es": "Fracción de los mejores individuos seleccionados como padres para la recombinación."
+      }
+    },
+    {
+      "name": "mutability",
+      "type": "float",
+      "default": 0.1,
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": { "en": "Mutability", "es": "Mutabilidad" },
+      "description": {
+        "en": "Fraction of genes randomly reassigned during mutation.",
+        "es": "Fracción de genes reasignados aleatoriamente durante la mutación."
+      }
+    },
+    {
+      "name": "fidelity",
+      "type": "boolean",
+      "default": true,
+      "group": "algorithm",
+      "label": { "en": "Fidelity", "es": "Fidelidad" },
+      "description": {
+        "en": "When enabled, pairs distinct elite parents in couples during crossover.",
+        "es": "Cuando está habilitado, empareja padres élite distintos en parejas durante el cruce."
+      }
+    },
+    {
+      "name": "mutationInParents",
+      "type": "boolean",
+      "default": true,
+      "group": "algorithm",
+      "label": { "en": "Mutation in Parents", "es": "Mutación en Padres" },
+      "description": {
+        "en": "Apply mutation to parents prior to crossover instead of to offspring afterward.",
+        "es": "Aplica mutación a los padres antes del cruce en lugar de a la descendencia después."
+      }
+    }
+  ]
+}

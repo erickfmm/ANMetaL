@@ -1,0 +1,21 @@
+{
+  "id": "f3",
+  "version": "2.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-1d",
+  "domain": "real",
+  "shortName": "F3",
+  "name": {
+    "en": "F3 (1D Shubert-Like Benchmark)",
+    "es": "F3 (Benchmark 1D Tipo Shubert)"
+  },
+  "description": {
+    "en": "One-dimensional highly multimodal trigonometric benchmark function on [-10, 10] with theoretical minimum -12.03125.",
+    "es": "Función benchmark trigonométrica unidimensional altamente multimodal en [-10, 10] con mínimo teórico -12.03125."
+  },
+  "tags": ["gold-standard", "benchmark", "nonlinear", "1d", "real", "minimization"],
+  "dimensions": 1,
+  "optimizationType": "min",
+  "theoreticalOptimum": -12.03125,
+  "defaultLimits": { "min": -10, "max": 10 }
+}

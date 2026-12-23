@@ -1,0 +1,207 @@
+export interface LocalizedText {
+  en: string;
+  es: string;
+  [lang: string]: string;
+}
+
+export type PluginCategory = "metaheuristic" | "optimizer" | "gold_standard";
+export type PluginDomain = "real" | "categorical" | "scalar";
+export type ParameterType =
+  | "integer"
+  | "float"
+  | "boolean"
+  | "string"
+  | "array"
+  | "function"
+  | "matrix";
+
+export interface ParameterDefinition {
+  name: string;
+  type: ParameterType;
+  default?: unknown;
+  min?: number;
+  max?: number;
+  step?: number;
+  nullable?: boolean;
+  required?: boolean;
+  group?: "common" | "algorithm" | "problem";
+  label: LocalizedText;
+  description: LocalizedText;
+}
+
+export interface ParametersSchema {
+  parameters: ParameterDefinition[];
+}
+
+export interface PluginLimits {
+  min: number | number[];
+  max: number | number[];
+}
+
+export interface PluginMeta {
+  id: string;
+  version: string;
+  category: PluginCategory;
+  subcategory: string;
+  domain: PluginDomain;
+  name: LocalizedText;
+  shortName: string;
+  description: LocalizedText;
+  tags: string[];
+  author?: string;
+  dimensions?: number | "n";
+  optimizationType?: "min" | "max";
+  theoreticalOptimum?: number | null;
+  defaultLimits?: PluginLimits | null;
+  supportsYielded?: boolean;
+  hasLeap?: boolean;
+}
+
+export type YieldResult = {
+  iteration: number;
+  bestFitness: number;
+  bestBinPoint: any[];
+  points: any[][];
+  fitnesses: number[];
+};
+
+export type RunResult = {
+  fitness: number;
+  point: any[];
+};
+
+export interface MetaheuristicProblemConfig {
+  minValue?: number;
+  maxValue?: number;
+  limits?: PluginLimits;
+  categorics?: (number | string)[][];
+  ndims: number;
+  toMax: boolean;
+  objectiveFunction: (point: any[]) => number | false;
+  repairFunction?: (point: any[]) => any[];
+  preprocessFunction?: (point: any[]) => any[];
+}
+
+export interface NormalizedMetaheuristicProblem {
+  minValue: number;
+  maxValue: number;
+  limits?: PluginLimits;
+  categorics?: (number | string)[][];
+  ndims: number;
+  toMax: boolean;
+  objectiveFunction: (point: any[]) => number | false;
+  repairFunction: (point: any[]) => any[];
+  preprocessFunction: (point: any[]) => any[];
+}
+
+export interface GoldStandardInstance {
+  readonly id: string;
+  readonly domain: PluginDomain;
+  readonly ndims: number;
+  readonly toMax: boolean;
+  readonly minValue?: number;
+  readonly maxValue?: number;
+  readonly limits?: PluginLimits;
+  readonly theoreticalOptimum?: number | null;
+  readonly optimizationType: "min" | "max";
+  readonly categorics?: (number | string)[][];
+  objectiveFunction(point: any[]): number | false;
+  preprocessFunction(point: any[]): any[];
+  repairFunction(point: any[]): any[];
+  isValid?(point: any[]): boolean;
+  [key: string]: any;
+}
+
+export interface MetaheuristicInstance {
+  run(params?: Record<string, unknown>): RunResult;
+  runYielded(params?: Record<string, unknown>): Generator<YieldResult>;
+}
+
+export interface BasePlugin {
+  readonly meta: PluginMeta;
+  readonly parameters: ParametersSchema;
+}
+
+export interface MetaheuristicPlugin extends BasePlugin {
+  readonly meta: PluginMeta & { category: "metaheuristic" };
+  create(
+    problem: MetaheuristicProblemConfig | GoldStandardInstance
+  ): MetaheuristicInstance;
+  run(
+    problem: MetaheuristicProblemConfig | GoldStandardInstance,
+    params?: Record<string, unknown>
+  ): RunResult;
+  runYielded(
+    problem: MetaheuristicProblemConfig | GoldStandardInstance,
+    params?: Record<string, unknown>
+  ): Generator<YieldResult>;
+}
+
+export interface OptimizerPlugin extends BasePlugin {
+  readonly meta: PluginMeta & { category: "optimizer" };
+  run(params: Record<string, unknown>): number;
+}
+
+export interface GoldStandardPlugin extends BasePlugin {
+  readonly meta: PluginMeta & { category: "gold_standard" };
+  create(params?: Record<string, unknown>): GoldStandardInstance;
+  evaluate(point: any[], params?: Record<string, unknown>): number | false;
+}
+
+export type AnyPlugin =
+  | MetaheuristicPlugin
+  | OptimizerPlugin
+  | GoldStandardPlugin;
+
+export interface MetaheuristicPluginImpl {
+  create(problem: NormalizedMetaheuristicProblem): MetaheuristicInstance;
+}
+
+export interface OptimizerPluginImpl {
+  run(params: Record<string, unknown>): number;
+}
+
+export interface GoldStandardPluginImpl {
+  create(params: Record<string, unknown>): GoldStandardInstance;
+  evaluate?(point: any[], params: Record<string, unknown>): number | false;
+}
+
+export type PluginImpl =
+  | MetaheuristicPluginImpl
+  | OptimizerPluginImpl
+  | GoldStandardPluginImpl;
+
+export interface PluginFilter {
+  category?: PluginCategory;
+  subcategory?: string;
+  domain?: PluginDomain;
+  dimensions?: number | "n";
+  tag?: string;
+}
+
+export interface LocalizedParameterDescription {
+  name: string;
+  type: ParameterType;
+  default?: unknown;
+  min?: number;
+  max?: number;
+  step?: number;
+  nullable?: boolean;
+  required?: boolean;
+  group?: "common" | "algorithm" | "problem";
+  label: string;
+  description: string;
+}
+
+export interface LocalizedPluginDescription {
+  id: string;
+  version: string;
+  category: PluginCategory;
+  subcategory: string;
+  domain: PluginDomain;
+  name: string;
+  shortName: string;
+  description: string;
+  tags: string[];
+  parameters: LocalizedParameterDescription[];
+}

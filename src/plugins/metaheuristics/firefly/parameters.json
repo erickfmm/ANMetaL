@@ -1,0 +1,95 @@
+{
+  "parameters": [
+    {
+      "name": "iterations",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Iterations", "es": "Iteraciones" },
+      "description": {
+        "en": "Maximum number of iterations to execute.",
+        "es": "Número máximo de iteraciones a ejecutar."
+      }
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "default": 30,
+      "min": 2,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Population", "es": "Población" },
+      "description": {
+        "en": "Number of fireflies in the swarm.",
+        "es": "Número de luciérnagas en el enjambre."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 0,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Seed", "es": "Semilla" },
+      "description": {
+        "en": "Pseudo-random number generator seed for reproducible runs.",
+        "es": "Semilla del generador de números pseudoaleatorios para ejecuciones reproducibles."
+      }
+    },
+    {
+      "name": "verbose",
+      "type": "boolean",
+      "default": false,
+      "group": "common",
+      "label": { "en": "Verbose", "es": "Detallado" },
+      "description": {
+        "en": "Log iteration progress to the console when enabled.",
+        "es": "Registra el progreso de cada iteración en la consola cuando está habilitado."
+      }
+    },
+    {
+      "name": "alpha",
+      "type": "float",
+      "default": 0.5,
+      "min": 0,
+      "max": 2,
+      "step": 0.05,
+      "group": "algorithm",
+      "label": { "en": "Randomization Parameter (Alpha)", "es": "Parámetro de Aleatorización (Alpha)" },
+      "description": {
+        "en": "Amplitude of the random perturbation step (decays geometrically each iteration).",
+        "es": "Amplitud del paso de perturbación aleatoria (decae geométricamente en cada iteración)."
+      }
+    },
+    {
+      "name": "beta0",
+      "type": "float",
+      "default": 1.0,
+      "min": 0,
+      "max": 5,
+      "step": 0.05,
+      "group": "algorithm",
+      "label": { "en": "Base Attractiveness (Beta0)", "es": "Atractivo Base (Beta0)" },
+      "description": {
+        "en": "Attractiveness between two fireflies at zero distance.",
+        "es": "Atractivo entre dos luciérnagas a distancia cero."
+      }
+    },
+    {
+      "name": "gamma",
+      "type": "float",
+      "default": 1.0,
+      "min": 0,
+      "max": 10,
+      "step": 0.05,
+      "group": "algorithm",
+      "label": { "en": "Light Absorption (Gamma)", "es": "Absorción de Luz (Gamma)" },
+      "description": {
+        "en": "Light absorption coefficient controlling how fast attractiveness decreases with distance.",
+        "es": "Coeficiente de absorción de luz que controla la rapidez con que disminuye el atractivo con la distancia."
+      }
+    }
+  ]
+}

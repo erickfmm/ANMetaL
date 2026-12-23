@@ -1,0 +1,21 @@
+{
+  "id": "sphere",
+  "version": "2.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-nd",
+  "domain": "real",
+  "shortName": "Sphere",
+  "name": {
+    "en": "Sphere Function (N-D)",
+    "es": "Función Esfera (N-D)"
+  },
+  "description": {
+    "en": "Convex, unimodal, separable N-dimensional sum-of-squares benchmark with global minimum 0 at the origin.",
+    "es": "Función benchmark N-dimensional convexa, unimodal y separable de suma de cuadrados con mínimo global 0 en el origen."
+  },
+  "tags": ["gold-standard", "benchmark", "nonlinear", "nd", "real", "minimization", "convex"],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": 0.0,
+  "defaultLimits": { "min": -100, "max": 100 }
+}

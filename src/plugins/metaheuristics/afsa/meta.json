@@ -1,0 +1,20 @@
+{
+  "id": "afsa",
+  "version": "2.0.0",
+  "category": "metaheuristic",
+  "subcategory": "swarm-intelligence",
+  "domain": "real",
+  "shortName": "AFSA",
+  "name": {
+    "en": "Artificial Fish Swarm Algorithm (AFSA)",
+    "es": "Algoritmo de Enjambre de Peces Artificiales (AFSA)"
+  },
+  "description": {
+    "en": "Swarm intelligence algorithm modeling fish behaviors including foraging (prey), swarming, following, random movement, and stagnation leaps.",
+    "es": "Algoritmo de inteligencia de enjambre que modela comportamientos de peces como búsqueda de alimento (presa), agrupamiento, seguimiento, movimiento aleatorio y saltos por estancamiento."
+  },
+  "author": "Erick Merino",
+  "tags": ["population", "real", "swarm", "continuous", "leap"],
+  "supportsYielded": true,
+  "hasLeap": true
+}

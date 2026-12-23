@@ -1,0 +1,18 @@
+{
+  "id": "newton",
+  "version": "2.0.0",
+  "category": "optimizer",
+  "subcategory": "root-finding",
+  "domain": "scalar",
+  "shortName": "Newton",
+  "name": {
+    "en": "Newton-Raphson Root-Finding Method",
+    "es": "Método de Newton-Raphson para Búsqueda de Raíces"
+  },
+  "description": {
+    "en": "Iterative gradient-based root-finding algorithm that approximates roots of a differentiable real-valued function.",
+    "es": "Algoritmo iterativo basado en derivadas que aproxima las raíces de una función real diferenciable."
+  },
+  "author": "Erick Merino",
+  "tags": ["single-solution", "numeric", "root-finding", "scalar"]
+}

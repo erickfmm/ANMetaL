@@ -1,0 +1,83 @@
+{
+  "parameters": [
+    {
+      "name": "iterations",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Iterations", "es": "Iteraciones" },
+      "description": {
+        "en": "Maximum number of optimization iterations to execute.",
+        "es": "Número máximo de iteraciones de optimización a ejecutar."
+      }
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "default": 30,
+      "min": 2,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Population", "es": "Población" },
+      "description": {
+        "en": "Number of candidate solutions in the population.",
+        "es": "Número de soluciones candidatas en la población."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 42,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Seed", "es": "Semilla" },
+      "description": {
+        "en": "Pseudo-random number generator seed for reproducible runs.",
+        "es": "Semilla del generador de números pseudoaleatorios para ejecuciones reproducibles."
+      }
+    },
+    {
+      "name": "stagnationVariation",
+      "type": "float",
+      "default": 0.2,
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": { "en": "Stagnation Variation", "es": "Variación de Estancamiento" },
+      "description": {
+        "en": "Minimum relative fitness change required before triggering a random leap.",
+        "es": "Cambio relativo mínimo en el fitness requerido antes de activar un salto aleatorio."
+      }
+    },
+    {
+      "name": "itsStagnation",
+      "type": "integer",
+      "default": 5,
+      "min": 1,
+      "step": 1,
+      "group": "algorithm",
+      "label": { "en": "Stagnation Iterations", "es": "Iteraciones de Estancamiento" },
+      "description": {
+        "en": "Interval of iterations between stagnation checks.",
+        "es": "Intervalo de iteraciones entre comprobaciones de estancamiento."
+      }
+    },
+    {
+      "name": "leapPercentage",
+      "type": "float",
+      "default": 0.5,
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": { "en": "Leap Percentage", "es": "Porcentaje de Salto" },
+      "description": {
+        "en": "Fraction of the population randomly relocated upon stagnation.",
+        "es": "Fracción de la población reubicada aleatoriamente ante estancamiento."
+      }
+    }
+  ]
+}

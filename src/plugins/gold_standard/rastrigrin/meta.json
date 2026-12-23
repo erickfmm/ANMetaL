@@ -1,0 +1,21 @@
+{
+  "id": "rastrigrin",
+  "version": "2.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-nd",
+  "domain": "real",
+  "shortName": "Rastrigrin",
+  "name": {
+    "en": "Rastrigin Function (N-D)",
+    "es": "Función de Rastrigin (N-D)"
+  },
+  "description": {
+    "en": "Highly multimodal N-dimensional benchmark function on [-5.12, 5.12]^n with cosine modulation and global minimum 0 at the origin.",
+    "es": "Función benchmark N-dimensional altamente multimodal en [-5.12, 5.12]^n con modulación cosenoidal y mínimo global 0 en el origen."
+  },
+  "tags": ["gold-standard", "benchmark", "nonlinear", "nd", "real", "minimization"],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": 0.0,
+  "defaultLimits": { "min": -5.12, "max": 5.12 }
+}

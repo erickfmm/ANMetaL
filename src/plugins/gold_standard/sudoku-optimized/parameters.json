@@ -1,0 +1,15 @@
+{
+  "parameters": [
+    {
+      "name": "initialState",
+      "type": "matrix",
+      "nullable": true,
+      "group": "problem",
+      "label": { "en": "Initial 9x9 Grid", "es": "Tablero Inicial 9x9" },
+      "description": {
+        "en": "Optional 9x9 matrix of integers (0 for empty cells, 1-9 for prefilled clues).",
+        "es": "Matriz opcional de 9x9 enteros (0 para celdas vacías, 1-9 para pistas prellenadas)."
+      }
+    }
+  ]
+}

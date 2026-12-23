@@ -1,0 +1,66 @@
+{
+  "parameters": [
+    {
+      "name": "iterations",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Iterations", "es": "Iteraciones" },
+      "description": {
+        "en": "Maximum number of foraging cycles to execute.",
+        "es": "Número máximo de ciclos de forrajeo a ejecutar."
+      }
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "default": 50,
+      "min": 4,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Population", "es": "Población" },
+      "description": {
+        "en": "Total colony size (half employed bees / food sources, half onlookers).",
+        "es": "Tamaño total de la colonia (mitad abejas obreras / fuentes de alimento, mitad observadoras)."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 0,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Seed", "es": "Semilla" },
+      "description": {
+        "en": "Pseudo-random number generator seed for reproducible runs.",
+        "es": "Semilla del generador de números pseudoaleatorios para ejecuciones reproducibles."
+      }
+    },
+    {
+      "name": "verbose",
+      "type": "boolean",
+      "default": false,
+      "group": "common",
+      "label": { "en": "Verbose", "es": "Detallado" },
+      "description": {
+        "en": "Log iteration progress to the console when enabled.",
+        "es": "Registra el progreso de cada iteración en la consola cuando está habilitado."
+      }
+    },
+    {
+      "name": "limit",
+      "type": "integer",
+      "default": 20,
+      "min": 1,
+      "step": 1,
+      "group": "algorithm",
+      "label": { "en": "Abandonment Limit", "es": "Límite de Abandono" },
+      "description": {
+        "en": "Maximum number of unsuccessful improvement trials before a food source is abandoned by a scout bee.",
+        "es": "Número máximo de intentos sin mejora antes de que una fuente de alimento sea abandonada por una abeja exploradora."
+      }
+    }
+  ]
+}

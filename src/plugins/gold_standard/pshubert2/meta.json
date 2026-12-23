@@ -1,0 +1,21 @@
+{
+  "id": "pshubert2",
+  "version": "2.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-2d",
+  "domain": "real",
+  "shortName": "Pshubert2",
+  "name": {
+    "en": "Penalized Shubert 2 Function",
+    "es": "Función Shubert Penalizada 2"
+  },
+  "description": {
+    "en": "2D penalized Shubert function with unit quadratic penalty centered around (-1.42513, -0.80032) and global minimum -186.73091.",
+    "es": "Función Shubert penalizada 2D con penalización cuadrática unitaria centrada en (-1.42513, -0.80032) y mínimo global -186.73091."
+  },
+  "tags": ["gold-standard", "benchmark", "nonlinear", "2d", "real", "minimization"],
+  "dimensions": 2,
+  "optimizationType": "min",
+  "theoreticalOptimum": -186.73091,
+  "defaultLimits": { "min": [-10, -10], "max": [10, 10] }
+}

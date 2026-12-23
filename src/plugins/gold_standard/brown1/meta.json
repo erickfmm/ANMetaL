@@ -1,0 +1,21 @@
+{
+  "id": "brown1",
+  "version": "2.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-nd",
+  "domain": "real",
+  "shortName": "Brown1",
+  "name": {
+    "en": "Brown 1 Function (N-D)",
+    "es": "Función Brown 1 (N-D)"
+  },
+  "description": {
+    "en": "N-dimensional nonlinear benchmark function on [-1, 4]^n combining quadratic and exponential interaction terms.",
+    "es": "Función benchmark no lineal N-dimensional en [-1, 4]^n que combina términos cuadráticos y de interacción exponencial."
+  },
+  "tags": ["gold-standard", "benchmark", "nonlinear", "nd", "real", "minimization"],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": 2.0,
+  "defaultLimits": { "min": -1, "max": 4 }
+}

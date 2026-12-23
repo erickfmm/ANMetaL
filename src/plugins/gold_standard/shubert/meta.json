@@ -1,0 +1,21 @@
+{
+  "id": "shubert",
+  "version": "2.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-2d",
+  "domain": "real",
+  "shortName": "Shubert",
+  "name": {
+    "en": "Shubert Function",
+    "es": "Función de Shubert"
+  },
+  "description": {
+    "en": "Highly multimodal 2D benchmark function with 760 local minima and 18 global minima equal to -186.73091.",
+    "es": "Función benchmark 2D altamente multimodal con 760 mínimos locales y 18 mínimos globales iguales a -186.73091."
+  },
+  "tags": ["gold-standard", "benchmark", "nonlinear", "2d", "real", "minimization"],
+  "dimensions": 2,
+  "optimizationType": "min",
+  "theoreticalOptimum": -186.73091,
+  "defaultLimits": { "min": [-10, -10], "max": [10, 10] }
+}

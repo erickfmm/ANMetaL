@@ -1,0 +1,20 @@
+{
+  "id": "cuckoo",
+  "version": "2.0.0",
+  "category": "metaheuristic",
+  "subcategory": "nature-inspired",
+  "domain": "real",
+  "shortName": "Cuckoo",
+  "name": {
+    "en": "Cuckoo Search",
+    "es": "Búsqueda del Cuco"
+  },
+  "description": {
+    "en": "Nature-inspired optimization algorithm combining Lévy flight exploration with brood parasitism and nest abandonment.",
+    "es": "Algoritmo de optimización bioinspirado que combina exploración por vuelos de Lévy con parasitismo de puesta y abandono de nidos."
+  },
+  "author": "Erick Merino",
+  "tags": ["population", "real", "nature-inspired", "continuous", "levy-flight"],
+  "supportsYielded": true,
+  "hasLeap": false
+}

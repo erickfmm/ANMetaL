@@ -1,0 +1,21 @@
+{
+  "id": "goldsteinprice",
+  "version": "2.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-2d",
+  "domain": "real",
+  "shortName": "Goldsteinprice",
+  "name": {
+    "en": "Goldstein-Price Function",
+    "es": "Función de Goldstein-Price"
+  },
+  "description": {
+    "en": "2D polynomial benchmark function on [-2, 2]^2 featuring several local minima and a global minimum of 3 at (0, -1).",
+    "es": "Función benchmark polinomial 2D en [-2, 2]^2 con varios mínimos locales y un mínimo global de 3 en (0, -1)."
+  },
+  "tags": ["gold-standard", "benchmark", "nonlinear", "2d", "real", "minimization"],
+  "dimensions": 2,
+  "optimizationType": "min",
+  "theoreticalOptimum": 3,
+  "defaultLimits": { "min": [-2, -2], "max": [2, 2] }
+}
