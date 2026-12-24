@@ -15,6 +15,16 @@
   },
   "author": "Erick Merino",
   "tags": ["population", "real", "physics-inspired", "continuous"],
+  "references": [
+    {
+      "doi": "10.1016/j.ins.2012.08.023",
+      "role": "original",
+      "title": "Black hole: A new heuristic optimization approach for data clustering",
+      "authors": ["Abdolreza Hatamlou"],
+      "year": 2013,
+      "venue": "Information Sciences 222, 175-184"
+    }
+  ],
   "supportsYielded": true,
   "hasLeap": false
 }

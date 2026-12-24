@@ -15,6 +15,24 @@
   },
   "author": "Erick Merino",
   "tags": ["population", "real", "swarm", "continuous"],
+  "references": [
+    {
+      "doi": "10.1109/3477.484436",
+      "role": "original",
+      "title": "Ant system: optimization by a colony of cooperating agents",
+      "authors": ["M. Dorigo", "V. Maniezzo", "A. Colorni"],
+      "year": 1996,
+      "venue": "IEEE Transactions on Systems, Man, and Cybernetics, Part B (Cybernetics) 26(1), 29-41"
+    },
+    {
+      "doi": "10.1016/j.ejor.2006.06.046",
+      "role": "related",
+      "title": "Ant colony optimization for continuous domains",
+      "authors": ["Krzysztof Socha", "Marco Dorigo"],
+      "year": 2008,
+      "venue": "European Journal of Operational Research 185(3), 1155-1173"
+    }
+  ],
   "supportsYielded": true,
   "hasLeap": false
 }

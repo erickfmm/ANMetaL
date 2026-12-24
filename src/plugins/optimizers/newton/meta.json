@@ -14,5 +14,31 @@
     "es": "Algoritmo iterativo basado en derivadas que aproxima las raíces de una función real diferenciable."
   },
   "author": "Erick Merino",
-  "tags": ["single-solution", "numeric", "root-finding", "scalar"]
+  "tags": ["single-solution", "numeric", "root-finding", "scalar"],
+  "references": [
+    {
+      "doi": "10.3931/e-rara-13516",
+      "role": "original",
+      "title": "Analysis aequationum universalis seu ad aequationes algebraicas resolvendas methodus generalis, & expedita, ex nova infinitarum serierum methodo, deducta ac demonstrata",
+      "authors": ["Joseph Raphson"],
+      "year": 1697,
+      "venue": "e-rara (ETH-Bibliothek)"
+    },
+    {
+      "doi": "10.3931/e-rara-100311",
+      "role": "original",
+      "title": "Philosophiae Naturalis Principia Mathematica",
+      "authors": ["Isaac Newton"],
+      "year": 1687,
+      "venue": "e-rara (ETH-Bibliothek)"
+    },
+    {
+      "doi": "10.1137/1037125",
+      "role": "alternative",
+      "title": "Historical Development of the Newton-Raphson Method",
+      "authors": ["Tjalling J. Ypma"],
+      "year": 1995,
+      "venue": "SIAM Review 37(4), 531-551"
+    }
+  ]
 }

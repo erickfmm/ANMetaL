@@ -14,6 +14,24 @@
     "es": "Función benchmark 2D altamente multimodal con 760 mínimos locales y 18 mínimos globales iguales a -186.73091."
   },
   "tags": ["gold-standard", "benchmark", "nonlinear", "2d", "real", "minimization"],
+  "references": [
+    {
+      "doi": "10.1007/s00521-017-3088-3",
+      "role": "source",
+      "title": "Applying modified cuckoo search algorithm for solving systems of nonlinear equations",
+      "authors": ["Xinming Zhang", "Qian Wan", "Youhua Fan"],
+      "year": 2019,
+      "venue": "Neural Computing and Applications 31(2), 553-576"
+    },
+    {
+      "doi": "10.1137/0709036",
+      "role": "original",
+      "title": "A Sequential Method Seeking the Global Maximum of a Function",
+      "authors": ["Bruno O. Shubert"],
+      "year": 1972,
+      "venue": "SIAM Journal on Numerical Analysis 9(3), 379-388"
+    }
+  ],
   "dimensions": 2,
   "optimizationType": "min",
   "theoreticalOptimum": -186.73091,

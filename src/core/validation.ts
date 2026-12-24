@@ -15,10 +15,13 @@ import type {
   ParametersSchema,
   PluginImpl,
   PluginMeta,
+  PluginReference,
 } from "./types";
 
 const VALID_CATEGORIES = new Set(["metaheuristic", "optimizer", "gold_standard"]);
 const VALID_DOMAINS = new Set(["real", "categorical", "scalar"]);
+const VALID_REFERENCE_ROLES = new Set(["original", "source", "alternative", "related"]);
+const DOI_PATTERN = /^10\.\d{4,9}\/\S+$/i;
 const VALID_PARAM_TYPES = new Set([
   "integer",
   "float",
@@ -42,6 +45,79 @@ export function validateLocalizedText(
   }
   if (typeof obj.es !== "string" || obj.es.trim().length === 0) {
     throw new Error(`Missing or empty Spanish ("es") text at "${fieldPath}"`);
+  }
+}
+
+export function validateDoi(doi: unknown, fieldPath: string): asserts doi is string {
+  if (typeof doi !== "string" || !DOI_PATTERN.test(doi)) {
+    throw new Error(
+      `Invalid DOI at "${fieldPath}": expected "10.<registrant>/<suffix>"`
+    );
+  }
+}
+
+export function validatePluginReferences(
+  references: unknown,
+  pluginId: string
+): asserts references is PluginReference[] {
+  if (!Array.isArray(references)) {
+    throw new Error(`Plugin "${pluginId}" references must be an array`);
+  }
+  const seen = new Set<string>();
+  for (let i = 0; i < references.length; i++) {
+    const ref = references[i] as Record<string, unknown>;
+    const fieldPath = `${pluginId}.references[${i}]`;
+    if (!ref || typeof ref !== "object") {
+      throw new Error(`Plugin "${pluginId}" reference[${i}] must be an object`);
+    }
+    validateDoi(ref.doi, `${fieldPath}.doi`);
+    const key = ref.doi.toLowerCase();
+    if (seen.has(key)) {
+      throw new Error(
+        `Plugin "${pluginId}" has duplicate reference DOI "${ref.doi}"`
+      );
+    }
+    seen.add(key);
+    if (typeof ref.role !== "string" || !VALID_REFERENCE_ROLES.has(ref.role)) {
+      throw new Error(
+        `Reference "${ref.doi}" has invalid role "${String(ref.role)}"`
+      );
+    }
+    if (typeof ref.title !== "string" || ref.title.trim().length === 0) {
+      throw new Error(`Reference "${ref.doi}" must have a non-empty string "title"`);
+    }
+    if (
+      !Array.isArray(ref.authors) ||
+      ref.authors.length === 0 ||
+      !ref.authors.every(
+        (author) => typeof author === "string" && author.trim().length > 0
+      )
+    ) {
+      throw new Error(`Reference "${ref.doi}" must have a non-empty "authors" array`);
+    }
+    if (
+      typeof ref.year !== "number" ||
+      !Number.isInteger(ref.year) ||
+      ref.year < 1
+    ) {
+      throw new Error(`Reference "${ref.doi}" must have an integer "year"`);
+    }
+    if (typeof ref.venue !== "string" || ref.venue.trim().length === 0) {
+      throw new Error(`Reference "${ref.doi}" must have a non-empty string "venue"`);
+    }
+    if (ref.retracted !== undefined && typeof ref.retracted !== "boolean") {
+      throw new Error(`Reference "${ref.doi}" "retracted" must be a boolean`);
+    }
+    if (ref.retracted === true) {
+      validateDoi(ref.retractionDoi, `${fieldPath}.retractionDoi`);
+      if ((ref.retractionDoi as string).toLowerCase() === key) {
+        throw new Error(
+          `Reference "${ref.doi}" retractionDoi must differ from its doi`
+        );
+      }
+    } else if (ref.retractionDoi !== undefined) {
+      validateDoi(ref.retractionDoi, `${fieldPath}.retractionDoi`);
+    }
   }
 }
 
@@ -76,6 +152,9 @@ export function validatePluginMeta(meta: unknown): asserts meta is PluginMeta {
   }
   validateLocalizedText(m.name, `${id}.meta.name`);
   validateLocalizedText(m.description, `${id}.meta.description`);
+  if (m.references !== undefined) {
+    validatePluginReferences(m.references, id);
+  }
 }
 
 export function validateParametersSchema(

@@ -14,6 +14,24 @@
     "es": "Función benchmark polinomial 2D en [-2, 2]^2 con varios mínimos locales y un mínimo global de 3 en (0, -1)."
   },
   "tags": ["gold-standard", "benchmark", "nonlinear", "2d", "real", "minimization"],
+  "references": [
+    {
+      "doi": "10.1007/s00521-017-3088-3",
+      "role": "source",
+      "title": "Applying modified cuckoo search algorithm for solving systems of nonlinear equations",
+      "authors": ["Xinming Zhang", "Qian Wan", "Youhua Fan"],
+      "year": 2019,
+      "venue": "Neural Computing and Applications 31(2), 553-576"
+    },
+    {
+      "doi": "10.1090/S0025-5718-1971-0312365-X",
+      "role": "original",
+      "title": "On descent from local minima",
+      "authors": ["A. A. Goldstein", "J. F. Price"],
+      "year": 1971,
+      "venue": "Mathematics of Computation 25(115), 569-574"
+    }
+  ],
   "dimensions": 2,
   "optimizationType": "min",
   "theoreticalOptimum": 3,

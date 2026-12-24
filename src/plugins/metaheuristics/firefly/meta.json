@@ -15,6 +15,16 @@
   },
   "author": "Erick Merino",
   "tags": ["population", "real", "swarm", "continuous", "nature-inspired"],
+  "references": [
+    {
+      "doi": "10.1007/978-3-642-04944-6_14",
+      "role": "original",
+      "title": "Firefly Algorithms for Multimodal Optimization",
+      "authors": ["Xin-She Yang"],
+      "year": 2009,
+      "venue": "Stochastic Algorithms: Foundations and Applications (SAGA 2009) (Springer), pp. 169-178"
+    }
+  ],
   "supportsYielded": true,
   "hasLeap": false
 }

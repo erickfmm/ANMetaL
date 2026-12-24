@@ -14,6 +14,26 @@
     "es": "Función benchmark multimodal engañosa N-dimensional en [-500, 500]^n donde el mínimo global (0) está geométricamente distante de los siguientes mejores mínimos locales."
   },
   "tags": ["gold-standard", "benchmark", "nonlinear", "nd", "real", "minimization"],
+  "references": [
+    {
+      "doi": "10.1007/s00521-018-3512-3",
+      "role": "source",
+      "title": "An Improved dynamic self-adaption cuckoo search algorithm based on collaboration between subpopulations",
+      "authors": ["Hui-sheng Ma", "Shu-xia Li", "Shu-fang Li", "Zheng-nan Lv", "Jie-sheng Wang"],
+      "year": 2019,
+      "venue": "Neural Computing and Applications 31(5), 1375-1389",
+      "retracted": true,
+      "retractionDoi": "10.1007/s00521-024-10078-5"
+    },
+    {
+      "doi": "10.1007/978-3-0348-5927-1",
+      "role": "original",
+      "title": "Numerische Optimierung von Computer-Modellen mittels der Evolutionsstrategie",
+      "authors": ["Hans-Paul Schwefel"],
+      "year": 1977,
+      "venue": "Birkhäuser Basel"
+    }
+  ],
   "dimensions": "n",
   "optimizationType": "min",
   "theoreticalOptimum": 0.0,

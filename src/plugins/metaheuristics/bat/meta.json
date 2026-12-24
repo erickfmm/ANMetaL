@@ -15,6 +15,16 @@
   },
   "author": "Erick Merino",
   "tags": ["population", "real", "swarm", "continuous", "nature-inspired"],
+  "references": [
+    {
+      "doi": "10.1007/978-3-642-12538-6_6",
+      "role": "original",
+      "title": "A New Metaheuristic Bat-Inspired Algorithm",
+      "authors": ["Xin-She Yang"],
+      "year": 2010,
+      "venue": "Nature Inspired Cooperative Strategies for Optimization (NICSO 2010) (Springer), pp. 65-74"
+    }
+  ],
   "supportsYielded": true,
   "hasLeap": false
 }

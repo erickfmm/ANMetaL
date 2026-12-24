@@ -14,6 +14,16 @@
     "es": "Función Shubert penalizada 2D con penalización cuadrática 0.5 centrada en (-1.42513, -0.80032) y mínimo global -186.73091."
   },
   "tags": ["gold-standard", "benchmark", "nonlinear", "2d", "real", "minimization"],
+  "references": [
+    {
+      "doi": "10.1007/s00521-017-3088-3",
+      "role": "source",
+      "title": "Applying modified cuckoo search algorithm for solving systems of nonlinear equations",
+      "authors": ["Xinming Zhang", "Qian Wan", "Youhua Fan"],
+      "year": 2019,
+      "venue": "Neural Computing and Applications 31(2), 553-576"
+    }
+  ],
   "dimensions": 2,
   "optimizationType": "min",
   "theoreticalOptimum": -186.73091,

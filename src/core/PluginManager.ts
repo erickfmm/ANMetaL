@@ -134,6 +134,10 @@ export class PluginManager {
       shortName: plugin.meta.shortName,
       description: getLocalizedText(plugin.meta.description, lang),
       tags: [...plugin.meta.tags],
+      references: (plugin.meta.references ?? []).map((ref) => ({
+        ...ref,
+        authors: [...ref.authors],
+      })),
       parameters: plugin.parameters.parameters.map((p) => ({
         name: p.name,
         type: p.type,

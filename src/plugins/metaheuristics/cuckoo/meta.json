@@ -15,6 +15,24 @@
   },
   "author": "Erick Merino",
   "tags": ["population", "real", "nature-inspired", "continuous", "levy-flight"],
+  "references": [
+    {
+      "doi": "10.1109/NABIC.2009.5393690",
+      "role": "original",
+      "title": "Cuckoo Search via Lévy flights",
+      "authors": ["Xin-She Yang", "Suash Deb"],
+      "year": 2009,
+      "venue": "2009 World Congress on Nature & Biologically Inspired Computing (NaBIC), pp. 210-214"
+    },
+    {
+      "doi": "10.1504/IJMMNO.2010.035430",
+      "role": "related",
+      "title": "Engineering optimisation by cuckoo search",
+      "authors": ["Xin She Yang", "Suash Deb"],
+      "year": 2010,
+      "venue": "International Journal of Mathematical Modelling and Numerical Optimisation 1(4), 330"
+    }
+  ],
   "supportsYielded": true,
   "hasLeap": false
 }

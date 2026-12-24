@@ -14,8 +14,28 @@
     "es": "Función benchmark multimodal N-dimensional en [0, pi]^n caracterizada por crestas y valles pronunciados controlados por m = 10."
   },
   "tags": ["gold-standard", "benchmark", "nonlinear", "nd", "real", "minimization"],
+  "references": [
+    {
+      "doi": "10.1007/s00521-018-3512-3",
+      "role": "source",
+      "title": "An Improved dynamic self-adaption cuckoo search algorithm based on collaboration between subpopulations",
+      "authors": ["Hui-sheng Ma", "Shu-xia Li", "Shu-fang Li", "Zheng-nan Lv", "Jie-sheng Wang"],
+      "year": 2019,
+      "venue": "Neural Computing and Applications 31(5), 1375-1389",
+      "retracted": true,
+      "retractionDoi": "10.1007/s00521-024-10078-5"
+    },
+    {
+      "doi": "10.1007/978-3-662-03315-9",
+      "role": "original",
+      "title": "Genetic Algorithms + Data Structures = Evolution Programs",
+      "authors": ["Zbigniew Michalewicz"],
+      "year": 1996,
+      "venue": "Springer Berlin Heidelberg"
+    }
+  ],
   "dimensions": "n",
   "optimizationType": "min",
-  "theoreticalOptimum": 0.0,
+  "theoreticalOptimum": -1.8013,
   "defaultLimits": { "min": 0, "max": 3.141592653589793 }
 }

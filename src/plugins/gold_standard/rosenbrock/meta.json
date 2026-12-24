@@ -14,6 +14,26 @@
     "es": "Función benchmark clásica no convexa N-dimensional con un estrecho valle parabólico curvo y mínimo global 0 en x = (1, ..., 1)."
   },
   "tags": ["gold-standard", "benchmark", "nonlinear", "nd", "real", "minimization"],
+  "references": [
+    {
+      "doi": "10.1007/s00521-018-3512-3",
+      "role": "source",
+      "title": "An Improved dynamic self-adaption cuckoo search algorithm based on collaboration between subpopulations",
+      "authors": ["Hui-sheng Ma", "Shu-xia Li", "Shu-fang Li", "Zheng-nan Lv", "Jie-sheng Wang"],
+      "year": 2019,
+      "venue": "Neural Computing and Applications 31(5), 1375-1389",
+      "retracted": true,
+      "retractionDoi": "10.1007/s00521-024-10078-5"
+    },
+    {
+      "doi": "10.1093/comjnl/3.3.175",
+      "role": "original",
+      "title": "An Automatic Method for Finding the Greatest or Least Value of a Function",
+      "authors": ["H. H. Rosenbrock"],
+      "year": 1960,
+      "venue": "The Computer Journal 3(3), 175-184"
+    }
+  ],
   "dimensions": "n",
   "optimizationType": "min",
   "theoreticalOptimum": 0.0,

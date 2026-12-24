@@ -3,7 +3,7 @@ import { createNonlinearBenchmarkImpl } from "../../../core/nonlinearHelper";
 export default createNonlinearBenchmarkImpl({
   id: "michalewicz",
   limits: { min: 0, max: Math.PI },
-  theoreticalOptimum: 0.0,
+  theoreticalOptimum: -1.8013,
   func(x: number[]): number {
     const m = 10;
     let result = 0;

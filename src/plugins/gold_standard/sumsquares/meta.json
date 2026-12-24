@@ -14,6 +14,18 @@
     "es": "Función benchmark N-dimensional convexa y unimodal que pondera cada coordenada al cuadrado por su índice de dimensión, con mínimo global 0 en el origen."
   },
   "tags": ["gold-standard", "benchmark", "nonlinear", "nd", "real", "minimization", "convex"],
+  "references": [
+    {
+      "doi": "10.1007/s00521-018-3512-3",
+      "role": "source",
+      "title": "An Improved dynamic self-adaption cuckoo search algorithm based on collaboration between subpopulations",
+      "authors": ["Hui-sheng Ma", "Shu-xia Li", "Shu-fang Li", "Zheng-nan Lv", "Jie-sheng Wang"],
+      "year": 2019,
+      "venue": "Neural Computing and Applications 31(5), 1375-1389",
+      "retracted": true,
+      "retractionDoi": "10.1007/s00521-024-10078-5"
+    }
+  ],
   "dimensions": "n",
   "optimizationType": "min",
   "theoreticalOptimum": 0.0,

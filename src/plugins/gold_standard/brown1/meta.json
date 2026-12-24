@@ -14,6 +14,24 @@
     "es": "Función benchmark no lineal N-dimensional en [-1, 4]^n que combina términos cuadráticos y de interacción exponencial."
   },
   "tags": ["gold-standard", "benchmark", "nonlinear", "nd", "real", "minimization"],
+  "references": [
+    {
+      "doi": "10.1007/s00521-017-3088-3",
+      "role": "source",
+      "title": "Applying modified cuckoo search algorithm for solving systems of nonlinear equations",
+      "authors": ["Xinming Zhang", "Qian Wan", "Youhua Fan"],
+      "year": 2019,
+      "venue": "Neural Computing and Applications 31(2), 553-576"
+    },
+    {
+      "doi": "10.1016/B978-0-12-148950-2.50013-4",
+      "role": "original",
+      "title": "Computer Oriented Algorithms for Solving Systems of Simultaneous Nonlinear Algebraic Equations",
+      "authors": ["Kenneth M. Brown"],
+      "year": 1973,
+      "venue": "Numerical Solution of Systems of Nonlinear Algebraic Equations (Elsevier), pp. 281-348"
+    }
+  ],
   "dimensions": "n",
   "optimizationType": "min",
   "theoreticalOptimum": 2.0,

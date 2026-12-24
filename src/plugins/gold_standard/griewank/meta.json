@@ -14,6 +14,26 @@
     "es": "Función benchmark N-dimensional altamente multimodal en [-600, 600]^n con numerosos mínimos locales distribuidos regularmente y mínimo global 0 en el origen."
   },
   "tags": ["gold-standard", "benchmark", "nonlinear", "nd", "real", "minimization"],
+  "references": [
+    {
+      "doi": "10.1007/s00521-018-3512-3",
+      "role": "source",
+      "title": "An Improved dynamic self-adaption cuckoo search algorithm based on collaboration between subpopulations",
+      "authors": ["Hui-sheng Ma", "Shu-xia Li", "Shu-fang Li", "Zheng-nan Lv", "Jie-sheng Wang"],
+      "year": 2019,
+      "venue": "Neural Computing and Applications 31(5), 1375-1389",
+      "retracted": true,
+      "retractionDoi": "10.1007/s00521-024-10078-5"
+    },
+    {
+      "doi": "10.1007/BF00933356",
+      "role": "original",
+      "title": "Generalized descent for global optimization",
+      "authors": ["A. O. Griewank"],
+      "year": 1981,
+      "venue": "Journal of Optimization Theory and Applications 34(1), 11-39"
+    }
+  ],
   "dimensions": "n",
   "optimizationType": "min",
   "theoreticalOptimum": 0.0,

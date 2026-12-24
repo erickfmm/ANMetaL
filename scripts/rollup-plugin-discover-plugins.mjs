@@ -6,6 +6,66 @@ const RESOLVED_VIRTUAL_ID = "\0" + VIRTUAL_ID;
 
 const VALID_CATEGORIES = new Set(["metaheuristic", "optimizer", "gold_standard"]);
 const VALID_DOMAINS = new Set(["real", "categorical", "scalar"]);
+const VALID_REFERENCE_ROLES = new Set(["original", "source", "alternative", "related"]);
+const DOI_PATTERN = /^10\.\d{4,9}\/\S+$/i;
+
+function assertDoi(doi, label) {
+  if (typeof doi !== "string" || !DOI_PATTERN.test(doi)) {
+    throw new Error(
+      `[anmetal-discovery] Invalid DOI at ${label}: expected "10.<registrant>/<suffix>"`
+    );
+  }
+}
+
+function validateReferences(references, pluginId) {
+  if (!Array.isArray(references)) {
+    throw new Error(`[anmetal-discovery] Plugin "${pluginId}" references must be an array`);
+  }
+  const seen = new Set();
+  for (let i = 0; i < references.length; i++) {
+    const ref = references[i];
+    const fieldPath = `${pluginId}.references[${i}]`;
+    if (!ref || typeof ref !== "object") {
+      throw new Error(`[anmetal-discovery] Plugin "${pluginId}" reference[${i}] must be an object`);
+    }
+    assertDoi(ref.doi, `${fieldPath}.doi`);
+    const key = ref.doi.toLowerCase();
+    if (seen.has(key)) {
+      throw new Error(`[anmetal-discovery] Plugin "${pluginId}" has duplicate reference DOI "${ref.doi}"`);
+    }
+    seen.add(key);
+    if (typeof ref.role !== "string" || !VALID_REFERENCE_ROLES.has(ref.role)) {
+      throw new Error(`[anmetal-discovery] Reference "${ref.doi}" has invalid role "${String(ref.role)}"`);
+    }
+    if (typeof ref.title !== "string" || !ref.title.trim()) {
+      throw new Error(`[anmetal-discovery] Reference "${ref.doi}" must have a non-empty string "title"`);
+    }
+    if (
+      !Array.isArray(ref.authors) ||
+      ref.authors.length === 0 ||
+      !ref.authors.every((author) => typeof author === "string" && author.trim())
+    ) {
+      throw new Error(`[anmetal-discovery] Reference "${ref.doi}" must have a non-empty "authors" array`);
+    }
+    if (typeof ref.year !== "number" || !Number.isInteger(ref.year) || ref.year < 1) {
+      throw new Error(`[anmetal-discovery] Reference "${ref.doi}" must have an integer "year"`);
+    }
+    if (typeof ref.venue !== "string" || !ref.venue.trim()) {
+      throw new Error(`[anmetal-discovery] Reference "${ref.doi}" must have a non-empty string "venue"`);
+    }
+    if (ref.retracted !== undefined && typeof ref.retracted !== "boolean") {
+      throw new Error(`[anmetal-discovery] Reference "${ref.doi}" "retracted" must be a boolean`);
+    }
+    if (ref.retracted === true) {
+      assertDoi(ref.retractionDoi, `${fieldPath}.retractionDoi`);
+      if (ref.retractionDoi.toLowerCase() === key) {
+        throw new Error(`[anmetal-discovery] Reference "${ref.doi}" retractionDoi must differ from its doi`);
+      }
+    } else if (ref.retractionDoi !== undefined) {
+      assertDoi(ref.retractionDoi, `${fieldPath}.retractionDoi`);
+    }
+  }
+}
 
 function assertLocalized(obj, label) {
   if (!obj || typeof obj !== "object") {
@@ -31,6 +91,9 @@ function validateDiscoveredPackage(dir, meta, params) {
   }
   assertLocalized(meta.name, `${meta.id}.meta.name`);
   assertLocalized(meta.description, `${meta.id}.meta.description`);
+  if (meta.references !== undefined) {
+    validateReferences(meta.references, meta.id);
+  }
 
   if (!params || typeof params !== "object" || !Array.isArray(params.parameters)) {
     throw new Error(`[anmetal-discovery] Invalid parameters.json in ${dir}: missing "parameters" array`);

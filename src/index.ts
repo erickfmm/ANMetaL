@@ -6,9 +6,11 @@ export {
   getLocalizedText,
   normalizeProblemConfig,
   resolveParameters,
+  validateDoi,
   validateLocalizedText,
   validateParametersSchema,
   validatePluginMeta,
+  validatePluginReferences,
 } from "./core/validation";
 
 export type {
@@ -36,6 +38,8 @@ export type {
   PluginImpl,
   PluginLimits,
   PluginMeta,
+  PluginReference,
+  PluginReferenceRole,
   RunResult,
   YieldResult,
 } from "./core/types";

@@ -162,3 +162,24 @@ describe("sudoku & sudoku-optimized gold standard plugins", () => {
     expect(typeof fitness).toBe("number");
   });
 });
+
+describe("michalewicz gold standard plugin", () => {
+  const plugin = ANMetaL.plugins.getGoldStandard("michalewicz");
+  const inst = plugin.create();
+
+  it("has theoreticalOptimum = -1.8013 for the default 2-D case", () => {
+    expect(inst.theoreticalOptimum).toBe(-1.8013);
+    // Minimizer for m = 10, n = 2 is at about (2.2029, pi / 2)
+    expect(plugin.evaluate([2.2029055, Math.PI / 2])).toBeCloseTo(-1.8013034, 5);
+  });
+});
+
+describe("quartic gold standard plugin", () => {
+  const plugin = ANMetaL.plugins.getGoldStandard("quartic");
+  const inst = plugin.create();
+
+  it("has theoreticalOptimum = 0.83333 (5/6) at the origin for the default 2-D case", () => {
+    expect(inst.theoreticalOptimum).toBe(0.83333);
+    expect(plugin.evaluate([0, 0])).toBeCloseTo(5 / 6, 10);
+  });
+});

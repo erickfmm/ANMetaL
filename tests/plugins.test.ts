@@ -49,6 +49,101 @@ describe("Proactive Plugin Discovery & Metadata", () => {
     }
   });
 
+  it("declares references with valid DOIs for every plugin that has a publication", () => {
+    const all = ANMetaL.plugins.list();
+    const withRefs = all.filter(
+      (plugin) => plugin.meta.references && plugin.meta.references.length > 0
+    );
+    expect(withRefs.length).toBe(39);
+
+    const retracted = all.filter((plugin) =>
+      (plugin.meta.references ?? []).some((ref) => ref.retracted === true)
+    );
+    expect(retracted.map((p) => p.meta.id).sort()).toEqual([
+      "griewank",
+      "michalewicz",
+      "penalty",
+      "quartic",
+      "rastrigrin",
+      "rosenbrock",
+      "schwefel",
+      "sphere",
+      "sumsquares",
+    ]);
+
+    for (const plugin of all) {
+      for (const ref of plugin.meta.references ?? []) {
+        expect(ref.doi).toMatch(/^10\.\d{4,9}\/\S+$/);
+        expect(["original", "source", "alternative", "related"]).toContain(ref.role);
+        expect(ref.authors.length).toBeGreaterThan(0);
+        if (ref.retracted) {
+          expect(ref.retractionDoi).toMatch(/^10\.\d{4,9}\/\S+$/);
+        }
+      }
+    }
+  });
+
+  it("exposes references through describe() as a defensive copy", () => {
+    const descEn = ANMetaL.plugins.describe("rosenbrock", "en");
+    expect(descEn.references).toHaveLength(2);
+    expect(descEn.references[0]).toMatchObject({
+      doi: "10.1007/s00521-018-3512-3",
+      role: "source",
+      retracted: true,
+      retractionDoi: "10.1007/s00521-024-10078-5",
+    });
+    expect(descEn.references[1]).toMatchObject({
+      doi: "10.1093/comjnl/3.3.175",
+      role: "original",
+      authors: ["H. H. Rosenbrock"],
+    });
+
+    descEn.references[1].authors.push("Mutated");
+    expect(ANMetaL.plugins.describe("rosenbrock", "en").references[1].authors).toEqual([
+      "H. H. Rosenbrock",
+    ]);
+    expect(ANMetaL.plugins.describe("greedy", "en").references).toEqual([]);
+  });
+
+  it("rejects malformed DOIs, invalid roles, unflagged retractions, and duplicate DOIs", () => {
+    const base = {
+      id: "bad-ref-plugin",
+      version: "1.0.0",
+      category: "optimizer",
+      subcategory: "test",
+      domain: "scalar",
+      shortName: "BadRef",
+      name: { en: "Bad Ref", es: "Ref Mala" },
+      description: { en: "Bad reference", es: "Referencia mala" },
+      tags: [],
+    };
+    const ref = {
+      doi: "10.1000/xyz123",
+      role: "original",
+      title: "Some paper",
+      authors: ["A. Author"],
+      year: 2020,
+      venue: "Some Journal",
+    };
+
+    expect(() => ANMetaL.validatePluginMeta({ ...base, references: [ref] })).not.toThrow();
+    expect(() =>
+      ANMetaL.validatePluginMeta({ ...base, references: [{ ...ref, doi: "not-a-doi" }] })
+    ).toThrow(/Invalid DOI/);
+    expect(() =>
+      ANMetaL.validatePluginMeta({ ...base, references: [{ ...ref, role: "citation" }] })
+    ).toThrow(/invalid role/);
+    expect(() =>
+      ANMetaL.validatePluginMeta({ ...base, references: [{ ...ref, retracted: true }] })
+    ).toThrow(/retractionDoi/);
+    expect(() =>
+      ANMetaL.validatePluginMeta({
+        ...base,
+        references: [ref, { ...ref, doi: ref.doi.toUpperCase() }],
+      })
+    ).toThrow(/duplicate reference DOI/);
+  });
+
   it("supports filtering plugins by category, subcategory, domain, dimensions, and tag", () => {
     const realMhs = ANMetaL.plugins.listMetaheuristics({ domain: "real" });
     expect(realMhs.length).toBe(12);

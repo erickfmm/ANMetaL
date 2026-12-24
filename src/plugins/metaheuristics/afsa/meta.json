@@ -15,6 +15,16 @@
   },
   "author": "Erick Merino",
   "tags": ["population", "real", "swarm", "continuous", "leap"],
+  "references": [
+    {
+      "doi": "10.1007/s10462-012-9342-2",
+      "role": "alternative",
+      "title": "Artificial fish swarm algorithm: a survey of the state-of-the-art, hybridization, combinatorial and indicative applications",
+      "authors": ["Mehdi Neshat", "Ghodrat Sepidnam", "Mehdi Sargolzaei", "Adel Najaran Toosi"],
+      "year": 2014,
+      "venue": "Artificial Intelligence Review 42(4), 965-997"
+    }
+  ],
   "supportsYielded": true,
   "hasLeap": true
 }

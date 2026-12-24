@@ -38,6 +38,19 @@ export interface PluginLimits {
   max: number | number[];
 }
 
+export type PluginReferenceRole = "original" | "source" | "alternative" | "related";
+
+export interface PluginReference {
+  doi: string;
+  role: PluginReferenceRole;
+  title: string;
+  authors: string[];
+  year: number;
+  venue: string;
+  retracted?: boolean;
+  retractionDoi?: string;
+}
+
 export interface PluginMeta {
   id: string;
   version: string;
@@ -48,6 +61,7 @@ export interface PluginMeta {
   shortName: string;
   description: LocalizedText;
   tags: string[];
+  references?: PluginReference[];
   author?: string;
   dimensions?: number | "n";
   optimizationType?: "min" | "max";
@@ -203,5 +217,6 @@ export interface LocalizedPluginDescription {
   shortName: string;
   description: string;
   tags: string[];
+  references: PluginReference[];
   parameters: LocalizedParameterDescription[];
 }

@@ -15,6 +15,24 @@
   },
   "author": "Erick Merino",
   "tags": ["population", "real", "swarm", "continuous"],
+  "references": [
+    {
+      "doi": "10.1007/s10898-007-9149-x",
+      "role": "original",
+      "title": "A powerful and efficient algorithm for numerical function optimization: artificial bee colony (ABC) algorithm",
+      "authors": ["Dervis Karaboga", "Bahriye Basturk"],
+      "year": 2007,
+      "venue": "Journal of Global Optimization 39(3), 459-471"
+    },
+    {
+      "doi": "10.1016/j.asoc.2007.05.007",
+      "role": "related",
+      "title": "On the performance of artificial bee colony (ABC) algorithm",
+      "authors": ["D. Karaboga", "B. Basturk"],
+      "year": 2008,
+      "venue": "Applied Soft Computing 8(1), 687-697"
+    }
+  ],
   "supportsYielded": true,
   "hasLeap": false
 }

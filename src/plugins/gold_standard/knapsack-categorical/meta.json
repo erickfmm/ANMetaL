@@ -14,6 +14,24 @@
     "es": "Problema combinatorio NP-duro de maximización que selecciona elementos ('is'/'not') para maximizar el valor total dentro de un límite de capacidad de costo/peso."
   },
   "tags": ["gold-standard", "np-hard", "categorical", "combinatorial", "maximization"],
+  "references": [
+    {
+      "doi": "10.1287/opre.5.2.266",
+      "role": "original",
+      "title": "Discrete-Variable Extremum Problems",
+      "authors": ["George B. Dantzig"],
+      "year": 1957,
+      "venue": "Operations Research 5(2), 266-288"
+    },
+    {
+      "doi": "10.1007/978-3-540-24777-7",
+      "role": "related",
+      "title": "Knapsack Problems",
+      "authors": ["Hans Kellerer", "Ulrich Pferschy", "David Pisinger"],
+      "year": 2004,
+      "venue": "Springer Berlin Heidelberg"
+    }
+  ],
   "dimensions": "n",
   "optimizationType": "max",
   "theoreticalOptimum": null

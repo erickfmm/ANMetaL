@@ -14,6 +14,16 @@
     "es": "Función benchmark polinomial cuártica bidimensional en [-10, 10]^2 con mínimo teórico -0.35239."
   },
   "tags": ["gold-standard", "benchmark", "nonlinear", "2d", "real", "minimization"],
+  "references": [
+    {
+      "doi": "10.1007/s00521-017-3088-3",
+      "role": "source",
+      "title": "Applying modified cuckoo search algorithm for solving systems of nonlinear equations",
+      "authors": ["Xinming Zhang", "Qian Wan", "Youhua Fan"],
+      "year": 2019,
+      "venue": "Neural Computing and Applications 31(2), 553-576"
+    }
+  ],
   "dimensions": 2,
   "optimizationType": "min",
   "theoreticalOptimum": -0.35239,

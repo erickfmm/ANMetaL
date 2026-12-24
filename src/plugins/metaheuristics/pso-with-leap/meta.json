@@ -15,6 +15,16 @@
   },
   "author": "Erick Merino",
   "tags": ["population", "real", "swarm", "continuous", "leap"],
+  "references": [
+    {
+      "doi": "10.1109/ICNN.1995.488968",
+      "role": "source",
+      "title": "Particle swarm optimization",
+      "authors": ["J. Kennedy", "R. Eberhart"],
+      "year": 1995,
+      "venue": "Proceedings of ICNN'95 - International Conference on Neural Networks, vol. 4, pp. 1942-1948"
+    }
+  ],
   "supportsYielded": true,
   "hasLeap": true
 }

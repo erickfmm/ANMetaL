@@ -14,5 +14,23 @@
     "es": "Procedimiento numérico explícito de primer orden para resolver ecuaciones diferenciales ordinarias (EDO) dado un valor inicial."
   },
   "author": "Erick Merino",
-  "tags": ["single-solution", "numeric", "ode", "scalar"]
+  "tags": ["single-solution", "numeric", "ode", "scalar"],
+  "references": [
+    {
+      "doi": "10.3931/e-rara-29427",
+      "role": "original",
+      "title": "Institutionum calculi integralis",
+      "authors": ["Leonhard Euler"],
+      "year": 1768,
+      "venue": "e-rara (ETH-Bibliothek)"
+    },
+    {
+      "doi": "10.1002/9781119121534",
+      "role": "related",
+      "title": "Numerical Methods for Ordinary Differential Equations",
+      "authors": ["J. C. Butcher"],
+      "year": 2016,
+      "venue": "Wiley"
+    }
+  ]
 }
