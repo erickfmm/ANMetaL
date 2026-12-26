@@ -629,6 +629,69 @@ html, body {
   min-width: 0;
 }
 
+.run-field--full {
+  grid-column: 1 / -1;
+}
+
+.ctrl-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.78rem;
+}
+
+.btn-xs {
+  padding: 0.2rem 0.45rem;
+  font-size: 0.7rem;
+}
+
+.algo-toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-bottom: 0.5rem;
+}
+
+.algo-toolbar-btns {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.algo-toolbar-btns .btn {
+  flex: 1 1 0;
+}
+
+.algo-checks-grouped {
+  max-height: 15rem;
+  overflow-y: auto;
+  padding-right: 0.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.algo-group-title {
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--text-faint);
+  margin: 0 0 0.2rem 0;
+}
+
+.compat-warn {
+  margin-top: 0.45rem;
+  padding: 0.4rem 0.55rem;
+  border-radius: 0.35rem;
+  font-size: 0.72rem;
+  line-height: 1.35;
+  background-color: var(--warning-bg);
+  color: var(--warning-text);
+  border: 1px solid var(--warning-border);
+}
+
+#o-chart-area {
+  height: 460px;
+}
+
 .run-field-head {
   display: flex;
   align-items: center;

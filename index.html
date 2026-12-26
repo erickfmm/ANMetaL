@@ -97,6 +97,17 @@
         </span>
         <span data-i18n="tab.categorical"></span>
       </button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false"
+              id="tabbtn-optimizer" aria-controls="tab-optimizer" data-tab="tab-optimizer" data-tabkey="optimizer">
+        <span class="tab-icon" aria-hidden="true">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 14C5 4 9 4 12 10C14 14 16 14 18 6"/>
+            <path d="M2 10H18" opacity="0.4" stroke-dasharray="2 2"/>
+            <circle cx="12" cy="10" r="2" fill="currentColor" stroke="none"/>
+          </svg>
+        </span>
+        <span data-i18n="tab.optimizer"></span>
+      </button>
     </nav>
     <p class="tab-desc" id="tab-desc"></p>
 
@@ -234,7 +245,7 @@
                   <label for="g-pop" id="g-pop-label" data-i18n="field.population"></label>
                   <button type="button" class="info-btn" aria-expanded="false" aria-controls="g-pop-desc" id="g-pop-info">i</button>
                 </div>
-                <input id="g-pop" type="number" class="ctrl-input" value="30" min="2" step="1">
+                <input id="g-pop" type="number" class="ctrl-input" value="30" min="1" step="1">
                 <p id="g-pop-desc" class="run-field-desc" hidden></p>
               </div>
               <div class="run-field" data-run-field="fps">
@@ -244,6 +255,14 @@
                 </div>
                 <input id="g-fps" type="number" class="ctrl-input" value="10" min="1" max="60" step="1">
                 <p id="g-fps-desc" class="run-field-desc" hidden></p>
+              </div>
+              <div class="run-field run-field--full" data-run-field="maxEvaluations">
+                <div class="run-field-head">
+                  <label for="g-maxevals" id="g-maxevals-label" data-i18n="field.maxEvaluations"></label>
+                  <button type="button" class="info-btn" aria-expanded="false" aria-controls="g-maxevals-desc" id="g-maxevals-info">i</button>
+                </div>
+                <input id="g-maxevals" type="number" class="ctrl-input" value="0" min="0" step="100">
+                <p id="g-maxevals-desc" class="run-field-desc" hidden></p>
               </div>
             </div>
           </div>
@@ -322,11 +341,21 @@
       <aside class="sidebar" data-tab-sidebar="trajectory">
         <section class="side-section open" id="t-sec-algorithms" data-section="t:algorithms">
           <button type="button" class="side-section-head" aria-expanded="true" aria-controls="t-body-algorithms">
-            <span class="side-section-title" data-i18n="section.algorithms"></span>
+            <span class="side-section-title-wrap">
+              <span class="side-section-title" data-i18n="section.algorithms"></span>
+              <span class="ref-badge" id="t-algo-count">0</span>
+            </span>
             <span class="chevron" aria-hidden="true"></span>
           </button>
           <div class="side-section-body" id="t-body-algorithms">
-            <div id="t-algos" class="algo-checks"></div>
+            <div class="algo-toolbar">
+              <input id="t-algo-filter" type="search" class="ctrl-input" data-i18n-placeholder="algo.filterPlaceholder" data-i18n-aria="algo.filterPlaceholder">
+              <div class="algo-toolbar-btns">
+                <button type="button" id="t-algo-preset" class="btn btn-outline btn-xs" data-i18n="algo.presetTop"></button>
+                <button type="button" id="t-algo-clear" class="btn btn-outline btn-xs" data-i18n="algo.clearAll"></button>
+              </div>
+            </div>
+            <div id="t-algos" class="algo-checks-grouped"></div>
             <div id="t-algo-accordions" class="algo-accordions"></div>
           </div>
         </section>
@@ -381,7 +410,7 @@
                   <label for="t-pop" id="t-pop-label" data-i18n="field.population"></label>
                   <button type="button" class="info-btn" aria-expanded="false" aria-controls="t-pop-desc" id="t-pop-info">i</button>
                 </div>
-                <input id="t-pop" type="number" class="ctrl-input" value="20" min="2" step="1">
+                <input id="t-pop" type="number" class="ctrl-input" value="20" min="1" step="1">
                 <p id="t-pop-desc" class="run-field-desc" hidden></p>
               </div>
               <div class="run-field" data-run-field="fps">
@@ -391,6 +420,14 @@
                 </div>
                 <input id="t-fps" type="number" class="ctrl-input" value="10" min="1" max="60" step="1">
                 <p id="t-fps-desc" class="run-field-desc" hidden></p>
+              </div>
+              <div class="run-field run-field--full" data-run-field="maxEvaluations">
+                <div class="run-field-head">
+                  <label for="t-maxevals" id="t-maxevals-label" data-i18n="field.maxEvaluations"></label>
+                  <button type="button" class="info-btn" aria-expanded="false" aria-controls="t-maxevals-desc" id="t-maxevals-info">i</button>
+                </div>
+                <input id="t-maxevals" type="number" class="ctrl-input" value="0" min="0" step="100">
+                <p id="t-maxevals-desc" class="run-field-desc" hidden></p>
               </div>
             </div>
           </div>
@@ -488,6 +525,7 @@
           <div class="side-section-body" id="c-body-problem">
             <select id="c-problem" class="ctrl-select" data-i18n-aria="section.problem"></select>
             <div id="c-problem-chips" class="chips-row"></div>
+            <div id="c-compat-warn" class="compat-warn" hidden></div>
             <span id="c-problem-desc" class="ctrl-desc"></span>
           </div>
         </section>
@@ -554,7 +592,7 @@
                   <label for="c-pop" id="c-pop-label" data-i18n="field.population"></label>
                   <button type="button" class="info-btn" aria-expanded="false" aria-controls="c-pop-desc" id="c-pop-info">i</button>
                 </div>
-                <input id="c-pop" type="number" class="ctrl-input" value="20" min="4" step="1">
+                <input id="c-pop" type="number" class="ctrl-input" value="20" min="1" step="1">
                 <p id="c-pop-desc" class="run-field-desc" hidden></p>
               </div>
               <div class="run-field" data-run-field="fps">
@@ -564,6 +602,14 @@
                 </div>
                 <input id="c-fps" type="number" class="ctrl-input" value="5" min="1" max="60" step="1">
                 <p id="c-fps-desc" class="run-field-desc" hidden></p>
+              </div>
+              <div class="run-field run-field--full" data-run-field="maxEvaluations">
+                <div class="run-field-head">
+                  <label for="c-maxevals" id="c-maxevals-label" data-i18n="field.maxEvaluations"></label>
+                  <button type="button" class="info-btn" aria-expanded="false" aria-controls="c-maxevals-desc" id="c-maxevals-info">i</button>
+                </div>
+                <input id="c-maxevals" type="number" class="ctrl-input" value="0" min="0" step="100">
+                <p id="c-maxevals-desc" class="run-field-desc" hidden></p>
               </div>
             </div>
           </div>
@@ -639,6 +685,97 @@
           </div>
         </div>
         <div class="stat-strip" id="c-stats"></div>
+      </main>
+    </div>
+
+    <!-- TAB 4: Numeric Optimizers -->
+    <div id="tab-optimizer" class="tab-panel" role="tabpanel" aria-labelledby="tabbtn-optimizer" data-tabkey="optimizer">
+      <aside class="sidebar" data-tab-sidebar="optimizer">
+        <section class="side-section open" id="o-sec-algorithm" data-section="o:algorithm">
+          <button type="button" class="side-section-head" aria-expanded="true" aria-controls="o-body-algorithm">
+            <span class="side-section-title" data-i18n="section.optimizer"></span>
+            <span class="chevron" aria-hidden="true"></span>
+          </button>
+          <div class="side-section-body" id="o-body-algorithm">
+            <select id="o-algo" class="ctrl-select" data-i18n-aria="section.optimizer"></select>
+            <span id="o-algo-desc" class="ctrl-desc"></span>
+          </div>
+        </section>
+
+        <section class="side-section open" id="o-sec-function" data-section="o:function">
+          <button type="button" class="side-section-head" aria-expanded="true" aria-controls="o-body-function">
+            <span class="side-section-title" data-i18n="section.function"></span>
+            <span class="chevron" aria-hidden="true"></span>
+          </button>
+          <div class="side-section-body" id="o-body-function">
+            <div class="field">
+              <label class="ctrl-label" for="o-preset" data-i18n="opt.preset"></label>
+              <select id="o-preset" class="ctrl-select"></select>
+            </div>
+            <div class="field">
+              <label class="ctrl-label" for="o-expr" id="o-expr-label" data-i18n="opt.expr"></label>
+              <input id="o-expr" type="text" class="ctrl-input ctrl-mono" spellcheck="false">
+              <p class="field-desc" id="o-expr-desc" data-i18n="opt.expr.desc"></p>
+            </div>
+            <div class="field" id="o-dexpr-wrap" hidden>
+              <label class="ctrl-label" for="o-dexpr" data-i18n="opt.dexpr"></label>
+              <input id="o-dexpr" type="text" class="ctrl-input ctrl-mono" spellcheck="false">
+            </div>
+            <div class="field" id="o-d2expr-wrap" hidden>
+              <label class="ctrl-label" for="o-d2expr" data-i18n="opt.d2expr"></label>
+              <input id="o-d2expr" type="text" class="ctrl-input ctrl-mono" spellcheck="false">
+            </div>
+          </div>
+        </section>
+
+        <section class="side-section open" id="o-sec-params" data-section="o:params">
+          <button type="button" class="side-section-head" aria-expanded="true" aria-controls="o-body-params">
+            <span class="side-section-title" data-i18n="section.algoParams"></span>
+            <span class="chevron" aria-hidden="true"></span>
+          </button>
+          <div class="side-section-body" id="o-body-params">
+            <div id="o-algo-params"></div>
+          </div>
+        </section>
+
+        <section class="side-section open" id="o-sec-run" data-section="o:run">
+          <button type="button" class="side-section-head" aria-expanded="true" aria-controls="o-body-run">
+            <span class="side-section-title" data-i18n="section.playback"></span>
+            <span class="chevron" aria-hidden="true"></span>
+          </button>
+          <div class="side-section-body" id="o-body-run">
+            <button type="button" id="o-run" class="btn btn-primary w-full" data-i18n="opt.compute"></button>
+          </div>
+        </section>
+
+        <section class="side-section" id="o-sec-references" data-section="o:references" data-default-open="false">
+          <button type="button" class="side-section-head" aria-expanded="false" aria-controls="o-body-references">
+            <span class="side-section-title-wrap">
+              <span class="side-section-title" data-i18n="section.references"></span>
+              <span class="ref-badge" id="o-ref-count">0</span>
+            </span>
+            <span class="chevron" aria-hidden="true"></span>
+          </button>
+          <div class="side-section-body" id="o-body-references">
+            <div id="o-references"></div>
+          </div>
+        </section>
+
+        <div class="sidebar-footer">
+          <button type="button" id="o-reset" class="btn btn-outline w-full" data-i18n="reset"></button>
+        </div>
+      </aside>
+
+      <main class="chart-panel">
+        <div class="empty-state" id="o-empty">
+          <p class="empty-title" data-i18n="empty.optimizer.title"></p>
+          <p class="empty-text" data-i18n="empty.optimizer.text"></p>
+          <button type="button" class="btn btn-primary" id="o-empty-run" data-i18n="opt.compute"></button>
+        </div>
+        <div class="chart-area" id="o-chart-area" hidden>
+          <canvas id="o-chart"></canvas>
+        </div>
+        <div class="stat-strip" id="o-stats"></div>
       </main>
     </div>
 
