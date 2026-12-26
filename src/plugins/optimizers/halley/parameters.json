@@ -1,0 +1,92 @@
+{
+  "parameters": [
+    {
+      "name": "func",
+      "type": "function",
+      "required": true,
+      "group": "problem",
+      "label": {
+        "en": "Function f(x)",
+        "es": "Función f(x)"
+      },
+      "description": {
+        "en": "Target scalar function.",
+        "es": "Función escalar objetivo."
+      }
+    },
+    {
+      "name": "derivativeFunc",
+      "type": "function",
+      "required": true,
+      "group": "problem",
+      "label": {
+        "en": "First derivative f'(x)",
+        "es": "Primera derivada f'(x)"
+      },
+      "description": {
+        "en": "First derivative of f(x).",
+        "es": "Primera derivada de f(x)."
+      }
+    },
+    {
+      "name": "secondDerivativeFunc",
+      "type": "function",
+      "required": true,
+      "group": "problem",
+      "label": {
+        "en": "Second derivative f''(x)",
+        "es": "Segunda derivada f''(x)"
+      },
+      "description": {
+        "en": "Second derivative of f(x).",
+        "es": "Segunda derivada de f(x)."
+      }
+    },
+    {
+      "name": "xStart",
+      "type": "float",
+      "default": 1,
+      "group": "algorithm",
+      "label": {
+        "en": "Initial guess (xStart)",
+        "es": "Punto inicial (xStart)"
+      },
+      "description": {
+        "en": "Starting point for Halley iterations.",
+        "es": "Punto de partida para las iteraciones de Halley."
+      }
+    },
+    {
+      "name": "nIterations",
+      "type": "integer",
+      "default": 20,
+      "min": 1,
+      "step": 1,
+      "group": "algorithm",
+      "label": {
+        "en": "Iterations",
+        "es": "Iteraciones"
+      },
+      "description": {
+        "en": "Maximum number of iterations.",
+        "es": "Número máximo de iteraciones."
+      }
+    },
+    {
+      "name": "tolerance",
+      "type": "float",
+      "default": 1e-12,
+      "min": 0,
+      "step": 1e-12,
+      "group": "algorithm",
+      "label": {
+        "en": "Tolerance",
+        "es": "Tolerancia"
+      },
+      "description": {
+        "en": "Stopping tolerance on |f(x)|.",
+        "es": "Tolerancia de parada sobre |f(x)|."
+      }
+    }
+  ]
+}

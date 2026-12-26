@@ -1,0 +1,78 @@
+{
+  "parameters": [
+    {
+      "name": "func",
+      "type": "function",
+      "required": true,
+      "group": "problem",
+      "label": {
+        "en": "Function f(x)",
+        "es": "Función f(x)"
+      },
+      "description": {
+        "en": "Continuous scalar function whose root is sought.",
+        "es": "Función escalar continua cuya raíz se busca."
+      }
+    },
+    {
+      "name": "xStart",
+      "type": "float",
+      "default": 0,
+      "group": "algorithm",
+      "label": {
+        "en": "Lower bracket (a)",
+        "es": "Extremo inferior (a)"
+      },
+      "description": {
+        "en": "Left endpoint of the bracket.",
+        "es": "Extremo izquierdo del intervalo."
+      }
+    },
+    {
+      "name": "xEnd",
+      "type": "float",
+      "default": 1,
+      "group": "algorithm",
+      "label": {
+        "en": "Upper bracket (b)",
+        "es": "Extremo superior (b)"
+      },
+      "description": {
+        "en": "Right endpoint of the bracket.",
+        "es": "Extremo derecho del intervalo."
+      }
+    },
+    {
+      "name": "nIterations",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "algorithm",
+      "label": {
+        "en": "Max iterations",
+        "es": "Iteraciones máximas"
+      },
+      "description": {
+        "en": "Maximum number of iterations.",
+        "es": "Número máximo de iteraciones."
+      }
+    },
+    {
+      "name": "tolerance",
+      "type": "float",
+      "default": 1e-12,
+      "min": 0,
+      "step": 1e-12,
+      "group": "algorithm",
+      "label": {
+        "en": "Tolerance",
+        "es": "Tolerancia"
+      },
+      "description": {
+        "en": "Stopping tolerance.",
+        "es": "Tolerancia de parada."
+      }
+    }
+  ]
+}

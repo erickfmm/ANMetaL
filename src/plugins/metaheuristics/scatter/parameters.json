@@ -1,0 +1,162 @@
+{
+  "parameters": [
+    {
+      "name": "iterations",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Iterations",
+        "es": "Iteraciones"
+      },
+      "description": {
+        "en": "Maximum number of iterations to execute.",
+        "es": "Número máximo de iteraciones a ejecutar."
+      }
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "default": 10,
+      "min": 4,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Population",
+        "es": "Población"
+      },
+      "description": {
+        "en": "Reference set size (b1 + b2).",
+        "es": "Tamaño del conjunto de referencia (b1 + b2)."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 42,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Seed",
+        "es": "Semilla"
+      },
+      "description": {
+        "en": "Pseudo-random number generator seed for reproducible runs.",
+        "es": "Semilla del generador de números pseudoaleatorios para ejecuciones reproducibles."
+      }
+    },
+    {
+      "name": "verbose",
+      "type": "boolean",
+      "default": false,
+      "group": "common",
+      "label": {
+        "en": "Verbose",
+        "es": "Detallado"
+      },
+      "description": {
+        "en": "Log progress of every iteration to the console when enabled.",
+        "es": "Registra el progreso de cada iteración en la consola cuando está habilitado."
+      }
+    },
+    {
+      "name": "maxEvaluations",
+      "type": "integer",
+      "default": 0,
+      "min": 0,
+      "step": 100,
+      "group": "common",
+      "label": {
+        "en": "Max evaluations",
+        "es": "Evaluaciones máximas"
+      },
+      "description": {
+        "en": "Maximum number of objective evaluations (0 = unlimited).",
+        "es": "Número máximo de evaluaciones de la función objetivo (0 = ilimitado)."
+      }
+    },
+    {
+      "name": "b1",
+      "type": "integer",
+      "default": 5,
+      "min": 1,
+      "max": 50,
+      "step": 1,
+      "group": "algorithm",
+      "label": {
+        "en": "Quality tier size (b1)",
+        "es": "Tamaño de calidad (b1)"
+      },
+      "description": {
+        "en": "Number of highest-quality solutions kept in the reference set.",
+        "es": "Número de soluciones de mayor calidad conservadas en el conjunto de referencia."
+      }
+    },
+    {
+      "name": "b2",
+      "type": "integer",
+      "default": 5,
+      "min": 1,
+      "max": 50,
+      "step": 1,
+      "group": "algorithm",
+      "label": {
+        "en": "Diversity tier size (b2)",
+        "es": "Tamaño de diversidad (b2)"
+      },
+      "description": {
+        "en": "Number of maximally diverse solutions kept in the reference set.",
+        "es": "Número de soluciones más diversas conservadas en el conjunto de referencia."
+      }
+    },
+    {
+      "name": "combination",
+      "type": "select",
+      "default": "linear3",
+      "options": [
+        {
+          "value": "linear3",
+          "label": {
+            "en": "3-point linear blend",
+            "es": "Combinación lineal de 3 puntos"
+          }
+        },
+        {
+          "value": "blx",
+          "label": {
+            "en": "BLX-α blend",
+            "es": "Mezcla BLX-α"
+          }
+        }
+      ],
+      "group": "algorithm",
+      "label": {
+        "en": "Combination method",
+        "es": "Método de combinación"
+      },
+      "description": {
+        "en": "Pairwise combination rule applied to reference-set subsets.",
+        "es": "Regla de combinación por pares aplicada a los subconjuntos del conjunto de referencia."
+      }
+    },
+    {
+      "name": "lsMaxEvals",
+      "type": "integer",
+      "default": 20,
+      "min": 0,
+      "max": 500,
+      "step": 5,
+      "group": "algorithm",
+      "label": {
+        "en": "Improvement budget",
+        "es": "Presupuesto de mejora"
+      },
+      "description": {
+        "en": "Hooke–Jeeves evaluations per combined candidate (0 = disabled).",
+        "es": "Evaluaciones de Hooke–Jeeves por candidato combinado (0 = desactivado)."
+      }
+    }
+  ]
+}

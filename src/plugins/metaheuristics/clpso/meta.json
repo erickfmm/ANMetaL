@@ -1,0 +1,41 @@
+{
+  "id": "clpso",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "swarm-intelligence",
+  "domain": "real",
+  "shortName": "CLPSO",
+  "name": {
+    "en": "Comprehensive Learning PSO (CLPSO)",
+    "es": "PSO de Aprendizaje Integral (CLPSO)"
+  },
+  "description": {
+    "en": "Each coordinate of a particle learns from an exemplar personal best selected via tournament, preserving diversity on complex multimodal landscapes.",
+    "es": "Cada coordenada de una partícula aprende de un mejor personal ejemplar elegido por torneo, preservando la diversidad en paisajes multimodales complejos."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "population",
+    "real",
+    "swarm",
+    "continuous",
+    "adaptive"
+  ],
+  "references": [
+    {
+      "doi": "10.1109/TEVC.2005.857610",
+      "role": "original",
+      "title": "Comprehensive learning particle swarm optimizer for global optimization of multimodal functions",
+      "authors": [
+        "J. J. Liang",
+        "A. K. Qin",
+        "P. N. Suganthan",
+        "S. Baskar"
+      ],
+      "year": 2006,
+      "venue": "IEEE Transactions on Evolutionary Computation 10(3), 281-295"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": false
+}

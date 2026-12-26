@@ -1,0 +1,49 @@
+{
+  "id": "partition-k",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nphard-categorical",
+  "domain": "categorical",
+  "shortName": "PartK",
+  "name": {
+    "en": "k-Way Number Partitioning",
+    "es": "Partición de Números en k Grupos"
+  },
+  "description": {
+    "en": "Assign N numbers to k groups minimizing the difference between the largest and smallest group sums.",
+    "es": "Asigna N números a k grupos minimizando la diferencia entre la mayor y menor suma de grupo."
+  },
+  "tags": [
+    "gold-standard",
+    "nphard",
+    "categorical",
+    "discrete",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1007/978-1-4684-2001-2_9",
+      "role": "original",
+      "title": "Reducibility among Combinatorial Problems",
+      "authors": [
+        "Richard M. Karp"
+      ],
+      "year": 1972,
+      "venue": "Complexity of Computer Computations, 85-103"
+    },
+    {
+      "doi": "10.1016/S0004-3702(98)00086-1",
+      "role": "related",
+      "title": "A complete anytime algorithm for number partitioning",
+      "authors": [
+        "Richard E. Korf"
+      ],
+      "year": 1998,
+      "venue": "Artificial Intelligence 106(2), 181-203"
+    }
+  ],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": 0,
+  "defaultLimits": null
+}

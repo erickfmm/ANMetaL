@@ -1,0 +1,47 @@
+{
+  "id": "rk4",
+  "version": "1.0.0",
+  "category": "optimizer",
+  "subcategory": "ode-solver",
+  "domain": "scalar",
+  "shortName": "RK4",
+  "name": {
+    "en": "Classical Runge–Kutta 4 (RK4)",
+    "es": "Runge–Kutta Clásico de Orden 4 (RK4)"
+  },
+  "description": {
+    "en": "Fourth-order explicit Runge–Kutta solver for scalar initial-value ODEs dy/dx = f(x, y).",
+    "es": "Resolvedor explícito de Runge–Kutta de cuarto orden para EDOs escalares dy/dx = f(x, y)."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "optimizer",
+    "scalar",
+    "ode",
+    "classic"
+  ],
+  "references": [
+    {
+      "doi": "10.1007/BF01446807",
+      "role": "original",
+      "title": "Ueber die numerische Auflösung von Differentialgleichungen",
+      "authors": [
+        "C. Runge"
+      ],
+      "year": 1895,
+      "venue": "Mathematische Annalen 46(2), 167-178"
+    },
+    {
+      "doi": "10.1007/978-3-540-78862-1",
+      "role": "source",
+      "title": "Solving Ordinary Differential Equations I: Nonstiff Problems",
+      "authors": [
+        "Ernst Hairer",
+        "Syvert P. Nørsett",
+        "Gerhard Wanner"
+      ],
+      "year": 1993,
+      "venue": "Springer Series in Computational Mathematics"
+    }
+  ]
+}

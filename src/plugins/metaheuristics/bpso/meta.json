@@ -1,0 +1,75 @@
+{
+  "id": "bpso",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "swarm-intelligence",
+  "domain": "categorical",
+  "shortName": "BPSO",
+  "name": {
+    "en": "Binary Particle Swarm Optimization (BPSO)",
+    "es": "Optimización por Enjambre de Partículas Binario (BPSO)"
+  },
+  "description": {
+    "en": "Discrete PSO for binary-encoded categorical problems: velocities are updated as in PSO and mapped through a transfer function to the probability of setting each bit.",
+    "es": "PSO discreto para problemas categóricos con codificación binaria: las velocidades se actualizan como en PSO y se mapean mediante una función de transferencia a la probabilidad de activar cada bit."
+  },
+  "author": "Erick Merino",
+  "tags": ["population", "categorical", "discrete", "binary", "swarm", "classic"],
+  "references": [
+    {
+      "doi": "10.1109/ICSMC.1997.637339",
+      "role": "original",
+      "title": "A discrete binary version of the particle swarm algorithm",
+      "authors": ["J. Kennedy", "R. C. Eberhart"],
+      "year": 1997,
+      "venue": "Proceedings of the 1997 IEEE International Conference on Systems, Man, and Cybernetics, 5, 4104-4108"
+    },
+    {
+      "doi": "10.3390/math13193129",
+      "role": "source",
+      "title": "An Experimental Study of Transfer Functions and Binarization Strategies in Binary Arithmetic Optimization",
+      "authors": [
+        "Broderick Crawford",
+        "Ricardo Soto",
+        "Hugo Caballero",
+        "Gino Astorga",
+        "Felipe Cisternas-Caneo",
+        "Fabián Solís-Piñones",
+        "Giovanni Giachetti"
+      ],
+      "year": 2025,
+      "venue": "Mathematics 13(19), 3129"
+    },
+    {
+      "doi": "10.1016/j.swevo.2018.08.006",
+      "role": "related",
+      "title": "A clustering algorithm applied to the binarization of Swarm intelligence continuous metaheuristics",
+      "authors": ["José García", "Broderick Crawford", "Ricardo Soto", "Gino Astorga"],
+      "year": 2019,
+      "venue": "Swarm and Evolutionary Computation 44, 646-664"
+    },
+    {
+      "doi": "10.3390/math9222887",
+      "role": "related",
+      "title": "A Novel Learning-Based Binarization Scheme Selector for Swarm Algorithms Solving Combinatorial Problems",
+      "authors": [
+        "José Lemus-Romani",
+        "Marcelo Becerra-Rozas",
+        "Broderick Crawford",
+        "Ricardo Soto",
+        "Felipe Cisternas-Caneo",
+        "Emanuel Vega",
+        "Mauricio Castillo",
+        "Diego Tapia",
+        "Gino Astorga",
+        "Wenceslao Palma",
+        "Carlos Castro",
+        "José García"
+      ],
+      "year": 2021,
+      "venue": "Mathematics 9(22), 2887"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": false
+}

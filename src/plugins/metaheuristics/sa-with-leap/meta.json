@@ -1,0 +1,73 @@
+{
+  "id": "sa-with-leap",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "trajectory",
+  "domain": "real",
+  "shortName": "SAWL",
+  "name": {
+    "en": "Simulated Annealing with Leap (Reheating)",
+    "es": "Recocido Simulado con Salto (Recalentamiento)"
+  },
+  "description": {
+    "en": "Stochastic trajectory method that accepts worsening moves with probability exp(-Δ/T) while the temperature decreases geometrically; several independent chains are annealed in parallel and the best solution is kept. Adds stagnation-triggered random leap reinitialization.",
+    "es": "Método trayectorial estocástico que acepta movimientos que empeoran con probabilidad exp(-Δ/T) mientras la temperatura disminuye geométricamente; se recocen varias cadenas independientes en paralelo y se conserva la mejor solución. Añade reinicialización aleatoria por salto ante estancamiento."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "trajectory",
+    "single-solution",
+    "real",
+    "continuous",
+    "local-search",
+    "classic",
+    "leap"
+  ],
+  "references": [
+    {
+      "doi": "10.1126/science.220.4598.671",
+      "role": "source",
+      "title": "Optimization by Simulated Annealing",
+      "authors": [
+        "S. Kirkpatrick",
+        "C. D. Gelatt",
+        "M. P. Vecchi"
+      ],
+      "year": 1983,
+      "venue": "Science 220(4598), 671-680"
+    },
+    {
+      "doi": "10.1007/BF00940812",
+      "role": "original",
+      "title": "Thermodynamical approach to the traveling salesman problem: An efficient simulation algorithm",
+      "authors": [
+        "V. Černý"
+      ],
+      "year": 1985,
+      "venue": "Journal of Optimization Theory and Applications 45(1), 41-51"
+    },
+    {
+      "doi": "10.1088/0305-4470/31/41/011",
+      "role": "related",
+      "title": "A comparison of simulated annealing cooling strategies",
+      "authors": [
+        "Yaghout Nourani",
+        "Bjarne Andresen"
+      ],
+      "year": 1998,
+      "venue": "Journal of Physics A: Mathematical and General 31(41), 8373-8381"
+    },
+    {
+      "doi": "10.1016/0895-7177(93)90204-C",
+      "role": "related",
+      "title": "Simulated annealing: Practice versus theory",
+      "authors": [
+        "Lester Ingber"
+      ],
+      "year": 1993,
+      "venue": "Mathematical and Computer Modelling 18(11), 29-57"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": true
+}

@@ -1,0 +1,50 @@
+{
+  "id": "dropwave",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-2d",
+  "domain": "real",
+  "shortName": "DropWave",
+  "name": {
+    "en": "Drop-Wave Function (2D)",
+    "es": "Función Onda de Gota (2D)"
+  },
+  "description": {
+    "en": "Radially symmetric highly multimodal 2D benchmark with concentric rings and global minimum -1 at (0, 0).",
+    "es": "Benchmark 2D radialmente simétrico y altamente multimodal con anillos concéntricos y mínimo global -1 en (0, 0)."
+  },
+  "tags": [
+    "gold-standard",
+    "benchmark",
+    "nonlinear",
+    "2d",
+    "real",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1504/IJMMNO.2013.055204",
+      "role": "source",
+      "title": "A literature survey of benchmark functions for global optimisation problems",
+      "authors": [
+        "Momin Jamil",
+        "Xin-She Yang"
+      ],
+      "year": 2013,
+      "venue": "International Journal of Mathematical Modelling and Numerical Optimisation 4(2), 150-194"
+    }
+  ],
+  "dimensions": 2,
+  "optimizationType": "min",
+  "theoreticalOptimum": -1,
+  "defaultLimits": {
+    "min": [
+      -5.12,
+      -5.12
+    ],
+    "max": [
+      5.12,
+      5.12
+    ]
+  }
+}

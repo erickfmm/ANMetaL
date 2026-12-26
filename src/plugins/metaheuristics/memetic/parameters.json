@@ -1,0 +1,324 @@
+{
+  "parameters": [
+    {
+      "name": "iterations",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Iterations",
+        "es": "Iteraciones"
+      },
+      "description": {
+        "en": "Maximum number of iterations to execute.",
+        "es": "Número máximo de iteraciones a ejecutar."
+      }
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "default": 30,
+      "min": 4,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Population",
+        "es": "Población"
+      },
+      "description": {
+        "en": "Number of candidate solutions in the population.",
+        "es": "Número de soluciones candidatas en la población."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 42,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Seed",
+        "es": "Semilla"
+      },
+      "description": {
+        "en": "Pseudo-random number generator seed for reproducible runs.",
+        "es": "Semilla del generador de números pseudoaleatorios para ejecuciones reproducibles."
+      }
+    },
+    {
+      "name": "verbose",
+      "type": "boolean",
+      "default": false,
+      "group": "common",
+      "label": {
+        "en": "Verbose",
+        "es": "Detallado"
+      },
+      "description": {
+        "en": "Log progress of every iteration to the console when enabled.",
+        "es": "Registra el progreso de cada iteración en la consola cuando está habilitado."
+      }
+    },
+    {
+      "name": "maxEvaluations",
+      "type": "integer",
+      "default": 0,
+      "min": 0,
+      "step": 100,
+      "group": "common",
+      "label": {
+        "en": "Max evaluations",
+        "es": "Evaluaciones máximas"
+      },
+      "description": {
+        "en": "Maximum number of objective evaluations (0 = unlimited).",
+        "es": "Número máximo de evaluaciones de la función objetivo (0 = ilimitado)."
+      }
+    },
+    {
+      "name": "crossover",
+      "type": "select",
+      "default": "sbx",
+      "options": [
+        {
+          "value": "sbx",
+          "label": {
+            "en": "SBX (Simulated Binary)",
+            "es": "SBX (Binario Simulado)"
+          }
+        },
+        {
+          "value": "blxAlpha",
+          "label": {
+            "en": "BLX-α (Blend)",
+            "es": "BLX-α (Mezcla)"
+          }
+        },
+        {
+          "value": "uniform",
+          "label": {
+            "en": "Uniform",
+            "es": "Uniforme"
+          }
+        },
+        {
+          "value": "arithmetic",
+          "label": {
+            "en": "Arithmetic",
+            "es": "Aritmético"
+          }
+        }
+      ],
+      "group": "algorithm",
+      "label": {
+        "en": "Crossover operator",
+        "es": "Operador de cruce"
+      },
+      "description": {
+        "en": "sbx = simulated binary crossover; blxAlpha = blend-α crossover; uniform; arithmetic.",
+        "es": "sbx = cruce binario simulado; blxAlpha = cruce mezcla-α; uniform; arithmetic."
+      }
+    },
+    {
+      "name": "crossoverRate",
+      "type": "float",
+      "default": 0.9,
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": {
+        "en": "Crossover rate",
+        "es": "Tasa de cruce"
+      },
+      "description": {
+        "en": "Probability that a pair of parents is recombined instead of copied.",
+        "es": "Probabilidad de que una pareja de padres se recombine en lugar de copiarse."
+      }
+    },
+    {
+      "name": "etaC",
+      "type": "float",
+      "default": 20,
+      "min": 2,
+      "max": 100,
+      "step": 1,
+      "group": "algorithm",
+      "label": {
+        "en": "SBX distribution index (η_c)",
+        "es": "Índice de distribución del SBX (η_c)"
+      },
+      "description": {
+        "en": "Controls how close children stay to their parents: larger values produce children nearer to the parents.",
+        "es": "Controla qué tan cerca quedan los hijos de sus padres: valores mayores producen hijos más cercanos a los padres."
+      }
+    },
+    {
+      "name": "alpha",
+      "type": "float",
+      "default": 0.5,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "group": "algorithm",
+      "label": {
+        "en": "BLX expansion (α)",
+        "es": "Expansión de BLX (α)"
+      },
+      "description": {
+        "en": "Fraction of the parents' distance by which the blend-α interval extends beyond them.",
+        "es": "Fracción de la distancia entre padres en la que el intervalo del cruce mezcla-α se extiende más allá de ellos."
+      }
+    },
+    {
+      "name": "mutationRate",
+      "type": "float",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": {
+        "en": "Mutation rate",
+        "es": "Tasa de mutación"
+      },
+      "description": {
+        "en": "Probability of mutating each variable. 0 = 1/dimensions (the usual recommendation).",
+        "es": "Probabilidad de mutar cada variable. 0 = 1/dimensiones (la recomendación habitual)."
+      }
+    },
+    {
+      "name": "etaM",
+      "type": "float",
+      "default": 20,
+      "min": 2,
+      "max": 100,
+      "step": 1,
+      "group": "algorithm",
+      "label": {
+        "en": "Polynomial mutation index (η_m)",
+        "es": "Índice de mutación polinomial (η_m)"
+      },
+      "description": {
+        "en": "Controls the size of polynomial mutations: larger values give smaller perturbations.",
+        "es": "Controla el tamaño de las mutaciones polinomiales: valores mayores dan perturbaciones menores."
+      }
+    },
+    {
+      "name": "selection",
+      "type": "select",
+      "default": "tournament",
+      "options": [
+        {
+          "value": "tournament",
+          "label": {
+            "en": "Tournament",
+            "es": "Torneo"
+          }
+        },
+        {
+          "value": "rank",
+          "label": {
+            "en": "Rank (SUS)",
+            "es": "Rango (SUS)"
+          }
+        }
+      ],
+      "group": "algorithm",
+      "label": {
+        "en": "Selection scheme",
+        "es": "Esquema de selección"
+      },
+      "description": {
+        "en": "tournament = best of tournamentSize individuals; rank = stochastic universal sampling over fitness ranks.",
+        "es": "tournament = el mejor de tournamentSize individuos; rank = muestreo universal estocástico sobre los rangos de aptitud."
+      }
+    },
+    {
+      "name": "tournamentSize",
+      "type": "integer",
+      "default": 2,
+      "min": 2,
+      "max": 10,
+      "step": 1,
+      "group": "algorithm",
+      "label": {
+        "en": "Tournament size",
+        "es": "Tamaño del torneo"
+      },
+      "description": {
+        "en": "Number of individuals compared in each tournament.",
+        "es": "Número de individuos comparados en cada torneo."
+      }
+    },
+    {
+      "name": "eliteCount",
+      "type": "integer",
+      "default": 1,
+      "min": 0,
+      "step": 1,
+      "group": "algorithm",
+      "label": {
+        "en": "Elites",
+        "es": "Élites"
+      },
+      "description": {
+        "en": "Number of best individuals copied unchanged into the next generation.",
+        "es": "Número de mejores individuos copiados sin cambios a la siguiente generación."
+      }
+    },
+    {
+      "name": "lsProbability",
+      "type": "float",
+      "default": 0.2,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "group": "algorithm",
+      "label": {
+        "en": "Local search probability",
+        "es": "Probabilidad de búsqueda local"
+      },
+      "description": {
+        "en": "Probability that a newly created child is refined with Hooke–Jeeves local search.",
+        "es": "Probabilidad de que un hijo recién creado sea refinado con búsqueda local Hooke–Jeeves."
+      }
+    },
+    {
+      "name": "lsMaxEvals",
+      "type": "integer",
+      "default": 50,
+      "min": 1,
+      "max": 1000,
+      "step": 10,
+      "group": "algorithm",
+      "label": {
+        "en": "Local search max evals",
+        "es": "Evaluaciones máx. búsqueda local"
+      },
+      "description": {
+        "en": "Evaluation budget of each local search invocation.",
+        "es": "Presupuesto de evaluaciones de cada invocación de búsqueda local."
+      }
+    },
+    {
+      "name": "lsStep",
+      "type": "float",
+      "default": 0.05,
+      "min": 0.001,
+      "max": 1,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": {
+        "en": "Local search step",
+        "es": "Paso de búsqueda local"
+      },
+      "description": {
+        "en": "Initial Hooke–Jeeves step size as a fraction of the domain width.",
+        "es": "Tamaño de paso inicial de Hooke–Jeeves como fracción del ancho del dominio."
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "styblinskitang",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-nd",
+  "domain": "real",
+  "shortName": "Styblinski",
+  "name": {
+    "en": "Styblinski–Tang Function (N-D)",
+    "es": "Función de Styblinski–Tang (N-D)"
+  },
+  "description": {
+    "en": "Multimodal N-dimensional benchmark with global minimum near -39.16616*n at x_i ≈ -2.903534.",
+    "es": "Benchmark multimodal N-dimensional con mínimo global cercano a -39.16616*n en x_i ≈ -2.903534."
+  },
+  "tags": [
+    "gold-standard",
+    "benchmark",
+    "nonlinear",
+    "nd",
+    "real",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1016/0893-6080(90)90029-K",
+      "role": "original",
+      "title": "Experiments in nonconvex optimization: Stochastic approximation with function smoothing and simulated annealing",
+      "authors": [
+        "M. A. Styblinski",
+        "T.-S. Tang"
+      ],
+      "year": 1990,
+      "venue": "Neural Networks 3(4), 467-483"
+    }
+  ],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": null,
+  "defaultLimits": {
+    "min": -5,
+    "max": 5
+  }
+}

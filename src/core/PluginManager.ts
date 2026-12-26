@@ -147,6 +147,12 @@ export class PluginManager {
         step: p.step,
         nullable: p.nullable,
         required: p.required,
+        options: p.options
+          ? p.options.map((o) => ({
+              value: o.value,
+              label: getLocalizedText(o.label, lang),
+            }))
+          : undefined,
         group: p.group,
         label: getLocalizedText(p.label, lang),
         description: getLocalizedText(p.description, lang),

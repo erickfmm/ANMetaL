@@ -1,0 +1,51 @@
+{
+  "id": "gsa",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "physics-inspired",
+  "domain": "real",
+  "shortName": "GSA",
+  "name": {
+    "en": "Gravitational Search Algorithm (GSA)",
+    "es": "Algoritmo de Búsqueda Gravitacional (GSA)"
+  },
+  "description": {
+    "en": "Physics-inspired population optimizer where candidate solutions carry fitness-proportional masses and accelerate toward the Kbest heaviest agents under an exponentially decaying gravitational constant.",
+    "es": "Optimizador poblacional inspirado en la física donde las soluciones tienen masas proporcionales al fitness y se aceleran hacia los Kbest agentes más pesados bajo una constante gravitacional decreciente."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "population",
+    "real",
+    "continuous",
+    "physics-inspired"
+  ],
+  "references": [
+    {
+      "doi": "10.1016/j.ins.2009.03.004",
+      "role": "original",
+      "title": "GSA: A Gravitational Search Algorithm",
+      "authors": [
+        "Esmat Rashedi",
+        "Hossein Nezamabadi-pour",
+        "Saeid Saryazdi"
+      ],
+      "year": 2009,
+      "venue": "Information Sciences 179(13), 2232-2248"
+    },
+    {
+      "doi": "10.1007/s11047-009-9175-3",
+      "role": "alternative",
+      "title": "BGSA: binary gravitational search algorithm",
+      "authors": [
+        "Esmat Rashedi",
+        "Hossein Nezamabadi-pour",
+        "Saeid Saryazdi"
+      ],
+      "year": 2010,
+      "venue": "Natural Computing 9(3), 727-745"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": false
+}

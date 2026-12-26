@@ -1,0 +1,56 @@
+{
+  "id": "perm",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-nd",
+  "domain": "real",
+  "shortName": "Perm",
+  "name": {
+    "en": "Perm Function (N-D)",
+    "es": "Función Perm (N-D)"
+  },
+  "description": {
+    "en": "High-degree polynomial benchmark with steep valleys and global minimum 0 at x_i = i.",
+    "es": "Benchmark polinomial de alto grado con valles pronunciados y mínimo global 0 en x_i = i."
+  },
+  "tags": [
+    "gold-standard",
+    "benchmark",
+    "nonlinear",
+    "nd",
+    "real",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1109/4235.771163",
+      "role": "source",
+      "title": "Evolutionary programming made faster",
+      "authors": [
+        "Xin Yao",
+        "Yong Liu",
+        "Guangming Lin"
+      ],
+      "year": 1999,
+      "venue": "IEEE Transactions on Evolutionary Computation 3(2), 82-102"
+    },
+    {
+      "doi": "10.1504/IJMMNO.2013.055204",
+      "role": "source",
+      "title": "A literature survey of benchmark functions for global optimisation problems",
+      "authors": [
+        "Momin Jamil",
+        "Xin-She Yang"
+      ],
+      "year": 2013,
+      "venue": "International Journal of Mathematical Modelling and Numerical Optimisation 4(2), 150-194"
+    }
+  ],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": 0,
+  "defaultLimits": {
+    "min": -10,
+    "max": 10
+  }
+}

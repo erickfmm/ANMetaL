@@ -1,0 +1,60 @@
+{
+  "id": "cem",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "estimation-of-distribution",
+  "domain": "real",
+  "shortName": "CEM",
+  "name": {
+    "en": "Cross-Entropy Method (CEM)",
+    "es": "Método de Entropía Cruzada (CEM)"
+  },
+  "description": {
+    "en": "Model-based optimizer that samples candidates from a factorized Gaussian, selects the top elite quantile and updates mean and standard deviation with exponential smoothing.",
+    "es": "Optimizador basado en modelos que muestrea candidatos de una gaussiana factorizada, selecciona el cuantil élite superior y actualiza media y desviación estándar con suavizado exponencial."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "population",
+    "real",
+    "continuous",
+    "estimation-of-distribution",
+    "model-based",
+    "classic"
+  ],
+  "references": [
+    {
+      "doi": "10.1016/S0377-2217(96)00385-2",
+      "role": "original",
+      "title": "Optimization of computer simulation models with rare events",
+      "authors": [
+        "Reuven Y. Rubinstein"
+      ],
+      "year": 1997,
+      "venue": "European Journal of Operational Research 99(1), 89-112"
+    },
+    {
+      "doi": "10.1023/A:1010091220143",
+      "role": "source",
+      "title": "The Cross-Entropy Method for Combinatorial and Continuous Optimization",
+      "authors": [
+        "Reuven Rubinstein"
+      ],
+      "year": 1999,
+      "venue": "Methodology and Computing in Applied Probability 1(2), 127-190"
+    },
+    {
+      "doi": "10.1007/978-1-4757-4321-0",
+      "role": "related",
+      "title": "The Cross-Entropy Method: A Unified Approach to Combinatorial Optimization, Monte-Carlo Simulation, and Machine Learning",
+      "authors": [
+        "Reuven Y. Rubinstein",
+        "Dirk P. Kroese"
+      ],
+      "year": 2004,
+      "venue": "Springer (Information Science and Statistics)"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": false
+}

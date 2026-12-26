@@ -1,0 +1,149 @@
+{
+  "parameters": [
+    {
+      "name": "iterations",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Iterations",
+        "es": "Iteraciones"
+      },
+      "description": {
+        "en": "Maximum number of iterations to execute.",
+        "es": "Número máximo de iteraciones a ejecutar."
+      }
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "default": 30,
+      "min": 3,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Population",
+        "es": "Población"
+      },
+      "description": {
+        "en": "Number of wolves in the pack (minimum 3 for alpha, beta, delta).",
+        "es": "Número de lobos en la manada (mínimo 3 para alfa, beta, delta)."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 42,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Seed",
+        "es": "Semilla"
+      },
+      "description": {
+        "en": "Pseudo-random number generator seed for reproducible runs.",
+        "es": "Semilla del generador de números pseudoaleatorios para ejecuciones reproducibles."
+      }
+    },
+    {
+      "name": "verbose",
+      "type": "boolean",
+      "default": false,
+      "group": "common",
+      "label": {
+        "en": "Verbose",
+        "es": "Detallado"
+      },
+      "description": {
+        "en": "Log progress of every iteration to the console when enabled.",
+        "es": "Registra el progreso de cada iteración en la consola cuando está habilitado."
+      }
+    },
+    {
+      "name": "maxEvaluations",
+      "type": "integer",
+      "default": 0,
+      "min": 0,
+      "step": 100,
+      "group": "common",
+      "label": {
+        "en": "Max evaluations",
+        "es": "Evaluaciones máximas"
+      },
+      "description": {
+        "en": "Maximum number of objective evaluations (0 = unlimited).",
+        "es": "Número máximo de evaluaciones de la función objetivo (0 = ilimitado)."
+      }
+    },
+    {
+      "name": "aStart",
+      "type": "float",
+      "default": 2,
+      "min": 0.5,
+      "max": 4,
+      "step": 0.1,
+      "group": "algorithm",
+      "label": {
+        "en": "Initial coefficient (a)",
+        "es": "Coeficiente inicial (a)"
+      },
+      "description": {
+        "en": "Value from which the coefficient a decreases linearly to 0; it sets the exploration strength.",
+        "es": "Valor desde el cual el coeficiente a disminuye linealmente hasta 0; fija la fuerza de exploración."
+      }
+    },
+    {
+      "name": "stagnationVariation",
+      "type": "float",
+      "default": 0.2,
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": {
+        "en": "Stagnation variation",
+        "es": "Variación de estancamiento"
+      },
+      "description": {
+        "en": "Minimum relative fitness change required before triggering a random leap.",
+        "es": "Cambio relativo mínimo en el fitness requerido antes de activar un salto aleatorio."
+      }
+    },
+    {
+      "name": "itsStagnation",
+      "type": "integer",
+      "default": 5,
+      "min": 1,
+      "step": 1,
+      "nullable": true,
+      "group": "algorithm",
+      "label": {
+        "en": "Stagnation iterations",
+        "es": "Iteraciones de estancamiento"
+      },
+      "description": {
+        "en": "Interval of iterations between stagnation checks (null disables leaps).",
+        "es": "Intervalo de iteraciones entre comprobaciones de estancamiento (null desactiva los saltos)."
+      }
+    },
+    {
+      "name": "leapPercentage",
+      "type": "float",
+      "default": 0.5,
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": {
+        "en": "Leap percentage",
+        "es": "Porcentaje de salto"
+      },
+      "description": {
+        "en": "Fraction of the population randomly repositioned when stagnation is detected.",
+        "es": "Fracción de la población reubicada aleatoriamente cuando se detecta estancamiento."
+      }
+    }
+  ]
+}

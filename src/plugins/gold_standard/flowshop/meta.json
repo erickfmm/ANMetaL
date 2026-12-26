@@ -1,0 +1,50 @@
+{
+  "id": "flowshop",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nphard-categorical",
+  "domain": "categorical",
+  "shortName": "FlowShop",
+  "name": {
+    "en": "Permutation Flow-Shop Scheduling",
+    "es": "Planificación Flow-Shop por Permutación"
+  },
+  "description": {
+    "en": "Sequence N jobs across M machines minimizing the total completion time (makespan).",
+    "es": "Secuencia N trabajos en M máquinas minimizando el tiempo total de finalización (makespan)."
+  },
+  "tags": [
+    "gold-standard",
+    "nphard",
+    "categorical",
+    "permutation",
+    "discrete",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1002/nav.3800010110",
+      "role": "original",
+      "title": "Optimal two- and three-stage production schedules with setup times included",
+      "authors": [
+        "S. M. Johnson"
+      ],
+      "year": 1954,
+      "venue": "Naval Research Logistics Quarterly 1(1), 61-68"
+    },
+    {
+      "doi": "10.1016/0377-2217(93)90182-M",
+      "role": "related",
+      "title": "Benchmarks for basic scheduling problems",
+      "authors": [
+        "E. Taillard"
+      ],
+      "year": 1993,
+      "venue": "European Journal of Operational Research 64(2), 278-285"
+    }
+  ],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": null,
+  "defaultLimits": null
+}

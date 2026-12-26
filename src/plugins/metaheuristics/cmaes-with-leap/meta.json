@@ -1,0 +1,76 @@
+{
+  "id": "cmaes-with-leap",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "evolutionary",
+  "domain": "real",
+  "shortName": "CMAESWL",
+  "name": {
+    "en": "CMA-ES with Leap (Restart)",
+    "es": "CMA-ES con Salto (Reinicio)"
+  },
+  "description": {
+    "en": "Derandomized evolution strategy that samples offspring from a multivariate normal distribution whose covariance matrix is learned from the evolution path and the selected offspring, and adapts a global step size by cumulative step-size adaptation. Adds stagnation-triggered random leap reinitialization.",
+    "es": "Estrategia evolutiva desaleatorizada que muestrea descendientes de una distribución normal multivariada cuya matriz de covarianza se aprende del camino evolutivo y de los descendientes seleccionados, y adapta un tamaño de paso global mediante adaptación acumulativa. Añade reinicialización aleatoria por salto ante estancamiento."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "population",
+    "real",
+    "continuous",
+    "evolutionary",
+    "evolution-strategy",
+    "model-based",
+    "adaptive",
+    "leap"
+  ],
+  "references": [
+    {
+      "doi": "10.1162/106365601750190398",
+      "role": "source",
+      "title": "Completely Derandomized Self-Adaptation in Evolution Strategies",
+      "authors": [
+        "Nikolaus Hansen",
+        "Andreas Ostermeier"
+      ],
+      "year": 2001,
+      "venue": "Evolutionary Computation 9(2), 159-195"
+    },
+    {
+      "doi": "10.1162/106365603321828970",
+      "role": "source",
+      "title": "Reducing the Time Complexity of the Derandomized Evolution Strategy with Covariance Matrix Adaptation (CMA-ES)",
+      "authors": [
+        "Nikolaus Hansen",
+        "Sibylle D. Müller",
+        "Petros Koumoutsakos"
+      ],
+      "year": 2003,
+      "venue": "Evolutionary Computation 11(1), 1-18"
+    },
+    {
+      "doi": "10.1109/CEC.2005.1554902",
+      "role": "related",
+      "title": "A Restart CMA Evolution Strategy With Increasing Population Size",
+      "authors": [
+        "Anne Auger",
+        "Nikolaus Hansen"
+      ],
+      "year": 2005,
+      "venue": "Proceedings of the 2005 IEEE Congress on Evolutionary Computation, 1769-1776"
+    },
+    {
+      "doi": "10.1007/978-3-540-87700-4_30",
+      "role": "alternative",
+      "title": "A Simple Modification in CMA-ES Achieving Linear Time and Space Complexity",
+      "authors": [
+        "Raymond Ros",
+        "Nikolaus Hansen"
+      ],
+      "year": 2008,
+      "venue": "Parallel Problem Solving from Nature – PPSN X, Lecture Notes in Computer Science 5199, 296-305"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": true
+}

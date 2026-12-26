@@ -1,0 +1,54 @@
+{
+  "id": "lshade",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "evolutionary",
+  "domain": "real",
+  "shortName": "LSHADE",
+  "name": {
+    "en": "L-SHADE (Success-History Adaptive DE with Linear Population Size Reduction)",
+    "es": "L-SHADE (DE adaptativo por historial de éxito con reducción lineal de población)"
+  },
+  "description": {
+    "en": "Self-adaptive differential evolution: F and CR are sampled per individual from Cauchy and normal distributions centred on successful past values, a current-to-pbest mutation uses an archive of replaced parents, and the population shrinks linearly over the run.",
+    "es": "Evolución diferencial autoadaptativa: F y CR se muestrean por individuo de distribuciones de Cauchy y normal centradas en valores exitosos previos, una mutación current-to-pbest usa un archivo de padres reemplazados y la población se reduce linealmente durante la ejecución."
+  },
+  "author": "Erick Merino",
+  "tags": ["population", "real", "continuous", "evolutionary", "differential-evolution", "adaptive"],
+  "references": [
+    {
+      "doi": "10.1109/CEC.2014.6900380",
+      "role": "original",
+      "title": "Improving the search performance of SHADE using linear population size reduction",
+      "authors": ["Ryoji Tanabe", "Alex S. Fukunaga"],
+      "year": 2014,
+      "venue": "Proceedings of the 2014 IEEE Congress on Evolutionary Computation (CEC), 1658-1665"
+    },
+    {
+      "doi": "10.1109/CEC.2013.6557555",
+      "role": "alternative",
+      "title": "Success-history based parameter adaptation for Differential Evolution",
+      "authors": ["Ryoji Tanabe", "Alex Fukunaga"],
+      "year": 2013,
+      "venue": "Proceedings of the 2013 IEEE Congress on Evolutionary Computation (CEC), 71-78"
+    },
+    {
+      "doi": "10.1109/TEVC.2009.2014613",
+      "role": "alternative",
+      "title": "JADE: Adaptive Differential Evolution With Optional External Archive",
+      "authors": ["Jingqiao Zhang", "Arthur C. Sanderson"],
+      "year": 2009,
+      "venue": "IEEE Transactions on Evolutionary Computation 13(5), 945-958"
+    },
+    {
+      "doi": "10.1016/j.swevo.2016.01.004",
+      "role": "related",
+      "title": "Recent advances in differential evolution – An updated survey",
+      "authors": ["Swagatam Das", "Sankha Subhra Mullick", "Ponnuthurai Nagaratnam Suganthan"],
+      "year": 2016,
+      "venue": "Swarm and Evolutionary Computation 27, 1-30"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": false
+}

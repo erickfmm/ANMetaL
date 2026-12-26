@@ -1,0 +1,40 @@
+{
+  "id": "labs",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nphard-categorical",
+  "domain": "categorical",
+  "shortName": "LABS",
+  "name": {
+    "en": "Low-Autocorrelation Binary Sequences (LABS)",
+    "es": "Secuencias Binarias de Baja Autocorrelación (LABS)"
+  },
+  "description": {
+    "en": "Find a ±1 binary sequence of length N maximizing the Golay merit factor n² / (2 Σ C_k²).",
+    "es": "Encuentra una secuencia binaria ±1 de longitud N maximizando el factor de mérito de Golay n² / (2 Σ C_k²)."
+  },
+  "tags": [
+    "gold-standard",
+    "nphard",
+    "categorical",
+    "binary",
+    "discrete",
+    "maximization"
+  ],
+  "references": [
+    {
+      "doi": "10.1109/TIT.1977.1055653",
+      "role": "original",
+      "title": "Sieves for low autocorrelation binary sequences",
+      "authors": [
+        "M. Golay"
+      ],
+      "year": 1977,
+      "venue": "IEEE Transactions on Information Theory 23(1), 43-51"
+    }
+  ],
+  "dimensions": "n",
+  "optimizationType": "max",
+  "theoreticalOptimum": null,
+  "defaultLimits": null
+}

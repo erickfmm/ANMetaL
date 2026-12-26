@@ -1,0 +1,55 @@
+{
+  "id": "schwefel221",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-nd",
+  "domain": "real",
+  "shortName": "Schw221",
+  "name": {
+    "en": "Schwefel 2.21 Function (N-D)",
+    "es": "Función de Schwefel 2.21 (N-D)"
+  },
+  "description": {
+    "en": "Unimodal non-smooth Chebyshev-norm N-dimensional benchmark max_i |x_i|, minimum 0 at the origin.",
+    "es": "Benchmark unimodal no suave de norma de Chebyshev N-dimensional max_i |x_i|, mínimo 0 en el origen."
+  },
+  "tags": [
+    "gold-standard",
+    "benchmark",
+    "nonlinear",
+    "nd",
+    "real",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1007/978-3-0348-5927-1",
+      "role": "original",
+      "title": "Numerische Optimierung von Computer-Modellen mittels der Evolutionsstrategie",
+      "authors": [
+        "Hans-Paul Schwefel"
+      ],
+      "year": 1977,
+      "venue": "Birkhäuser Basel (Interdisciplinary Systems Research, vol. 26)"
+    },
+    {
+      "doi": "10.1109/4235.771163",
+      "role": "source",
+      "title": "Evolutionary programming made faster",
+      "authors": [
+        "Xin Yao",
+        "Yong Liu",
+        "Guangming Lin"
+      ],
+      "year": 1999,
+      "venue": "IEEE Transactions on Evolutionary Computation 3(2), 82-102"
+    }
+  ],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": 0,
+  "defaultLimits": {
+    "min": -100,
+    "max": 100
+  }
+}

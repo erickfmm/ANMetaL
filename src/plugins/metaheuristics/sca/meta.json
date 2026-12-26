@@ -1,0 +1,37 @@
+{
+  "id": "sca",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "math-based",
+  "domain": "real",
+  "shortName": "SCA",
+  "name": {
+    "en": "Sine Cosine Algorithm (SCA)",
+    "es": "Algoritmo Seno Coseno (SCA)"
+  },
+  "description": {
+    "en": "Metaphor-free mathematical metaheuristic whose candidates oscillate toward or away from the best solution using sine and cosine terms of decreasing amplitude.",
+    "es": "Metaheurística matemática sin metáfora cuyos candidatos oscilan hacia o desde la mejor solución mediante términos seno y coseno de amplitud decreciente."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "population",
+    "real",
+    "continuous",
+    "math-based"
+  ],
+  "references": [
+    {
+      "doi": "10.1016/j.knosys.2015.12.022",
+      "role": "original",
+      "title": "SCA: A Sine Cosine Algorithm for solving optimization problems",
+      "authors": [
+        "Seyedali Mirjalili"
+      ],
+      "year": 2016,
+      "venue": "Knowledge-Based Systems 96, 120-133"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": false
+}

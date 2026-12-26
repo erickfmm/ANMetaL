@@ -1,0 +1,94 @@
+{
+  "parameters": [
+    {
+      "name": "iterations",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Iterations", "es": "Iteraciones" },
+      "description": {
+        "en": "Maximum number of iterations to execute.",
+        "es": "Número máximo de iteraciones a ejecutar."
+      }
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "default": 30,
+      "min": 2,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Population", "es": "Población" },
+      "description": {
+        "en": "Number of whales in the pod.",
+        "es": "Número de ballenas en la manada."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 42,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Seed", "es": "Semilla" },
+      "description": {
+        "en": "Pseudo-random number generator seed for reproducible runs.",
+        "es": "Semilla del generador de números pseudoaleatorios para ejecuciones reproducibles."
+      }
+    },
+    {
+      "name": "verbose",
+      "type": "boolean",
+      "default": false,
+      "group": "common",
+      "label": { "en": "Verbose", "es": "Detallado" },
+      "description": {
+        "en": "Log progress of every iteration to the console when enabled.",
+        "es": "Registra el progreso de cada iteración en la consola cuando está habilitado."
+      }
+    },
+    {
+      "name": "maxEvaluations",
+      "type": "integer",
+      "default": 0,
+      "min": 0,
+      "step": 100,
+      "group": "common",
+      "label": { "en": "Max evaluations", "es": "Evaluaciones máximas" },
+      "description": {
+        "en": "Maximum number of objective evaluations (0 = unlimited).",
+        "es": "Número máximo de evaluaciones de la función objetivo (0 = ilimitado)."
+      }
+    },
+    {
+      "name": "aStart",
+      "type": "float",
+      "default": 2,
+      "min": 0.5,
+      "max": 4,
+      "step": 0.1,
+      "group": "algorithm",
+      "label": { "en": "Initial coefficient (a)", "es": "Coeficiente inicial (a)" },
+      "description": {
+        "en": "Value from which the coefficient a decreases linearly to 0; |A| < 1 exploits the best solution and |A| ≥ 1 explores.",
+        "es": "Valor desde el cual el coeficiente a disminuye linealmente hasta 0; |A| < 1 explota la mejor solución y |A| ≥ 1 explora."
+      }
+    },
+    {
+      "name": "spiralB",
+      "type": "float",
+      "default": 1,
+      "min": 0.1,
+      "max": 5,
+      "step": 0.1,
+      "group": "algorithm",
+      "label": { "en": "Spiral constant (b)", "es": "Constante de la espiral (b)" },
+      "description": {
+        "en": "Shape of the logarithmic spiral used by the bubble-net attacking method.",
+        "es": "Forma de la espiral logarítmica usada por el método de ataque de red de burbujas."
+      }
+    }
+  ]
+}

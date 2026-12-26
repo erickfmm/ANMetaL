@@ -1,0 +1,35 @@
+{
+  "id": "simpson",
+  "version": "1.0.0",
+  "category": "optimizer",
+  "subcategory": "integration",
+  "domain": "scalar",
+  "shortName": "Simpson",
+  "name": {
+    "en": "Composite Simpson's Rule",
+    "es": "Regla Compuesta de Simpson"
+  },
+  "description": {
+    "en": "Fourth-order numerical quadrature approximating the definite integral of f(x) over [xStart, xEnd].",
+    "es": "Cuadratura numérica de cuarto orden que aproxima la integral definida de f(x) en [xStart, xEnd]."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "optimizer",
+    "scalar",
+    "integration",
+    "classic"
+  ],
+  "references": [
+    {
+      "doi": "10.1002/9781119121534",
+      "role": "related",
+      "title": "Numerical Methods for Ordinary Differential Equations",
+      "authors": [
+        "J. C. Butcher"
+      ],
+      "year": 2016,
+      "venue": "John Wiley & Sons (3rd ed.)"
+    }
+  ]
+}

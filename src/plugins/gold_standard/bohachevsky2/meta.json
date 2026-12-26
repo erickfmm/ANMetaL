@@ -1,0 +1,51 @@
+{
+  "id": "bohachevsky2",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-2d",
+  "domain": "real",
+  "shortName": "Bohach2",
+  "name": {
+    "en": "Bohachevsky N.2 Function (2D)",
+    "es": "Función de Bohachevsky N.2 (2D)"
+  },
+  "description": {
+    "en": "Bowl-shaped 2D landscape overlaid with coupled cosine ripples and global minimum 0 at (0, 0).",
+    "es": "Paisaje 2D en forma de cuenco con ondas coseno acopladas y mínimo global 0 en (0, 0)."
+  },
+  "tags": [
+    "gold-standard",
+    "benchmark",
+    "nonlinear",
+    "2d",
+    "real",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1080/00401706.1986.10488128",
+      "role": "original",
+      "title": "Generalized Simulated Annealing for Function Optimization",
+      "authors": [
+        "Ihor O. Bohachevsky",
+        "Mark E. Johnson",
+        "Myron L. Stein"
+      ],
+      "year": 1986,
+      "venue": "Technometrics 28(3), 209-217"
+    }
+  ],
+  "dimensions": 2,
+  "optimizationType": "min",
+  "theoreticalOptimum": 0,
+  "defaultLimits": {
+    "min": [
+      -100,
+      -100
+    ],
+    "max": [
+      100,
+      100
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "parameters": [
+    {
+      "name": "n",
+      "type": "integer",
+      "default": 12,
+      "min": 4,
+      "max": 50,
+      "step": 1,
+      "group": "problem",
+      "label": {
+        "en": "Facilities (N)",
+        "es": "Instalaciones (N)"
+      },
+      "description": {
+        "en": "Number of facilities and locations.",
+        "es": "Número de instalaciones y ubicaciones."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 0,
+      "step": 1,
+      "group": "problem",
+      "label": {
+        "en": "Instance seed",
+        "es": "Semilla de instancia"
+      },
+      "description": {
+        "en": "Seed used to generate the random problem instance.",
+        "es": "Semilla usada para generar la instancia aleatoria del problema."
+      }
+    }
+  ]
+}

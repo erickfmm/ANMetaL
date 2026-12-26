@@ -1,0 +1,21 @@
+{
+  "parameters": [
+    {
+      "name": "n",
+      "type": "integer",
+      "default": 32,
+      "min": 4,
+      "max": 128,
+      "step": 1,
+      "group": "problem",
+      "label": {
+        "en": "Sequence length (N)",
+        "es": "Longitud de secuencia (N)"
+      },
+      "description": {
+        "en": "Length of the ±1 sequence.",
+        "es": "Longitud de la secuencia ±1."
+      }
+    }
+  ]
+}

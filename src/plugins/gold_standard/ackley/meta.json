@@ -1,0 +1,54 @@
+{
+  "id": "ackley",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-nd",
+  "domain": "real",
+  "shortName": "Ackley",
+  "name": {
+    "en": "Ackley Function (N-D)",
+    "es": "Función de Ackley (N-D)"
+  },
+  "description": {
+    "en": "Multimodal N-dimensional benchmark with a nearly flat outer region and a steep central hole containing global minimum 0 at the origin.",
+    "es": "Benchmark multimodal N-dimensional con región exterior casi plana y un pozo central pronunciado con mínimo global 0 en el origen."
+  },
+  "tags": [
+    "gold-standard",
+    "benchmark",
+    "nonlinear",
+    "nd",
+    "real",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1007/978-1-4613-1997-9",
+      "role": "original",
+      "title": "A Connectionist Machine for Genetic Hillclimbing",
+      "authors": [
+        "David H. Ackley"
+      ],
+      "year": 1987,
+      "venue": "The Kluwer International Series in Engineering and Computer Science"
+    },
+    {
+      "doi": "10.1504/IJMMNO.2013.055204",
+      "role": "source",
+      "title": "A literature survey of benchmark functions for global optimisation problems",
+      "authors": [
+        "Momin Jamil",
+        "Xin-She Yang"
+      ],
+      "year": 2013,
+      "venue": "International Journal of Mathematical Modelling and Numerical Optimisation 4(2), 150-194"
+    }
+  ],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": 0,
+  "defaultLimits": {
+    "min": -32.768,
+    "max": 32.768
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "qap-real",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nphard-real",
+  "domain": "real",
+  "shortName": "QAP-R",
+  "name": {
+    "en": "Quadratic Assignment Problem (Random Keys)",
+    "es": "Asignación Cuadrática (Claves Aleatorias)"
+  },
+  "description": {
+    "en": "Real-encoded QAP decoded via argsort random keys on [0, 1]^N for continuous metaheuristics.",
+    "es": "QAP con codificación real decodificada mediante claves aleatorias argsort en [0, 1]^N para metaheurísticas continuas."
+  },
+  "tags": [
+    "gold-standard",
+    "nphard",
+    "real",
+    "continuous",
+    "permutation",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.2307/1907742",
+      "role": "original",
+      "title": "Assignment Problems and the Location of Economic Activities",
+      "authors": [
+        "Tjalling C. Koopmans",
+        "Martin Beckmann"
+      ],
+      "year": 1957,
+      "venue": "Econometrica 25(1), 53-76"
+    },
+    {
+      "doi": "10.1287/ijoc.6.2.154",
+      "role": "source",
+      "title": "Genetic Algorithms and Random Keys for Sequencing and Optimization",
+      "authors": [
+        "James C. Bean"
+      ],
+      "year": 1994,
+      "venue": "ORSA Journal on Computing 6(2), 154-160"
+    }
+  ],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": null,
+  "defaultLimits": {
+    "min": 0,
+    "max": 1
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "parameters": [
+    {
+      "name": "iterations",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Iterations", "es": "Iteraciones" },
+      "description": {
+        "en": "Maximum number of iterations to execute.",
+        "es": "Número máximo de iteraciones a ejecutar."
+      }
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "default": 30,
+      "min": 4,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Population", "es": "Población" },
+      "description": {
+        "en": "Number of particles in the swarm.",
+        "es": "Número de partículas en el enjambre."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 42,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Seed", "es": "Semilla" },
+      "description": {
+        "en": "Pseudo-random number generator seed for reproducible runs.",
+        "es": "Semilla del generador de números pseudoaleatorios para ejecuciones reproducibles."
+      }
+    },
+    {
+      "name": "verbose",
+      "type": "boolean",
+      "default": false,
+      "group": "common",
+      "label": { "en": "Verbose", "es": "Detallado" },
+      "description": {
+        "en": "Log progress of every iteration to the console when enabled.",
+        "es": "Registra el progreso de cada iteración en la consola cuando está habilitado."
+      }
+    },
+    {
+      "name": "maxEvaluations",
+      "type": "integer",
+      "default": 0,
+      "min": 0,
+      "step": 100,
+      "group": "common",
+      "label": { "en": "Max evaluations", "es": "Evaluaciones máximas" },
+      "description": {
+        "en": "Maximum number of objective evaluations (0 = unlimited).",
+        "es": "Número máximo de evaluaciones de la función objetivo (0 = ilimitado)."
+      }
+    },
+    {
+      "name": "topology",
+      "type": "select",
+      "default": "ring",
+      "options": [
+        { "value": "ring", "label": { "en": "Ring", "es": "Anillo" } },
+        { "value": "vonNeumann", "label": { "en": "Von Neumann grid", "es": "Cuadrícula de Von Neumann" } },
+        { "value": "random", "label": { "en": "Random (dynamic)", "es": "Aleatorio (dinámico)" } },
+        { "value": "star", "label": { "en": "Star (global best)", "es": "Estrella (mejor global)" } }
+      ],
+      "group": "algorithm",
+      "label": { "en": "Topology", "es": "Topología" },
+      "description": {
+        "en": "ring = l neighbours on each side; vonNeumann = square grid; random = k random neighbours re-drawn each iteration; star = global best.",
+        "es": "ring = l vecinos a cada lado; vonNeumann = cuadrícula; random = k vecinos aleatorios redibujados en cada iteración; star = mejor global."
+      }
+    },
+    {
+      "name": "neighborhoodSize",
+      "type": "integer",
+      "default": 2,
+      "min": 1,
+      "step": 1,
+      "group": "algorithm",
+      "label": { "en": "Neighborhood size (l)", "es": "Tamaño del vecindario (l)" },
+      "description": {
+        "en": "Half-width of the ring or number of random neighbours. Ignored by vonNeumann and star.",
+        "es": "Semiancho del anillo o número de vecinos aleatorios. Se ignora con vonNeumann y star."
+      }
+    },
+    {
+      "name": "omega",
+      "type": "float",
+      "default": 0.5,
+      "min": 0,
+      "max": 2,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": { "en": "Inertia weight (Omega)", "es": "Peso de inercia (Omega)" },
+      "description": {
+        "en": "Controls how much of each particle's previous velocity is preserved.",
+        "es": "Controla qué proporción de la velocidad previa de cada partícula se conserva."
+      }
+    },
+    {
+      "name": "phiP",
+      "type": "float",
+      "default": 1,
+      "min": 0,
+      "max": 4,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": { "en": "Cognitive coefficient (Phi P)", "es": "Coeficiente cognitivo (Phi P)" },
+      "description": {
+        "en": "Attraction weight toward each particle's own personal best position.",
+        "es": "Peso de atracción hacia la mejor posición personal de cada partícula."
+      }
+    },
+    {
+      "name": "phiG",
+      "type": "float",
+      "default": 1,
+      "min": 0,
+      "max": 4,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": { "en": "Social coefficient (Phi G)", "es": "Coeficiente social (Phi G)" },
+      "description": {
+        "en": "Attraction weight toward the best position found by the neighbourhood.",
+        "es": "Peso de atracción hacia la mejor posición encontrada por el vecindario."
+      }
+    }
+  ]
+}

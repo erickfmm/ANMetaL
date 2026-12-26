@@ -1,0 +1,66 @@
+{
+  "id": "shekel",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-fixed",
+  "domain": "real",
+  "shortName": "Shekel",
+  "name": {
+    "en": "Shekel Function (4D)",
+    "es": "Función de Shekel (4D)"
+  },
+  "description": {
+    "en": "Multimodal 4D benchmark on [0, 10]⁴ with m = 5, 7 or 10 deep local minima around (4, 4, 4, 4).",
+    "es": "Benchmark multimodal 4D en [0, 10]⁴ con m = 5, 7 o 10 mínimos locales profundos alrededor de (4, 4, 4, 4)."
+  },
+  "tags": [
+    "gold-standard",
+    "benchmark",
+    "nonlinear",
+    "4d",
+    "real",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1109/4235.771163",
+      "role": "source",
+      "title": "Evolutionary programming made faster",
+      "authors": [
+        "Xin Yao",
+        "Yong Liu",
+        "Guangming Lin"
+      ],
+      "year": 1999,
+      "venue": "IEEE Transactions on Evolutionary Computation 3(2), 82-102"
+    },
+    {
+      "doi": "10.1504/IJMMNO.2013.055204",
+      "role": "source",
+      "title": "A literature survey of benchmark functions for global optimisation problems",
+      "authors": [
+        "Momin Jamil",
+        "Xin-She Yang"
+      ],
+      "year": 2013,
+      "venue": "International Journal of Mathematical Modelling and Numerical Optimisation 4(2), 150-194"
+    }
+  ],
+  "dimensions": 4,
+  "optimizationType": "min",
+  "theoreticalOptimum": null,
+  "defaultLimits": {
+    "min": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "max": [
+      10,
+      10,
+      10,
+      10
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "nqueens",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nphard-categorical",
+  "domain": "categorical",
+  "shortName": "NQueens",
+  "name": {
+    "en": "N-Queens Problem",
+    "es": "Problema de las N-Reinas"
+  },
+  "description": {
+    "en": "Place N queens on an N×N chessboard (one per row) minimizing the number of attacking pairs along columns and diagonals.",
+    "es": "Coloca N reinas en un tablero N×N (una por fila) minimizando el número de pares que se atacan en columnas y diagonales."
+  },
+  "tags": [
+    "gold-standard",
+    "nphard",
+    "categorical",
+    "permutation",
+    "discrete",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1016/j.disc.2007.12.043",
+      "role": "source",
+      "title": "A survey of known results and research areas for n-queens",
+      "authors": [
+        "Jordan Bell",
+        "Brett Stevens"
+      ],
+      "year": 2009,
+      "venue": "Discrete Mathematics 309(1), 1-31"
+    }
+  ],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": 0,
+  "defaultLimits": null
+}

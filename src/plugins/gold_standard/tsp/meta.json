@@ -1,0 +1,62 @@
+{
+  "id": "tsp",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nphard-categorical",
+  "domain": "categorical",
+  "shortName": "TSP",
+  "name": {
+    "en": "Traveling Salesman Problem (TSP)",
+    "es": "Problema del Viajante (TSP)"
+  },
+  "description": {
+    "en": "Find the shortest closed Euclidean tour visiting all N cities exactly once.",
+    "es": "Encuentra el recorrido cerrado euclidiano más corto que visita todas las N ciudades exactamente una vez."
+  },
+  "tags": [
+    "gold-standard",
+    "nphard",
+    "categorical",
+    "permutation",
+    "discrete",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1287/opre.2.4.393",
+      "role": "original",
+      "title": "Solution of a Large-Scale Traveling-Salesman Problem",
+      "authors": [
+        "G. Dantzig",
+        "R. Fulkerson",
+        "S. Johnson"
+      ],
+      "year": 1954,
+      "venue": "Journal of the Operations Research Society of America 2(4), 393-410"
+    },
+    {
+      "doi": "10.1287/ijoc.3.4.376",
+      "role": "related",
+      "title": "TSPLIB—A Traveling Salesman Problem Library",
+      "authors": [
+        "Gerhard Reinelt"
+      ],
+      "year": 1991,
+      "venue": "ORSA Journal on Computing 3(4), 376-384"
+    },
+    {
+      "doi": "10.1214/aoms/1177706098",
+      "role": "related",
+      "title": "Random Graphs",
+      "authors": [
+        "E. N. Gilbert"
+      ],
+      "year": 1959,
+      "venue": "The Annals of Mathematical Statistics 30(4), 1141-1144"
+    }
+  ],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": null,
+  "defaultLimits": null
+}

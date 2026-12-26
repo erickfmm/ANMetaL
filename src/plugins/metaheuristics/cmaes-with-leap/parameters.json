@@ -1,0 +1,249 @@
+{
+  "parameters": [
+    {
+      "name": "iterations",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Iterations",
+        "es": "Iteraciones"
+      },
+      "description": {
+        "en": "Maximum number of iterations to execute.",
+        "es": "Número máximo de iteraciones a ejecutar."
+      }
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "default": 0,
+      "min": 0,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Population (λ)",
+        "es": "Población (λ)"
+      },
+      "description": {
+        "en": "Number of offspring sampled per generation. 0 = automatic: 4 + floor(3 * ln(n)).",
+        "es": "Número de descendientes muestreados por generación. 0 = automático: 4 + floor(3 * ln(n))."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 42,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Seed",
+        "es": "Semilla"
+      },
+      "description": {
+        "en": "Pseudo-random number generator seed for reproducible runs.",
+        "es": "Semilla del generador de números pseudoaleatorios para ejecuciones reproducibles."
+      }
+    },
+    {
+      "name": "verbose",
+      "type": "boolean",
+      "default": false,
+      "group": "common",
+      "label": {
+        "en": "Verbose",
+        "es": "Detallado"
+      },
+      "description": {
+        "en": "Log progress of every iteration to the console when enabled.",
+        "es": "Registra el progreso de cada iteración en la consola cuando está habilitado."
+      }
+    },
+    {
+      "name": "maxEvaluations",
+      "type": "integer",
+      "default": 0,
+      "min": 0,
+      "step": 100,
+      "group": "common",
+      "label": {
+        "en": "Max evaluations",
+        "es": "Evaluaciones máximas"
+      },
+      "description": {
+        "en": "Maximum number of objective evaluations (0 = unlimited).",
+        "es": "Número máximo de evaluaciones de la función objetivo (0 = ilimitado)."
+      }
+    },
+    {
+      "name": "sigma",
+      "type": "float",
+      "default": 0.5,
+      "min": 0.01,
+      "max": 1,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": {
+        "en": "Initial step size (σ)",
+        "es": "Tamaño de paso inicial (σ)"
+      },
+      "description": {
+        "en": "Initial standard deviation of the search distribution as a fraction of the domain width (0.5 in the reference implementation).",
+        "es": "Desviación estándar inicial de la distribución de búsqueda como fracción del ancho del dominio (0.5 en la implementación de referencia)."
+      }
+    },
+    {
+      "name": "mu",
+      "type": "integer",
+      "default": 0,
+      "min": 0,
+      "step": 1,
+      "group": "algorithm",
+      "label": {
+        "en": "Parents (μ)",
+        "es": "Padres (μ)"
+      },
+      "description": {
+        "en": "Number of best offspring recombined into the new mean. 0 = floor(λ/2).",
+        "es": "Número de mejores descendientes recombinados en la nueva media. 0 = floor(λ/2)."
+      }
+    },
+    {
+      "name": "covariance",
+      "type": "select",
+      "default": "auto",
+      "options": [
+        {
+          "value": "auto",
+          "label": {
+            "en": "Auto (diagonal if n > 50)",
+            "es": "Automático (diagonal si n > 50)"
+          }
+        },
+        {
+          "value": "full",
+          "label": {
+            "en": "Full covariance",
+            "es": "Covarianza completa"
+          }
+        },
+        {
+          "value": "diagonal",
+          "label": {
+            "en": "Diagonal (sep-CMA-ES)",
+            "es": "Diagonal (sep-CMA-ES)"
+          }
+        }
+      ],
+      "group": "algorithm",
+      "label": {
+        "en": "Covariance model",
+        "es": "Modelo de covarianza"
+      },
+      "description": {
+        "en": "full = full covariance matrix; diagonal = axis-parallel (linear time); auto = diagonal when the problem has more than 50 dimensions.",
+        "es": "full = matriz de covarianza completa; diagonal = paralela a los ejes (tiempo lineal); auto = diagonal cuando el problema tiene más de 50 dimensiones."
+      }
+    },
+    {
+      "name": "boundaryHandling",
+      "type": "select",
+      "default": "penalty",
+      "options": [
+        {
+          "value": "penalty",
+          "label": {
+            "en": "Quadratic penalty",
+            "es": "Penalización cuadrática"
+          }
+        },
+        {
+          "value": "clamp",
+          "label": {
+            "en": "Clamp to bounds",
+            "es": "Acotar a límites"
+          }
+        }
+      ],
+      "group": "algorithm",
+      "label": {
+        "en": "Boundary handling",
+        "es": "Tratamiento de fronteras"
+      },
+      "description": {
+        "en": "penalty = evaluate the closest feasible point plus a quadratic penalty; clamp = evaluate the closest feasible point only.",
+        "es": "penalty = evalúa el punto factible más cercano más una penalización cuadrática; clamp = evalúa solo el punto factible más cercano."
+      }
+    },
+    {
+      "name": "penaltyWeight",
+      "type": "float",
+      "default": 1000,
+      "min": 0,
+      "max": 100000,
+      "step": 100,
+      "group": "algorithm",
+      "label": {
+        "en": "Penalty weight (α)",
+        "es": "Peso de penalización (α)"
+      },
+      "description": {
+        "en": "Multiplier of the squared distance to the repaired point when boundaryHandling is penalty.",
+        "es": "Multiplicador de la distancia al cuadrado al punto reparado cuando boundaryHandling es penalty."
+      }
+    },
+    {
+      "name": "stagnationVariation",
+      "type": "float",
+      "default": 0.2,
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": {
+        "en": "Stagnation variation",
+        "es": "Variación de estancamiento"
+      },
+      "description": {
+        "en": "Minimum relative fitness change required before triggering a random leap.",
+        "es": "Cambio relativo mínimo en el fitness requerido antes de activar un salto aleatorio."
+      }
+    },
+    {
+      "name": "itsStagnation",
+      "type": "integer",
+      "default": 5,
+      "min": 1,
+      "step": 1,
+      "nullable": true,
+      "group": "algorithm",
+      "label": {
+        "en": "Stagnation iterations",
+        "es": "Iteraciones de estancamiento"
+      },
+      "description": {
+        "en": "Interval of iterations between stagnation checks (null disables leaps).",
+        "es": "Intervalo de iteraciones entre comprobaciones de estancamiento (null desactiva los saltos)."
+      }
+    },
+    {
+      "name": "leapPercentage",
+      "type": "float",
+      "default": 0.5,
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": {
+        "en": "Leap percentage",
+        "es": "Porcentaje de salto"
+      },
+      "description": {
+        "en": "Fraction of the population randomly repositioned when stagnation is detected.",
+        "es": "Fracción de la población reubicada aleatoriamente cuando se detecta estancamiento."
+      }
+    }
+  ]
+}

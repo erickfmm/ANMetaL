@@ -1,0 +1,52 @@
+{
+  "id": "partition-k-real",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nphard-real",
+  "domain": "real",
+  "shortName": "PartK-R",
+  "name": {
+    "en": "k-Way Number Partitioning (Real)",
+    "es": "Partición de Números en k Grupos (Real)"
+  },
+  "description": {
+    "en": "Real-encoded k-way number partitioning mapping [0, 1]^N coordinates into k equal bins minimizing max-minus-min group sum.",
+    "es": "Partición de números en k grupos con codificación real mapeando [0, 1]^N en k grupos minimizando la diferencia entre sumas extremas."
+  },
+  "tags": [
+    "gold-standard",
+    "nphard",
+    "real",
+    "continuous",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1007/978-1-4684-2001-2_9",
+      "role": "original",
+      "title": "Reducibility among Combinatorial Problems",
+      "authors": [
+        "Richard M. Karp"
+      ],
+      "year": 1972,
+      "venue": "Complexity of Computer Computations, 85-103"
+    },
+    {
+      "doi": "10.1016/S0004-3702(98)00086-1",
+      "role": "related",
+      "title": "A complete anytime algorithm for number partitioning",
+      "authors": [
+        "Richard E. Korf"
+      ],
+      "year": 1998,
+      "venue": "Artificial Intelligence 106(2), 181-203"
+    }
+  ],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": 0,
+  "defaultLimits": {
+    "min": 0,
+    "max": 1
+  }
+}

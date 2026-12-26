@@ -1,0 +1,50 @@
+{
+  "id": "eggholder",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-2d",
+  "domain": "real",
+  "shortName": "Eggholder",
+  "name": {
+    "en": "Eggholder Function (2D)",
+    "es": "Función Eggholder (2D)"
+  },
+  "description": {
+    "en": "Highly multimodal deceptive 2D benchmark with global minimum ≈ -959.6407 near the corner (512, 404.2319).",
+    "es": "Benchmark 2D altamente multimodal y engañoso con mínimo global ≈ -959.6407 cerca de la esquina (512, 404.2319)."
+  },
+  "tags": [
+    "gold-standard",
+    "benchmark",
+    "nonlinear",
+    "2d",
+    "real",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1504/IJMMNO.2013.055204",
+      "role": "source",
+      "title": "A literature survey of benchmark functions for global optimisation problems",
+      "authors": [
+        "Momin Jamil",
+        "Xin-She Yang"
+      ],
+      "year": 2013,
+      "venue": "International Journal of Mathematical Modelling and Numerical Optimisation 4(2), 150-194"
+    }
+  ],
+  "dimensions": 2,
+  "optimizationType": "min",
+  "theoreticalOptimum": -959.6407,
+  "defaultLimits": {
+    "min": [
+      -512,
+      -512
+    ],
+    "max": [
+      512,
+      512
+    ]
+  }
+}

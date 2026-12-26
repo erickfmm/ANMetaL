@@ -1,0 +1,30 @@
+{
+  "id": "random-search",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "baseline",
+  "domain": "real",
+  "shortName": "RandSearch",
+  "name": {
+    "en": "Random Search (blind)",
+    "es": "Búsqueda Aleatoria (a ciegas)"
+  },
+  "description": {
+    "en": "Uniform random sampling used as the baseline that every other metaheuristic must beat.",
+    "es": "Muestreo aleatorio uniforme usado como línea base que toda otra metaheurística debe superar."
+  },
+  "author": "Erick Merino",
+  "tags": ["population", "real", "continuous", "baseline", "classic"],
+  "references": [
+    {
+      "doi": "10.1287/opre.6.2.244",
+      "role": "original",
+      "title": "A Discussion of Random Methods for Seeking Maxima",
+      "authors": ["Samuel H. Brooks"],
+      "year": 1958,
+      "venue": "Operations Research 6(2), 244-251"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": false
+}

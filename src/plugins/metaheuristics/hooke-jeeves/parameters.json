@@ -1,0 +1,132 @@
+{
+  "parameters": [
+    {
+      "name": "iterations",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Iterations",
+        "es": "Iteraciones"
+      },
+      "description": {
+        "en": "Maximum number of iterations to execute.",
+        "es": "Número máximo de iteraciones a ejecutar."
+      }
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "default": 5,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Population",
+        "es": "Población"
+      },
+      "description": {
+        "en": "Number of independent Hooke–Jeeves chains.",
+        "es": "Número de cadenas independientes de Hooke–Jeeves."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 42,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Seed",
+        "es": "Semilla"
+      },
+      "description": {
+        "en": "Pseudo-random number generator seed for reproducible runs.",
+        "es": "Semilla del generador de números pseudoaleatorios para ejecuciones reproducibles."
+      }
+    },
+    {
+      "name": "verbose",
+      "type": "boolean",
+      "default": false,
+      "group": "common",
+      "label": {
+        "en": "Verbose",
+        "es": "Detallado"
+      },
+      "description": {
+        "en": "Log progress of every iteration to the console when enabled.",
+        "es": "Registra el progreso de cada iteración en la consola cuando está habilitado."
+      }
+    },
+    {
+      "name": "maxEvaluations",
+      "type": "integer",
+      "default": 0,
+      "min": 0,
+      "step": 100,
+      "group": "common",
+      "label": {
+        "en": "Max evaluations",
+        "es": "Evaluaciones máximas"
+      },
+      "description": {
+        "en": "Maximum number of objective evaluations (0 = unlimited).",
+        "es": "Número máximo de evaluaciones de la función objetivo (0 = ilimitado)."
+      }
+    },
+    {
+      "name": "stepSize",
+      "type": "float",
+      "default": 0.1,
+      "min": 0.001,
+      "max": 1,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": {
+        "en": "Initial step size",
+        "es": "Tamaño de paso inicial"
+      },
+      "description": {
+        "en": "Initial exploratory step as a fraction of the domain width.",
+        "es": "Paso exploratorio inicial como fracción del ancho del dominio."
+      }
+    },
+    {
+      "name": "minStep",
+      "type": "float",
+      "default": 0.000001,
+      "min": 1e-9,
+      "max": 0.01,
+      "step": 0.000001,
+      "group": "algorithm",
+      "label": {
+        "en": "Minimum step size",
+        "es": "Tamaño de paso mínimo"
+      },
+      "description": {
+        "en": "Threshold below which a chain restarts from a random point.",
+        "es": "Umbral por debajo del cual una cadena reinicia desde un punto aleatorio."
+      }
+    },
+    {
+      "name": "shrink",
+      "type": "float",
+      "default": 0.5,
+      "min": 0.1,
+      "max": 0.9,
+      "step": 0.05,
+      "group": "algorithm",
+      "label": {
+        "en": "Step shrink factor",
+        "es": "Factor de reducción"
+      },
+      "description": {
+        "en": "Multiplier reducing the step size when exploration fails to improve.",
+        "es": "Multiplicador que reduce el tamaño de paso cuando la exploración no mejora."
+      }
+    }
+  ]
+}

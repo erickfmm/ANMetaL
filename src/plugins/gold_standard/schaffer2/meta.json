@@ -1,0 +1,62 @@
+{
+  "id": "schaffer2",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-2d",
+  "domain": "real",
+  "shortName": "Schaffer2",
+  "name": {
+    "en": "Schaffer N.2 Function (2D)",
+    "es": "Función de Schaffer N.2 (2D)"
+  },
+  "description": {
+    "en": "Multimodal 2D benchmark with concentric oscillatory ripples around a central global minimum 0 at (0, 0).",
+    "es": "Benchmark 2D multimodal con ondas oscilatorias concéntricas alrededor de un mínimo global 0 en (0, 0)."
+  },
+  "tags": [
+    "gold-standard",
+    "benchmark",
+    "nonlinear",
+    "2d",
+    "real",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1109/4235.771163",
+      "role": "source",
+      "title": "Evolutionary programming made faster",
+      "authors": [
+        "Xin Yao",
+        "Yong Liu",
+        "Guangming Lin"
+      ],
+      "year": 1999,
+      "venue": "IEEE Transactions on Evolutionary Computation 3(2), 82-102"
+    },
+    {
+      "doi": "10.1504/IJMMNO.2013.055204",
+      "role": "source",
+      "title": "A literature survey of benchmark functions for global optimisation problems",
+      "authors": [
+        "Momin Jamil",
+        "Xin-She Yang"
+      ],
+      "year": 2013,
+      "venue": "International Journal of Mathematical Modelling and Numerical Optimisation 4(2), 150-194"
+    }
+  ],
+  "dimensions": 2,
+  "optimizationType": "min",
+  "theoreticalOptimum": 0,
+  "defaultLimits": {
+    "min": [
+      -100,
+      -100
+    ],
+    "max": [
+      100,
+      100
+    ]
+  }
+}

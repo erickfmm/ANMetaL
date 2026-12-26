@@ -1,0 +1,49 @@
+{
+  "id": "bbpso",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "swarm-intelligence",
+  "domain": "real",
+  "shortName": "BBPSO",
+  "name": {
+    "en": "Bare-Bones PSO (BBPSO)",
+    "es": "PSO Esencial sin Velocidad (BBPSO)"
+  },
+  "description": {
+    "en": "Velocity-free PSO where each coordinate is sampled from a Gaussian distribution centered midway between personal and global bests with standard deviation equal to their distance.",
+    "es": "PSO sin velocidad donde cada coordenada se muestrea de una distribución gaussiana centrada entre el mejor personal y el mejor global, con desviación estándar igual a su distancia."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "population",
+    "real",
+    "swarm",
+    "continuous"
+  ],
+  "references": [
+    {
+      "doi": "10.1109/SIS.2003.1202251",
+      "role": "original",
+      "title": "Bare bones particle swarms",
+      "authors": [
+        "J. Kennedy"
+      ],
+      "year": 2003,
+      "venue": "Proceedings of the 2003 IEEE Swarm Intelligence Symposium (SIS'03), 80-87"
+    },
+    {
+      "doi": "10.1007/s11721-007-0002-0",
+      "role": "related",
+      "title": "Particle swarm optimization: An overview",
+      "authors": [
+        "Riccardo Poli",
+        "James Kennedy",
+        "Tim Blackwell"
+      ],
+      "year": 2007,
+      "venue": "Swarm Intelligence 1(1), 33-57"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": false
+}

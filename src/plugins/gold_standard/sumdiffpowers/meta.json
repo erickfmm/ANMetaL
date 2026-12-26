@@ -1,0 +1,44 @@
+{
+  "id": "sumdiffpowers",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-nd",
+  "domain": "real",
+  "shortName": "SumPow",
+  "name": {
+    "en": "Sum of Different Powers (N-D)",
+    "es": "Suma de Potencias Diferentes (N-D)"
+  },
+  "description": {
+    "en": "Unimodal separable benchmark Σ |x_i|^(i+1) that becomes extremely flat near the optimum 0.",
+    "es": "Benchmark unimodal separable Σ |x_i|^(i+1) que se vuelve extremadamente plano cerca del óptimo 0."
+  },
+  "tags": [
+    "gold-standard",
+    "benchmark",
+    "nonlinear",
+    "nd",
+    "real",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1504/IJMMNO.2013.055204",
+      "role": "source",
+      "title": "A literature survey of benchmark functions for global optimisation problems",
+      "authors": [
+        "Momin Jamil",
+        "Xin-She Yang"
+      ],
+      "year": 2013,
+      "venue": "International Journal of Mathematical Modelling and Numerical Optimisation 4(2), 150-194"
+    }
+  ],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": 0,
+  "defaultLimits": {
+    "min": -1,
+    "max": 1
+  }
+}

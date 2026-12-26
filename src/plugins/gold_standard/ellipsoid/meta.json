@@ -1,0 +1,44 @@
+{
+  "id": "ellipsoid",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-nd",
+  "domain": "real",
+  "shortName": "Ellipsoid",
+  "name": {
+    "en": "Rotated Hyper-Ellipsoid Function (N-D)",
+    "es": "Función Hiperelipsoide Rotado (N-D)"
+  },
+  "description": {
+    "en": "Unimodal non-separable ill-conditioned quadratic benchmark Σ_i (Σ_{j≤i} x_j)² with global minimum 0 at the origin; distinguishes covariance-adaptive methods.",
+    "es": "Benchmark cuadrático unimodal no separable y mal condicionado Σ_i (Σ_{j≤i} x_j)² con mínimo global 0 en el origen; distingue métodos con adaptación de covarianza."
+  },
+  "tags": [
+    "gold-standard",
+    "benchmark",
+    "nonlinear",
+    "nd",
+    "real",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1504/IJMMNO.2013.055204",
+      "role": "source",
+      "title": "A literature survey of benchmark functions for global optimisation problems",
+      "authors": [
+        "Momin Jamil",
+        "Xin-She Yang"
+      ],
+      "year": 2013,
+      "venue": "International Journal of Mathematical Modelling and Numerical Optimisation 4(2), 150-194"
+    }
+  ],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": 0,
+  "defaultLimits": {
+    "min": -65.536,
+    "max": 65.536
+  }
+}

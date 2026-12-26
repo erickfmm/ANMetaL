@@ -1,0 +1,57 @@
+{
+  "id": "hartmann6d",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-fixed",
+  "domain": "real",
+  "shortName": "Hartmann6D",
+  "name": {
+    "en": "Hartmann 6D Function",
+    "es": "Función de Hartmann 6D"
+  },
+  "description": {
+    "en": "Multimodal 6D benchmark on [0, 1]⁶ with six local minima and global minimum ≈ -3.32237.",
+    "es": "Benchmark multimodal 6D en [0, 1]⁶ con seis mínimos locales y mínimo global ≈ -3.32237."
+  },
+  "tags": [
+    "gold-standard",
+    "benchmark",
+    "nonlinear",
+    "6d",
+    "real",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1002/nav.3800200316",
+      "role": "original",
+      "title": "Some experiments in global optimization",
+      "authors": [
+        "James K. Hartman"
+      ],
+      "year": 1973,
+      "venue": "Naval Research Logistics Quarterly 20(3), 569-576"
+    }
+  ],
+  "dimensions": 6,
+  "optimizationType": "min",
+  "theoreticalOptimum": -3.32237,
+  "defaultLimits": {
+    "min": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  }
+}

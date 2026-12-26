@@ -1,0 +1,36 @@
+{
+  "id": "bisection",
+  "version": "1.0.0",
+  "category": "optimizer",
+  "subcategory": "root-finding",
+  "domain": "scalar",
+  "shortName": "Bisection",
+  "name": {
+    "en": "Bisection Method",
+    "es": "Método de Bisección"
+  },
+  "description": {
+    "en": "Bracketed scalar root finder repeatedly halving an interval [xStart, xEnd] where f changes sign.",
+    "es": "Buscador escalar de raíces por acotación que divide repetidamente un intervalo [xStart, xEnd] donde f cambia de signo."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "optimizer",
+    "scalar",
+    "root-finding",
+    "classic"
+  ],
+  "references": [
+    {
+      "doi": "10.1137/1.9781611971200",
+      "role": "related",
+      "title": "Numerical Methods for Unconstrained Optimization and Nonlinear Equations",
+      "authors": [
+        "J. E. Dennis",
+        "Robert B. Schnabel"
+      ],
+      "year": 1996,
+      "venue": "SIAM"
+    }
+  ]
+}

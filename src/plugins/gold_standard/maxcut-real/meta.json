@@ -1,0 +1,55 @@
+{
+  "id": "maxcut-real",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nphard-real",
+  "domain": "real",
+  "shortName": "MaxCut-R",
+  "name": {
+    "en": "Maximum Cut (Real Threshold Encoding)",
+    "es": "Corte Máximo (Codificación Real por Umbral)"
+  },
+  "description": {
+    "en": "Real-encoded Max-Cut thresholding coordinates at 0.5 on [0, 1]^N to partition graph vertices.",
+    "es": "Max-Cut con codificación real aplicando umbral 0.5 en [0, 1]^N para particionar los vértices del grafo."
+  },
+  "tags": [
+    "gold-standard",
+    "nphard",
+    "real",
+    "continuous",
+    "maximization"
+  ],
+  "references": [
+    {
+      "doi": "10.1016/0304-3975(76)90059-1",
+      "role": "original",
+      "title": "Some simplified NP-complete graph problems",
+      "authors": [
+        "M. R. Garey",
+        "D. S. Johnson",
+        "L. Stockmeyer"
+      ],
+      "year": 1976,
+      "venue": "Theoretical Computer Science 1(3), 237-267"
+    },
+    {
+      "doi": "10.1002/j.1538-7305.1970.tb01770.x",
+      "role": "related",
+      "title": "An Efficient Heuristic Procedure for Partitioning Graphs",
+      "authors": [
+        "B. W. Kernighan",
+        "S. Lin"
+      ],
+      "year": 1970,
+      "venue": "Bell System Technical Journal 49(2), 291-307"
+    }
+  ],
+  "dimensions": "n",
+  "optimizationType": "max",
+  "theoreticalOptimum": null,
+  "defaultLimits": {
+    "min": 0,
+    "max": 1
+  }
+}

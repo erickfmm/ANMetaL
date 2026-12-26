@@ -1,0 +1,51 @@
+{
+  "id": "emna",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "estimation-of-distribution",
+  "domain": "real",
+  "shortName": "EMNA",
+  "name": {
+    "en": "Estimation of Multivariate Normal Algorithm (EMNA)",
+    "es": "Algoritmo de Estimación Normal Multivariada (EMNA)"
+  },
+  "description": {
+    "en": "Multivariate estimation-of-distribution algorithm that fits a full-covariance Gaussian to the selected elite set and samples new solutions via Cholesky factorization.",
+    "es": "Algoritmo de estimación de distribuciones multivariado que ajusta una gaussiana con covarianza completa al conjunto élite y muestrea nuevas soluciones mediante factorización de Cholesky."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "population",
+    "real",
+    "continuous",
+    "estimation-of-distribution",
+    "model-based"
+  ],
+  "references": [
+    {
+      "doi": "10.1007/978-1-4615-1539-5",
+      "role": "original",
+      "title": "Estimation of Distribution Algorithms: A New Tool for Evolutionary Computation",
+      "authors": [
+        "Pedro Larrañaga",
+        "Jose A. Lozano"
+      ],
+      "year": 2002,
+      "venue": "Kluwer Academic Publishers"
+    },
+    {
+      "doi": "10.1023/A:1013500812258",
+      "role": "related",
+      "title": "A Survey of Optimization by Building and Using Probabilistic Models",
+      "authors": [
+        "Martin Pelikan",
+        "David E. Goldberg",
+        "Fernando G. Lobo"
+      ],
+      "year": 2002,
+      "venue": "Computational Optimization and Applications 21(1), 5-20"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": false
+}

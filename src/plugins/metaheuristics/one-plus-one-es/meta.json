@@ -1,0 +1,51 @@
+{
+  "id": "one-plus-one-es",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "trajectory",
+  "domain": "real",
+  "shortName": "1+1ES",
+  "name": {
+    "en": "(1+1)-ES with 1/5 Success Rule",
+    "es": "(1+1)-ES con Regla de Éxito 1/5"
+  },
+  "description": {
+    "en": "Rechenberg's original evolution strategy: Gaussian mutation with elitist acceptance and Rechenberg's 1/5 success rule for step-size adaptation across independent chains.",
+    "es": "Estrategia evolutiva original de Rechenberg: mutación gaussiana con aceptación elitista y la regla de éxito 1/5 para adaptar el tamaño de paso en cadenas independientes."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "trajectory",
+    "single-solution",
+    "real",
+    "continuous",
+    "evolution-strategy",
+    "adaptive",
+    "classic"
+  ],
+  "references": [
+    {
+      "doi": "10.1023/A:1015059928466",
+      "role": "source",
+      "title": "Evolution strategies – A comprehensive introduction",
+      "authors": [
+        "Hans-Georg Beyer",
+        "Hans-Paul Schwefel"
+      ],
+      "year": 2002,
+      "venue": "Natural Computing 1(1), 3-52"
+    },
+    {
+      "doi": "10.1007/978-3-0348-5927-1",
+      "role": "original",
+      "title": "Numerische Optimierung von Computer-Modellen mittels der Evolutionsstrategie",
+      "authors": [
+        "Hans-Paul Schwefel"
+      ],
+      "year": 1977,
+      "venue": "Birkhäuser Basel (Interdisciplinary Systems Research, vol. 26)"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": false
+}

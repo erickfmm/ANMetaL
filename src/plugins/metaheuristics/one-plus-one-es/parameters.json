@@ -1,0 +1,166 @@
+{
+  "parameters": [
+    {
+      "name": "iterations",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Iterations",
+        "es": "Iteraciones"
+      },
+      "description": {
+        "en": "Maximum number of iterations to execute.",
+        "es": "Número máximo de iteraciones a ejecutar."
+      }
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "default": 10,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Population",
+        "es": "Población"
+      },
+      "description": {
+        "en": "Number of independent (1+1)-ES chains.",
+        "es": "Número de cadenas independientes de (1+1)-ES."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 42,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Seed",
+        "es": "Semilla"
+      },
+      "description": {
+        "en": "Pseudo-random number generator seed for reproducible runs.",
+        "es": "Semilla del generador de números pseudoaleatorios para ejecuciones reproducibles."
+      }
+    },
+    {
+      "name": "verbose",
+      "type": "boolean",
+      "default": false,
+      "group": "common",
+      "label": {
+        "en": "Verbose",
+        "es": "Detallado"
+      },
+      "description": {
+        "en": "Log progress of every iteration to the console when enabled.",
+        "es": "Registra el progreso de cada iteración en la consola cuando está habilitado."
+      }
+    },
+    {
+      "name": "maxEvaluations",
+      "type": "integer",
+      "default": 0,
+      "min": 0,
+      "step": 100,
+      "group": "common",
+      "label": {
+        "en": "Max evaluations",
+        "es": "Evaluaciones máximas"
+      },
+      "description": {
+        "en": "Maximum number of objective evaluations (0 = unlimited).",
+        "es": "Número máximo de evaluaciones de la función objetivo (0 = ilimitado)."
+      }
+    },
+    {
+      "name": "sigma",
+      "type": "float",
+      "default": 0.1,
+      "min": 0.0001,
+      "max": 1,
+      "step": 0.001,
+      "group": "algorithm",
+      "label": {
+        "en": "Initial step size (σ)",
+        "es": "Tamaño de paso inicial (σ)"
+      },
+      "description": {
+        "en": "Initial mutation standard deviation as a fraction of the domain width.",
+        "es": "Desviación estándar inicial de mutación como fracción del ancho del dominio."
+      }
+    },
+    {
+      "name": "successTarget",
+      "type": "float",
+      "default": 0.2,
+      "min": 0.05,
+      "max": 0.5,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": {
+        "en": "Target success rate",
+        "es": "Tasa objetivo de éxito"
+      },
+      "description": {
+        "en": "Target fraction of improving mutations (classic 1/5 = 0.2).",
+        "es": "Fracción objetivo de mutaciones exitosas (clásico 1/5 = 0.2)."
+      }
+    },
+    {
+      "name": "window",
+      "type": "integer",
+      "default": 0,
+      "min": 0,
+      "max": 500,
+      "step": 1,
+      "group": "algorithm",
+      "label": {
+        "en": "Adaptation window",
+        "es": "Ventana de adaptación"
+      },
+      "description": {
+        "en": "Trials between step-size updates (0 = max(5, dimensions)).",
+        "es": "Ensayos entre actualizaciones de paso (0 = max(5, dimensiones))."
+      }
+    },
+    {
+      "name": "factor",
+      "type": "float",
+      "default": 1.5,
+      "min": 1.01,
+      "max": 3,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": {
+        "en": "Scaling factor",
+        "es": "Factor de escala"
+      },
+      "description": {
+        "en": "Multiplier/divisor applied to σ at each adaptation window.",
+        "es": "Multiplicador/divisor aplicado a σ en cada ventana de adaptación."
+      }
+    },
+    {
+      "name": "stepsPerIteration",
+      "type": "integer",
+      "default": 10,
+      "min": 1,
+      "max": 100,
+      "step": 1,
+      "group": "algorithm",
+      "label": {
+        "en": "Steps per iteration",
+        "es": "Pasos por iteración"
+      },
+      "description": {
+        "en": "Mutation trials executed per chain in every iteration.",
+        "es": "Ensayos de mutación ejecutados por cadena en cada iteración."
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "de",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "evolutionary",
+  "domain": "real",
+  "shortName": "DE",
+  "name": {
+    "en": "Differential Evolution (DE)",
+    "es": "Evolución Diferencial (DE)"
+  },
+  "description": {
+    "en": "Population-based evolutionary metaheuristic that creates trial vectors by adding weighted differences of population members to a base vector, recombining them with the parent and keeping them only when they are better.",
+    "es": "Metaheurística evolutiva poblacional que crea vectores de prueba sumando diferencias ponderadas de individuos de la población a un vector base, recombinándolos con el padre y conservándolos solo cuando son mejores."
+  },
+  "author": "Erick Merino",
+  "tags": ["population", "real", "continuous", "evolutionary", "differential-evolution", "classic"],
+  "references": [
+    {
+      "doi": "10.1023/A:1008202821328",
+      "role": "original",
+      "title": "Differential Evolution – A Simple and Efficient Heuristic for global Optimization over Continuous Spaces",
+      "authors": ["Rainer Storn", "Kenneth Price"],
+      "year": 1997,
+      "venue": "Journal of Global Optimization 11(4), 341-359"
+    },
+    {
+      "doi": "10.1109/TEVC.2010.2059031",
+      "role": "related",
+      "title": "Differential Evolution: A Survey of the State-of-the-Art",
+      "authors": ["Swagatam Das", "Ponnuthurai Nagaratnam Suganthan"],
+      "year": 2011,
+      "venue": "IEEE Transactions on Evolutionary Computation 15(1), 4-31"
+    },
+    {
+      "doi": "10.1109/CEC.2005.1554725",
+      "role": "related",
+      "title": "Real-Parameter Optimization with Differential Evolution",
+      "authors": ["J. Ronkkonen", "S. Kukkonen", "K. V. Price"],
+      "year": 2005,
+      "venue": "Proceedings of the 2005 IEEE Congress on Evolutionary Computation (CEC 2005), vol. 1, 506-513"
+    },
+    {
+      "doi": "10.1145/1143997.1144086",
+      "role": "alternative",
+      "title": "A comparative study of differential evolution variants for global optimization",
+      "authors": ["Efrén Mezura-Montes", "Jesús Velázquez-Reyes", "Carlos A. Coello Coello"],
+      "year": 2006,
+      "venue": "Proceedings of the 8th annual conference on Genetic and evolutionary computation (GECCO '06), 485-492"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": false
+}

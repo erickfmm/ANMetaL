@@ -1,0 +1,53 @@
+{
+  "id": "qpso",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "swarm-intelligence",
+  "domain": "real",
+  "shortName": "QPSO",
+  "name": {
+    "en": "Quantum-Behaved PSO (QPSO)",
+    "es": "PSO de Comportamiento Cuántico (QPSO)"
+  },
+  "description": {
+    "en": "Replaces particle trajectories with a double-exponential quantum-potential position distribution around an attractor formed by personal best, global best and mean best.",
+    "es": "Reemplaza las trayectorias de partículas por una distribución exponencial doble alrededor de un atractor formado por el mejor personal, el mejor global y la media de los mejores."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "population",
+    "real",
+    "swarm",
+    "continuous"
+  ],
+  "references": [
+    {
+      "doi": "10.1109/CEC.2004.1330875",
+      "role": "original",
+      "title": "Particle swarm optimization with particles having quantum behavior",
+      "authors": [
+        "Jun Sun",
+        "Bin Feng",
+        "Wenbo Xu"
+      ],
+      "year": 2004,
+      "venue": "Proceedings of the 2004 Congress on Evolutionary Computation (CEC2004), vol. 1, 325-331"
+    },
+    {
+      "doi": "10.1162/EVCO_a_00049",
+      "role": "source",
+      "title": "Quantum-Behaved Particle Swarm Optimization: Analysis of Individual Particle Behavior and Parameter Selection",
+      "authors": [
+        "Jun Sun",
+        "Wei Fang",
+        "Xiaojun Wu",
+        "Vasile Palade",
+        "Wenbo Xu"
+      ],
+      "year": 2012,
+      "venue": "Evolutionary Computation 20(3), 349-393"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": false
+}

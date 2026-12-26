@@ -1,0 +1,78 @@
+{
+  "parameters": [
+    {
+      "name": "func",
+      "type": "function",
+      "required": true,
+      "group": "problem",
+      "label": {
+        "en": "Function f(x)",
+        "es": "Función f(x)"
+      },
+      "description": {
+        "en": "Scalar function whose root is sought.",
+        "es": "Función escalar cuya raíz se busca."
+      }
+    },
+    {
+      "name": "x0",
+      "type": "float",
+      "default": 0,
+      "group": "algorithm",
+      "label": {
+        "en": "First guess (x0)",
+        "es": "Primera estimación (x0)"
+      },
+      "description": {
+        "en": "First initial point.",
+        "es": "Primer punto inicial."
+      }
+    },
+    {
+      "name": "x1",
+      "type": "float",
+      "default": 1,
+      "group": "algorithm",
+      "label": {
+        "en": "Second guess (x1)",
+        "es": "Segunda estimación (x1)"
+      },
+      "description": {
+        "en": "Second initial point.",
+        "es": "Segundo punto inicial."
+      }
+    },
+    {
+      "name": "nIterations",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "algorithm",
+      "label": {
+        "en": "Max iterations",
+        "es": "Iteraciones máximas"
+      },
+      "description": {
+        "en": "Maximum number of secant updates.",
+        "es": "Número máximo de actualizaciones secantes."
+      }
+    },
+    {
+      "name": "tolerance",
+      "type": "float",
+      "default": 1e-10,
+      "min": 0,
+      "step": 1e-10,
+      "group": "algorithm",
+      "label": {
+        "en": "Tolerance",
+        "es": "Tolerancia"
+      },
+      "description": {
+        "en": "Stopping tolerance on step size and |f(x)|.",
+        "es": "Tolerancia de parada sobre el paso y |f(x)|."
+      }
+    }
+  ]
+}

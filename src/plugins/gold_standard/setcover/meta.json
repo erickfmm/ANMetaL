@@ -1,0 +1,40 @@
+{
+  "id": "setcover",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nphard-categorical",
+  "domain": "categorical",
+  "shortName": "SetCover",
+  "name": {
+    "en": "Weighted Set Cover Problem",
+    "es": "Problema de Cobertura de Conjuntos Ponderada"
+  },
+  "description": {
+    "en": "Choose a subset of weighted sets covering every element in the universe at minimum total cost.",
+    "es": "Elige un subconjunto de conjuntos ponderados que cubra todos los elementos del universo con el menor costo total."
+  },
+  "tags": [
+    "gold-standard",
+    "nphard",
+    "categorical",
+    "binary",
+    "discrete",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1007/978-1-4684-2001-2_9",
+      "role": "original",
+      "title": "Reducibility among Combinatorial Problems",
+      "authors": [
+        "Richard M. Karp"
+      ],
+      "year": 1972,
+      "venue": "Complexity of Computer Computations, 85-103"
+    }
+  ],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": null,
+  "defaultLimits": null
+}

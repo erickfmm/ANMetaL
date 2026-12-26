@@ -1,0 +1,93 @@
+{
+  "parameters": [
+    {
+      "name": "dyTimesDxFunc",
+      "type": "function",
+      "required": true,
+      "group": "problem",
+      "label": {
+        "en": "Derivative dy/dx(x, y)",
+        "es": "Derivada dy/dx(x, y)"
+      },
+      "description": {
+        "en": "Right-hand side f(x, y) of the ODE.",
+        "es": "Lado derecho f(x, y) de la EDO."
+      }
+    },
+    {
+      "name": "xStart",
+      "type": "float",
+      "default": 0,
+      "group": "algorithm",
+      "label": {
+        "en": "Start x",
+        "es": "x inicial"
+      },
+      "description": {
+        "en": "Initial independent variable.",
+        "es": "Variable independiente inicial."
+      }
+    },
+    {
+      "name": "xEnd",
+      "type": "float",
+      "default": 1,
+      "group": "algorithm",
+      "label": {
+        "en": "End x",
+        "es": "x final"
+      },
+      "description": {
+        "en": "Target independent variable.",
+        "es": "Variable independiente objetivo."
+      }
+    },
+    {
+      "name": "y0",
+      "type": "float",
+      "default": 1,
+      "group": "algorithm",
+      "label": {
+        "en": "Initial value y0",
+        "es": "Valor inicial y0"
+      },
+      "description": {
+        "en": "Initial state y(xStart).",
+        "es": "Estado inicial y(xStart)."
+      }
+    },
+    {
+      "name": "nSteps",
+      "type": "integer",
+      "default": 50,
+      "min": 1,
+      "step": 1,
+      "group": "algorithm",
+      "label": {
+        "en": "Initial steps hint",
+        "es": "Pasos iniciales sugeridos"
+      },
+      "description": {
+        "en": "Sets the initial trial step size (xEnd - xStart) / nSteps.",
+        "es": "Define el paso inicial de prueba (xEnd - xStart) / nSteps."
+      }
+    },
+    {
+      "name": "tolerance",
+      "type": "float",
+      "default": 1e-8,
+      "min": 1e-14,
+      "max": 0.1,
+      "step": 1e-8,
+      "group": "algorithm",
+      "label": {
+        "en": "Tolerance",
+        "es": "Tolerancia"
+      },
+      "description": {
+        "en": "Local error tolerance controlling adaptive step sizing.",
+        "es": "Tolerancia de error local que controla el tamaño de paso adaptativo."
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "crossintray",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-2d",
+  "domain": "real",
+  "shortName": "CrossTray",
+  "name": {
+    "en": "Cross-in-Tray Function (2D)",
+    "es": "Función Cruz en Bandeja (2D)"
+  },
+  "description": {
+    "en": "Multimodal 2D benchmark with four symmetric global minima of ≈ -2.06261 at (±1.34941, ±1.34941).",
+    "es": "Benchmark multimodal 2D con cuatro mínimos globales simétricos de ≈ -2.06261 en (±1.34941, ±1.34941)."
+  },
+  "tags": [
+    "gold-standard",
+    "benchmark",
+    "nonlinear",
+    "2d",
+    "real",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1504/IJMMNO.2013.055204",
+      "role": "source",
+      "title": "A literature survey of benchmark functions for global optimisation problems",
+      "authors": [
+        "Momin Jamil",
+        "Xin-She Yang"
+      ],
+      "year": 2013,
+      "venue": "International Journal of Mathematical Modelling and Numerical Optimisation 4(2), 150-194"
+    }
+  ],
+  "dimensions": 2,
+  "optimizationType": "min",
+  "theoreticalOptimum": -2.06261,
+  "defaultLimits": {
+    "min": [
+      -10,
+      -10
+    ],
+    "max": [
+      10,
+      10
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "memetic",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "memetic",
+  "domain": "real",
+  "shortName": "MA",
+  "name": {
+    "en": "Memetic Genetic Algorithm (MA)",
+    "es": "Algoritmo Genético Memético (MA)"
+  },
+  "description": {
+    "en": "Hybrid real-coded genetic algorithm combining SBX/BLX recombination and polynomial mutation with Lamarckian Hooke–Jeeves local search on offspring.",
+    "es": "Algoritmo genético híbrido de codificación real que combina cruce SBX/BLX y mutación polinomial con búsqueda local lamarckiana de Hooke–Jeeves sobre los descendientes."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "population",
+    "real",
+    "continuous",
+    "evolutionary",
+    "memetic",
+    "local-search",
+    "recombination"
+  ],
+  "references": [
+    {
+      "doi": "10.1016/j.swevo.2011.11.003",
+      "role": "source",
+      "title": "Memetic algorithms and memetic computing optimization: A literature review",
+      "authors": [
+        "Ferrante Neri",
+        "Carlos Cotta"
+      ],
+      "year": 2012,
+      "venue": "Swarm and Evolutionary Computation 2, 1-14"
+    },
+    {
+      "doi": "10.1007/978-1-4419-1665-5_6",
+      "role": "original",
+      "title": "A Modern Introduction to Memetic Algorithms",
+      "authors": [
+        "Pablo Moscato",
+        "Carlos Cotta"
+      ],
+      "year": 2010,
+      "venue": "Handbook of Metaheuristics, 2nd ed., Springer, 141-183"
+    },
+    {
+      "doi": "10.1109/TEVC.2005.850260",
+      "role": "related",
+      "title": "A Tutorial for Competent Memetic Algorithms: Model, Taxonomy, and Design Issues",
+      "authors": [
+        "N. Krasnogor",
+        "J. Smith"
+      ],
+      "year": 2005,
+      "venue": "IEEE Transactions on Evolutionary Computation 9(5), 474-488"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": false
+}

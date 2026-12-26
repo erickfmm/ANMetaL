@@ -1,0 +1,54 @@
+{
+  "id": "qknapsack",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nphard-categorical",
+  "domain": "categorical",
+  "shortName": "QKnap",
+  "name": {
+    "en": "Quadratic Knapsack Problem (QKP)",
+    "es": "Problema de la Mochila Cuadrática (QKP)"
+  },
+  "description": {
+    "en": "Select binary items respecting capacity maximizing linear plus pairwise interaction profits Σ q_ij x_i x_j.",
+    "es": "Selecciona elementos binarios respetando la capacidad maximizando beneficios lineales más interacciones por pares Σ q_ij x_i x_j."
+  },
+  "tags": [
+    "gold-standard",
+    "nphard",
+    "categorical",
+    "binary",
+    "discrete",
+    "maximization"
+  ],
+  "references": [
+    {
+      "doi": "10.1007/BFB0120892",
+      "role": "original",
+      "title": "Quadratic knapsack problems",
+      "authors": [
+        "G. Gallo",
+        "P. L. Hammer",
+        "B. Simeone"
+      ],
+      "year": 1980,
+      "venue": "Mathematical Programming Studies 12 (Springer), 132-149"
+    },
+    {
+      "doi": "10.1007/978-3-540-24777-7",
+      "role": "related",
+      "title": "Knapsack Problems",
+      "authors": [
+        "Hans Kellerer",
+        "Ulrich Pferschy",
+        "David Pisinger"
+      ],
+      "year": 2004,
+      "venue": "Springer"
+    }
+  ],
+  "dimensions": "n",
+  "optimizationType": "max",
+  "theoreticalOptimum": null,
+  "defaultLimits": null
+}

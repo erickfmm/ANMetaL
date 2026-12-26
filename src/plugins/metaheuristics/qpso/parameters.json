@@ -1,0 +1,115 @@
+{
+  "parameters": [
+    {
+      "name": "iterations",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Iterations",
+        "es": "Iteraciones"
+      },
+      "description": {
+        "en": "Maximum number of iterations to execute.",
+        "es": "Número máximo de iteraciones a ejecutar."
+      }
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "default": 30,
+      "min": 2,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Population",
+        "es": "Población"
+      },
+      "description": {
+        "en": "Number of candidate solutions in the population.",
+        "es": "Número de soluciones candidatas en la población."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 42,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Seed",
+        "es": "Semilla"
+      },
+      "description": {
+        "en": "Pseudo-random number generator seed for reproducible runs.",
+        "es": "Semilla del generador de números pseudoaleatorios para ejecuciones reproducibles."
+      }
+    },
+    {
+      "name": "verbose",
+      "type": "boolean",
+      "default": false,
+      "group": "common",
+      "label": {
+        "en": "Verbose",
+        "es": "Detallado"
+      },
+      "description": {
+        "en": "Log progress of every iteration to the console when enabled.",
+        "es": "Registra el progreso de cada iteración en la consola cuando está habilitado."
+      }
+    },
+    {
+      "name": "maxEvaluations",
+      "type": "integer",
+      "default": 0,
+      "min": 0,
+      "step": 100,
+      "group": "common",
+      "label": {
+        "en": "Max evaluations",
+        "es": "Evaluaciones máximas"
+      },
+      "description": {
+        "en": "Maximum number of objective evaluations (0 = unlimited).",
+        "es": "Número máximo de evaluaciones de la función objetivo (0 = ilimitado)."
+      }
+    },
+    {
+      "name": "betaStart",
+      "type": "float",
+      "default": 1,
+      "min": 0.1,
+      "max": 2,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": {
+        "en": "Initial contraction–expansion (β_start)",
+        "es": "Contracción–expansión inicial (β_start)"
+      },
+      "description": {
+        "en": "Contraction–expansion coefficient at iteration 1.",
+        "es": "Coeficiente de contracción–expansión en la iteración 1."
+      }
+    },
+    {
+      "name": "betaEnd",
+      "type": "float",
+      "default": 0.5,
+      "min": 0.1,
+      "max": 2,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": {
+        "en": "Final contraction–expansion (β_end)",
+        "es": "Contracción–expansión final (β_end)"
+      },
+      "description": {
+        "en": "Contraction–expansion coefficient at the last iteration.",
+        "es": "Coeficiente de contracción–expansión en la última iteración."
+      }
+    }
+  ]
+}

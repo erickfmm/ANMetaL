@@ -1,0 +1,53 @@
+{
+  "id": "maxcut",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nphard-categorical",
+  "domain": "categorical",
+  "shortName": "MaxCut",
+  "name": {
+    "en": "Maximum Cut Problem (Max-Cut)",
+    "es": "Problema de Corte Máximo (Max-Cut)"
+  },
+  "description": {
+    "en": "Partition the vertices of a graph into two binary sets maximizing the total weight of edges crossing the cut.",
+    "es": "Particiona los vértices de un grafo en dos conjuntos binarios maximizando el peso total de las aristas que cruzan el corte."
+  },
+  "tags": [
+    "gold-standard",
+    "nphard",
+    "categorical",
+    "binary",
+    "discrete",
+    "maximization"
+  ],
+  "references": [
+    {
+      "doi": "10.1016/0304-3975(76)90059-1",
+      "role": "original",
+      "title": "Some simplified NP-complete graph problems",
+      "authors": [
+        "M. R. Garey",
+        "D. S. Johnson",
+        "L. Stockmeyer"
+      ],
+      "year": 1976,
+      "venue": "Theoretical Computer Science 1(3), 237-267"
+    },
+    {
+      "doi": "10.1002/j.1538-7305.1970.tb01770.x",
+      "role": "related",
+      "title": "An Efficient Heuristic Procedure for Partitioning Graphs",
+      "authors": [
+        "B. W. Kernighan",
+        "S. Lin"
+      ],
+      "year": 1970,
+      "venue": "Bell System Technical Journal 49(2), 291-307"
+    }
+  ],
+  "dimensions": "n",
+  "optimizationType": "max",
+  "theoreticalOptimum": null,
+  "defaultLimits": null
+}

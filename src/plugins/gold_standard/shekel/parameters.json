@@ -1,0 +1,58 @@
+{
+  "parameters": [
+    {
+      "name": "m",
+      "type": "select",
+      "default": "10",
+      "options": [
+        {
+          "value": "5",
+          "label": {
+            "en": "m = 5 (opt ≈ -10.1532)",
+            "es": "m = 5 (ópt ≈ -10.1532)"
+          }
+        },
+        {
+          "value": "7",
+          "label": {
+            "en": "m = 7 (opt ≈ -10.4029)",
+            "es": "m = 7 (ópt ≈ -10.4029)"
+          }
+        },
+        {
+          "value": "10",
+          "label": {
+            "en": "m = 10 (opt ≈ -10.5364)",
+            "es": "m = 10 (ópt ≈ -10.5364)"
+          }
+        }
+      ],
+      "group": "problem",
+      "label": {
+        "en": "Number of minima (m)",
+        "es": "Número de mínimos (m)"
+      },
+      "description": {
+        "en": "Number of Shekel terms (5, 7 or 10).",
+        "es": "Número de términos de Shekel (5, 7 o 10)."
+      }
+    },
+    {
+      "name": "shift",
+      "type": "float",
+      "default": 0,
+      "min": -0.5,
+      "max": 0.5,
+      "step": 0.05,
+      "group": "problem",
+      "label": {
+        "en": "Optimum shift",
+        "es": "Desplazamiento del óptimo"
+      },
+      "description": {
+        "en": "Shifts the objective optimum by shift * (upper - lower) per coordinate to test centre-bias resistance.",
+        "es": "Desplaza el óptimo de la función objetivo en shift * (superior - inferior) por coordenada para probar resistencia al sesgo central."
+      }
+    }
+  ]
+}

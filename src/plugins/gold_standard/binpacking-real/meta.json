@@ -1,0 +1,52 @@
+{
+  "id": "binpacking-real",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nphard-real",
+  "domain": "real",
+  "shortName": "BinPack-R",
+  "name": {
+    "en": "Bin Packing (Random Keys + First-Fit)",
+    "es": "Empaquetado en Contenedores (Claves Aleatorias)"
+  },
+  "description": {
+    "en": "Real-encoded 1D bin packing: random keys determine item order and First-Fit decodes them into bins.",
+    "es": "Empaquetado 1D con codificación real: las claves aleatorias determinan el orden de los objetos y First-Fit los asigna a contenedores."
+  },
+  "tags": [
+    "gold-standard",
+    "nphard",
+    "real",
+    "continuous",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1007/978-0-387-30162-4_49",
+      "role": "source",
+      "title": "Bin Packing",
+      "authors": [
+        "David S. Johnson"
+      ],
+      "year": 2008,
+      "venue": "Encyclopedia of Algorithms (Springer), 1-99"
+    },
+    {
+      "doi": "10.1287/ijoc.6.2.154",
+      "role": "source",
+      "title": "Genetic Algorithms and Random Keys for Sequencing and Optimization",
+      "authors": [
+        "James C. Bean"
+      ],
+      "year": 1994,
+      "venue": "ORSA Journal on Computing 6(2), 154-160"
+    }
+  ],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": null,
+  "defaultLimits": {
+    "min": 0,
+    "max": 1
+  }
+}

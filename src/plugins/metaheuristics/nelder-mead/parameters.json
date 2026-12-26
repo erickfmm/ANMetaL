@@ -1,0 +1,166 @@
+{
+  "parameters": [
+    {
+      "name": "iterations",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Iterations",
+        "es": "Iteraciones"
+      },
+      "description": {
+        "en": "Maximum number of iterations to execute.",
+        "es": "Número máximo de iteraciones a ejecutar."
+      }
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "default": 3,
+      "min": 2,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Population",
+        "es": "Población"
+      },
+      "description": {
+        "en": "Ignored by Nelder–Mead: the simplex always uses dimensions + 1 vertices.",
+        "es": "Ignorado por Nelder–Mead: el simplex siempre usa dimensiones + 1 vértices."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 42,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Seed",
+        "es": "Semilla"
+      },
+      "description": {
+        "en": "Pseudo-random number generator seed for reproducible runs.",
+        "es": "Semilla del generador de números pseudoaleatorios para ejecuciones reproducibles."
+      }
+    },
+    {
+      "name": "verbose",
+      "type": "boolean",
+      "default": false,
+      "group": "common",
+      "label": {
+        "en": "Verbose",
+        "es": "Detallado"
+      },
+      "description": {
+        "en": "Log progress of every iteration to the console when enabled.",
+        "es": "Registra el progreso de cada iteración en la consola cuando está habilitado."
+      }
+    },
+    {
+      "name": "maxEvaluations",
+      "type": "integer",
+      "default": 0,
+      "min": 0,
+      "step": 100,
+      "group": "common",
+      "label": {
+        "en": "Max evaluations",
+        "es": "Evaluaciones máximas"
+      },
+      "description": {
+        "en": "Maximum number of objective evaluations (0 = unlimited).",
+        "es": "Número máximo de evaluaciones de la función objetivo (0 = ilimitado)."
+      }
+    },
+    {
+      "name": "alpha",
+      "type": "float",
+      "default": 1,
+      "min": 0.5,
+      "max": 2,
+      "step": 0.05,
+      "group": "algorithm",
+      "label": {
+        "en": "Reflection (α)",
+        "es": "Reflexión (α)"
+      },
+      "description": {
+        "en": "Simplex reflection coefficient.",
+        "es": "Coeficiente de reflexión del simplex."
+      }
+    },
+    {
+      "name": "gamma",
+      "type": "float",
+      "default": 2,
+      "min": 1,
+      "max": 4,
+      "step": 0.1,
+      "group": "algorithm",
+      "label": {
+        "en": "Expansion (γ)",
+        "es": "Expansión (γ)"
+      },
+      "description": {
+        "en": "Simplex expansion coefficient.",
+        "es": "Coeficiente de expansión del simplex."
+      }
+    },
+    {
+      "name": "rho",
+      "type": "float",
+      "default": 0.5,
+      "min": 0.1,
+      "max": 1,
+      "step": 0.05,
+      "group": "algorithm",
+      "label": {
+        "en": "Contraction (ρ)",
+        "es": "Contracción (ρ)"
+      },
+      "description": {
+        "en": "Simplex contraction coefficient.",
+        "es": "Coeficiente de contracción del simplex."
+      }
+    },
+    {
+      "name": "sigma",
+      "type": "float",
+      "default": 0.5,
+      "min": 0.1,
+      "max": 1,
+      "step": 0.05,
+      "group": "algorithm",
+      "label": {
+        "en": "Shrink (σ)",
+        "es": "Encogimiento (σ)"
+      },
+      "description": {
+        "en": "Simplex shrink coefficient toward the best vertex.",
+        "es": "Coeficiente de encogimiento del simplex hacia el mejor vértice."
+      }
+    },
+    {
+      "name": "initialStep",
+      "type": "float",
+      "default": 0.05,
+      "min": 0.001,
+      "max": 1,
+      "step": 0.001,
+      "group": "algorithm",
+      "label": {
+        "en": "Initial simplex edge",
+        "es": "Arista inicial del simplex"
+      },
+      "description": {
+        "en": "Initial edge length as a fraction of the domain width.",
+        "es": "Longitud inicial de arista como fracción del ancho del dominio."
+      }
+    }
+  ]
+}

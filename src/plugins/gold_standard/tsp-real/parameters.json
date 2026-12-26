@@ -1,0 +1,36 @@
+{
+  "parameters": [
+    {
+      "name": "n",
+      "type": "integer",
+      "default": 20,
+      "min": 4,
+      "max": 100,
+      "step": 1,
+      "group": "problem",
+      "label": {
+        "en": "Cities (N)",
+        "es": "Ciudades (N)"
+      },
+      "description": {
+        "en": "Number of cities.",
+        "es": "Número de ciudades."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 0,
+      "step": 1,
+      "group": "problem",
+      "label": {
+        "en": "Instance seed",
+        "es": "Semilla de instancia"
+      },
+      "description": {
+        "en": "Seed used to generate the random problem instance.",
+        "es": "Semilla usada para generar la instancia aleatoria del problema."
+      }
+    }
+  ]
+}

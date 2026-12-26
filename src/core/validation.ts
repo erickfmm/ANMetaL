@@ -27,6 +27,7 @@ const VALID_PARAM_TYPES = new Set([
   "float",
   "boolean",
   "string",
+  "select",
   "array",
   "function",
   "matrix",
@@ -186,6 +187,29 @@ export function validateParametersSchema(
         `Plugin "${pluginId}" parameter "${p.name}" has invalid type "${String(p.type)}"`
       );
     }
+    if (p.type === "select") {
+      if (!Array.isArray(p.options) || p.options.length === 0) {
+        throw new Error(
+          `Plugin "${pluginId}" select parameter "${p.name}" must define a non-empty "options" array`
+        );
+      }
+      const seenValues = new Set<string>();
+      for (let oi = 0; oi < p.options.length; oi++) {
+        const opt = p.options[oi] as Record<string, unknown>;
+        if (!opt || typeof opt !== "object" || typeof opt.value !== "string" || opt.value.length === 0) {
+          throw new Error(
+            `Plugin "${pluginId}" parameter "${p.name}" option[${oi}] must have a non-empty string "value"`
+          );
+        }
+        if (seenValues.has(opt.value)) {
+          throw new Error(
+            `Plugin "${pluginId}" parameter "${p.name}" has duplicate option value "${opt.value}"`
+          );
+        }
+        seenValues.add(opt.value);
+        validateLocalizedText(opt.label, `${pluginId}.parameters.${p.name}.options[${oi}].label`);
+      }
+    }
     validateLocalizedText(p.label, `${pluginId}.parameters.${p.name}.label`);
     validateLocalizedText(p.description, `${pluginId}.parameters.${p.name}.description`);
   }
@@ -234,12 +258,37 @@ export function normalizeProblemConfig(
       ? Math.max(...problem.limits.max)
       : problem.limits.max;
   }
+  const resolvedMin = minValue ?? 0;
+  const resolvedMax = maxValue ?? 1;
+  const ndims = problem.ndims;
+
+  let lower: number[];
+  if (Array.isArray(problem.lower) && problem.lower.length === ndims) {
+    lower = [...problem.lower];
+  } else if (problem.limits && Array.isArray(problem.limits.min) && problem.limits.min.length === ndims) {
+    lower = [...problem.limits.min];
+  } else {
+    lower = new Array(ndims).fill(resolvedMin);
+  }
+
+  let upper: number[];
+  if (Array.isArray(problem.upper) && problem.upper.length === ndims) {
+    upper = [...problem.upper];
+  } else if (problem.limits && Array.isArray(problem.limits.max) && problem.limits.max.length === ndims) {
+    upper = [...problem.limits.max];
+  } else {
+    upper = new Array(ndims).fill(resolvedMax);
+  }
+
   return {
-    minValue: minValue ?? 0,
-    maxValue: maxValue ?? 1,
+    ...(problem as Record<string, unknown>),
+    minValue: resolvedMin,
+    maxValue: resolvedMax,
+    lower,
+    upper,
     limits: problem.limits,
     categorics: problem.categorics,
-    ndims: problem.ndims,
+    ndims,
     toMax: problem.toMax,
     objectiveFunction: (point: any[]) => problem.objectiveFunction(point),
     repairFunction: problem.repairFunction

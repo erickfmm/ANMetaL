@@ -1,0 +1,51 @@
+{
+  "id": "ils",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "trajectory",
+  "domain": "real",
+  "shortName": "ILS",
+  "name": {
+    "en": "Iterated Local Search (ILS)",
+    "es": "Búsqueda Local Iterada (ILS)"
+  },
+  "description": {
+    "en": "Alternates bounded Hooke–Jeeves local search with random kicks to escape local optima, accepting new local optima greedily or via a Metropolis criterion.",
+    "es": "Alterna búsqueda local acotada de Hooke–Jeeves con perturbaciones aleatorias para escapar de óptimos locales, aceptando nuevos óptimos locales de forma voraz o por Metropolis."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "trajectory",
+    "single-solution",
+    "real",
+    "continuous",
+    "local-search"
+  ],
+  "references": [
+    {
+      "doi": "10.1007/0-306-48056-5_11",
+      "role": "original",
+      "title": "Iterated Local Search",
+      "authors": [
+        "Helena R. Lourenço",
+        "Olivier C. Martin",
+        "Thomas Stützle"
+      ],
+      "year": 2003,
+      "venue": "Handbook of Metaheuristics (International Series in Operations Research & Management Science, vol. 57), Springer, 320-353"
+    },
+    {
+      "doi": "10.1145/321062.321069",
+      "role": "related",
+      "title": "\"Direct Search\" Solution of Numerical and Statistical Problems",
+      "authors": [
+        "Robert Hooke",
+        "T. A. Jeeves"
+      ],
+      "year": 1961,
+      "venue": "Journal of the ACM 8(2), 212-229"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": false
+}

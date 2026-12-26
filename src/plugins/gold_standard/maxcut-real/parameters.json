@@ -1,0 +1,53 @@
+{
+  "parameters": [
+    {
+      "name": "n",
+      "type": "integer",
+      "default": 30,
+      "min": 4,
+      "max": 200,
+      "step": 1,
+      "group": "problem",
+      "label": {
+        "en": "Vertices (N)",
+        "es": "Vértices (N)"
+      },
+      "description": {
+        "en": "Number of vertices.",
+        "es": "Número de vértices."
+      }
+    },
+    {
+      "name": "p",
+      "type": "float",
+      "default": 0.2,
+      "min": 0.01,
+      "max": 0.9,
+      "step": 0.01,
+      "group": "problem",
+      "label": {
+        "en": "Edge probability (p)",
+        "es": "Probabilidad de arista (p)"
+      },
+      "description": {
+        "en": "Edge density.",
+        "es": "Densidad de aristas."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 0,
+      "step": 1,
+      "group": "problem",
+      "label": {
+        "en": "Instance seed",
+        "es": "Semilla de instancia"
+      },
+      "description": {
+        "en": "Seed used to generate the random problem instance.",
+        "es": "Semilla usada para generar la instancia aleatoria del problema."
+      }
+    }
+  ]
+}

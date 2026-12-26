@@ -1,0 +1,53 @@
+{
+  "parameters": [
+    {
+      "name": "n",
+      "type": "integer",
+      "default": 25,
+      "min": 4,
+      "max": 200,
+      "step": 1,
+      "group": "problem",
+      "label": {
+        "en": "Items (N)",
+        "es": "Objetos (N)"
+      },
+      "description": {
+        "en": "Number of items.",
+        "es": "Número de objetos."
+      }
+    },
+    {
+      "name": "capacity",
+      "type": "float",
+      "default": 20,
+      "min": 2,
+      "max": 1000,
+      "step": 1,
+      "group": "problem",
+      "label": {
+        "en": "Bin capacity",
+        "es": "Capacidad del contenedor"
+      },
+      "description": {
+        "en": "Maximum bin capacity.",
+        "es": "Capacidad máxima del contenedor."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 0,
+      "step": 1,
+      "group": "problem",
+      "label": {
+        "en": "Instance seed",
+        "es": "Semilla de instancia"
+      },
+      "description": {
+        "en": "Seed used to generate the random problem instance.",
+        "es": "Semilla usada para generar la instancia aleatoria del problema."
+      }
+    }
+  ]
+}

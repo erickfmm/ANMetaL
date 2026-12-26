@@ -1,13 +1,13 @@
 export class SolutionBasic {
-  point: number[];
+  point: any[];
   fitness: number;
 
-  constructor(point: number[], fitness: number) {
+  constructor(point: any[], fitness: number) {
     this.point = point;
     this.fitness = fitness;
   }
 
-  moveTo(newPoint: number[], newFitness: number): void {
+  moveTo(newPoint: any[], newFitness: number): void {
     this.point = newPoint;
     this.fitness = newFitness;
   }

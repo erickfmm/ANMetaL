@@ -1,0 +1,123 @@
+{
+  "parameters": [
+    {
+      "name": "iterations",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Iterations", "es": "Iteraciones" },
+      "description": {
+        "en": "Maximum number of iterations to execute.",
+        "es": "Número máximo de iteraciones a ejecutar."
+      }
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "default": 30,
+      "min": 4,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Offspring (λ)", "es": "Descendientes (λ)" },
+      "description": {
+        "en": "Number of offspring generated per generation (λ).",
+        "es": "Número de descendientes generados por generación (λ)."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 42,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Seed", "es": "Semilla" },
+      "description": {
+        "en": "Pseudo-random number generator seed for reproducible runs.",
+        "es": "Semilla del generador de números pseudoaleatorios para ejecuciones reproducibles."
+      }
+    },
+    {
+      "name": "verbose",
+      "type": "boolean",
+      "default": false,
+      "group": "common",
+      "label": { "en": "Verbose", "es": "Detallado" },
+      "description": {
+        "en": "Log progress of every iteration to the console when enabled.",
+        "es": "Registra el progreso de cada iteración en la consola cuando está habilitado."
+      }
+    },
+    {
+      "name": "maxEvaluations",
+      "type": "integer",
+      "default": 0,
+      "min": 0,
+      "step": 100,
+      "group": "common",
+      "label": { "en": "Max evaluations", "es": "Evaluaciones máximas" },
+      "description": {
+        "en": "Maximum number of objective evaluations (0 = unlimited).",
+        "es": "Número máximo de evaluaciones de la función objetivo (0 = ilimitado)."
+      }
+    },
+    {
+      "name": "mu",
+      "type": "integer",
+      "default": 5,
+      "min": 1,
+      "step": 1,
+      "group": "algorithm",
+      "label": { "en": "Parents (μ)", "es": "Padres (μ)" },
+      "description": {
+        "en": "Number of surviving individuals that become parents of the next generation. Keep the ratio λ/μ between 4 and 7.",
+        "es": "Número de individuos supervivientes que se convierten en padres de la siguiente generación. Mantenga la razón λ/μ entre 4 y 7."
+      }
+    },
+    {
+      "name": "sigma",
+      "type": "float",
+      "default": 0.1,
+      "min": 0.001,
+      "max": 1,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": { "en": "Initial step size (σ)", "es": "Tamaño de paso inicial (σ)" },
+      "description": {
+        "en": "Initial per-coordinate standard deviation as a fraction of the domain width; it is self-adapted afterwards.",
+        "es": "Desviación estándar inicial por coordenada como fracción del ancho del dominio; luego se autoadapta."
+      }
+    },
+    {
+      "name": "selection",
+      "type": "select",
+      "default": "comma",
+      "options": [
+        { "value": "comma", "label": { "en": "Comma (μ, λ)", "es": "Coma (μ, λ)" } },
+        { "value": "plus", "label": { "en": "Plus (μ + λ)", "es": "Más (μ + λ)" } }
+      ],
+      "group": "algorithm",
+      "label": { "en": "Selection scheme", "es": "Esquema de selección" },
+      "description": {
+        "en": "comma = (μ, λ): only offspring survive; plus = (μ+λ): parents compete with offspring (elitist).",
+        "es": "comma = (μ, λ): solo sobreviven los descendientes; plus = (μ+λ): los padres compiten con los descendientes (elitista)."
+      }
+    },
+    {
+      "name": "recombination",
+      "type": "select",
+      "default": "intermediate",
+      "options": [
+        { "value": "intermediate", "label": { "en": "Intermediate (average)", "es": "Intermedia (promedio)" } },
+        { "value": "discrete", "label": { "en": "Discrete (copy)", "es": "Discreta (copia)" } }
+      ],
+      "group": "algorithm",
+      "label": { "en": "Recombination", "es": "Recombinación" },
+      "description": {
+        "en": "intermediate = average of two random parents; discrete = take each parent's values without averaging.",
+        "es": "intermediate = promedio de dos padres aleatorios; discrete = toma los valores de un padre sin promediar."
+      }
+    }
+  ]
+}

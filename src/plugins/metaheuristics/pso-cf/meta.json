@@ -1,0 +1,49 @@
+{
+  "id": "pso-cf",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "swarm-intelligence",
+  "domain": "real",
+  "shortName": "PSO-CF",
+  "name": {
+    "en": "Constriction-Factor PSO (Clerc–Kennedy)",
+    "es": "PSO con Factor de Constricción (Clerc–Kennedy)"
+  },
+  "description": {
+    "en": "PSO variant using Clerc and Kennedy's constriction factor χ derived from stability analysis so the swarm converges without requiring velocity clamping.",
+    "es": "Variante de PSO que usa el factor de constricción χ de Clerc y Kennedy derivado del análisis de estabilidad para converger sin requerir acotación de velocidad."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "population",
+    "real",
+    "swarm",
+    "continuous"
+  ],
+  "references": [
+    {
+      "doi": "10.1109/4235.985692",
+      "role": "original",
+      "title": "The particle swarm - explosion, stability, and convergence in a multidimensional complex space",
+      "authors": [
+        "M. Clerc",
+        "J. Kennedy"
+      ],
+      "year": 2002,
+      "venue": "IEEE Transactions on Evolutionary Computation 6(1), 58-73"
+    },
+    {
+      "doi": "10.1109/SIS.2007.368035",
+      "role": "related",
+      "title": "Defining a Standard for Particle Swarm Optimization",
+      "authors": [
+        "Daniel Bratton",
+        "James Kennedy"
+      ],
+      "year": 2007,
+      "venue": "2007 IEEE Swarm Intelligence Symposium, 120-127"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": false
+}

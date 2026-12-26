@@ -5,12 +5,12 @@ import path from "node:path";
 import * as ANMetaL from "anmetal";
 
 describe("Proactive Plugin Discovery & Metadata", () => {
-  it("proactively discovers all 42 built-in plugins without manual facade exports", () => {
+  it("proactively discovers all 147 built-in plugins without manual facade exports", () => {
     const all = ANMetaL.plugins.list();
-    expect(all.length).toBe(42);
-    expect(ANMetaL.plugins.listMetaheuristics().length).toBe(14);
-    expect(ANMetaL.plugins.listOptimizers().length).toBe(2);
-    expect(ANMetaL.plugins.listGoldStandards().length).toBe(26);
+    expect(all.length).toBe(147);
+    expect(ANMetaL.plugins.listMetaheuristics().length).toBe(58);
+    expect(ANMetaL.plugins.listOptimizers().length).toBe(11);
+    expect(ANMetaL.plugins.listGoldStandards().length).toBe(78);
 
     // Pure plugin-only API: legacy direct classes/functions are removed
     const api = ANMetaL as Record<string, unknown>;
@@ -54,7 +54,7 @@ describe("Proactive Plugin Discovery & Metadata", () => {
     const withRefs = all.filter(
       (plugin) => plugin.meta.references && plugin.meta.references.length > 0
     );
-    expect(withRefs.length).toBe(39);
+    expect(withRefs.length).toBe(144);
 
     const retracted = all.filter((plugin) =>
       (plugin.meta.references ?? []).some((ref) => ref.retracted === true)
@@ -146,19 +146,46 @@ describe("Proactive Plugin Discovery & Metadata", () => {
 
   it("supports filtering plugins by category, subcategory, domain, dimensions, and tag", () => {
     const realMhs = ANMetaL.plugins.listMetaheuristics({ domain: "real" });
-    expect(realMhs.length).toBe(12);
+    expect(realMhs.length).toBe(52);
 
     const catMhs = ANMetaL.plugins.listMetaheuristics({ domain: "categorical" });
-    expect(catMhs.length).toBe(2);
+    expect(catMhs.length).toBe(6);
 
     const twoD = ANMetaL.plugins.listGoldStandards({ domain: "real", dimensions: 2 });
-    expect(twoD.length).toBe(6);
+    expect(twoD.length).toBe(20);
 
     const npHardReal = ANMetaL.plugins.listGoldStandards({ subcategory: "nphard-real" });
-    expect(npHardReal.length).toBe(2);
+    expect(npHardReal.length).toBe(10);
 
     const leapAlgos = ANMetaL.plugins.listMetaheuristics({ tag: "leap" });
-    expect(leapAlgos.length).toBe(4);
+    expect(leapAlgos.length).toBe(10);
+  });
+
+  it("validates select parameter options with English and Spanish labels", () => {
+    const descEn = ANMetaL.plugins.describe("de", "en");
+    const descEs = ANMetaL.plugins.describe("de", "es");
+    const stratEn = descEn.parameters.find((p) => p.name === "strategy");
+    const stratEs = descEs.parameters.find((p) => p.name === "strategy");
+    expect(stratEn?.type).toBe("select");
+    expect(stratEn?.options?.length).toBe(5);
+    expect(stratEs?.options?.length).toBe(5);
+
+    expect(() =>
+      ANMetaL.validateParametersSchema(
+        {
+          parameters: [
+            {
+              name: "mode",
+              type: "select",
+              options: [],
+              label: { en: "Mode", es: "Modo" },
+              description: { en: "Mode", es: "Modo" },
+            },
+          ],
+        },
+        "bad-select"
+      )
+    ).toThrow(/non-empty "options"/);
   });
 
   it("rejects plugins missing Spanish or English descriptions during validation", () => {

@@ -1,0 +1,48 @@
+{
+  "id": "dopri5",
+  "version": "1.0.0",
+  "category": "optimizer",
+  "subcategory": "ode-solver",
+  "domain": "scalar",
+  "shortName": "DOPRI5",
+  "name": {
+    "en": "Dormand–Prince 5(4) Adaptive RK",
+    "es": "Runge–Kutta Adaptativo Dormand–Prince 5(4)"
+  },
+  "description": {
+    "en": "Embedded 5th/4th-order Runge–Kutta ODE solver with automatic step-size control to meet a local error tolerance.",
+    "es": "Resolvedor de EDOs Runge–Kutta embebido de orden 5(4) con control automático del paso según tolerancia de error local."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "optimizer",
+    "scalar",
+    "ode",
+    "adaptive"
+  ],
+  "references": [
+    {
+      "doi": "10.1016/0771-050X(80)90013-3",
+      "role": "original",
+      "title": "A family of embedded Runge-Kutta formulae",
+      "authors": [
+        "J. R. Dormand",
+        "P. J. Prince"
+      ],
+      "year": 1980,
+      "venue": "Journal of Computational and Applied Mathematics 6(1), 19-26"
+    },
+    {
+      "doi": "10.1007/978-3-540-78862-1",
+      "role": "source",
+      "title": "Solving Ordinary Differential Equations I: Nonstiff Problems",
+      "authors": [
+        "Ernst Hairer",
+        "Syvert P. Nørsett",
+        "Gerhard Wanner"
+      ],
+      "year": 1993,
+      "venue": "Springer Series in Computational Mathematics"
+    }
+  ]
+}

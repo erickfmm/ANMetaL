@@ -1,0 +1,146 @@
+{
+  "parameters": [
+    {
+      "name": "iterations",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Iterations",
+        "es": "Iteraciones"
+      },
+      "description": {
+        "en": "Maximum number of iterations to execute.",
+        "es": "Número máximo de iteraciones a ejecutar."
+      }
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "default": 10,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Population",
+        "es": "Población"
+      },
+      "description": {
+        "en": "Number of independent Tabu Search chains.",
+        "es": "Número de cadenas independientes de Búsqueda Tabú."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 42,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Seed",
+        "es": "Semilla"
+      },
+      "description": {
+        "en": "Pseudo-random number generator seed for reproducible runs.",
+        "es": "Semilla del generador de números pseudoaleatorios para ejecuciones reproducibles."
+      }
+    },
+    {
+      "name": "verbose",
+      "type": "boolean",
+      "default": false,
+      "group": "common",
+      "label": {
+        "en": "Verbose",
+        "es": "Detallado"
+      },
+      "description": {
+        "en": "Log progress of every iteration to the console when enabled.",
+        "es": "Registra el progreso de cada iteración en la consola cuando está habilitado."
+      }
+    },
+    {
+      "name": "maxEvaluations",
+      "type": "integer",
+      "default": 0,
+      "min": 0,
+      "step": 100,
+      "group": "common",
+      "label": {
+        "en": "Max evaluations",
+        "es": "Evaluaciones máximas"
+      },
+      "description": {
+        "en": "Maximum number of objective evaluations (0 = unlimited).",
+        "es": "Número máximo de evaluaciones de la función objetivo (0 = ilimitado)."
+      }
+    },
+    {
+      "name": "tabuTenure",
+      "type": "integer",
+      "default": 7,
+      "min": 1,
+      "max": 50,
+      "step": 1,
+      "group": "algorithm",
+      "label": {
+        "en": "Tabu tenure",
+        "es": "Tenencia tabú"
+      },
+      "description": {
+        "en": "Number of recent visited regions kept in the tabu list.",
+        "es": "Número de regiones visitadas recientemente mantenidas en la lista tabú."
+      }
+    },
+    {
+      "name": "neighbors",
+      "type": "integer",
+      "default": 10,
+      "min": 2,
+      "max": 50,
+      "step": 1,
+      "group": "algorithm",
+      "label": {
+        "en": "Neighbors per step",
+        "es": "Vecinos por paso"
+      },
+      "description": {
+        "en": "Candidate neighbours sampled per iteration and chain.",
+        "es": "Vecinos candidatos muestreados por iteración y cadena."
+      }
+    },
+    {
+      "name": "stepSize",
+      "type": "float",
+      "default": 0.05,
+      "min": 0.001,
+      "max": 1,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": {
+        "en": "Step size",
+        "es": "Tamaño de paso"
+      },
+      "description": {
+        "en": "Initial neighbourhood radius as a fraction of the domain width.",
+        "es": "Radio inicial del vecindario como fracción del ancho del dominio."
+      }
+    },
+    {
+      "name": "aspiration",
+      "type": "boolean",
+      "default": true,
+      "group": "algorithm",
+      "label": {
+        "en": "Aspiration criterion",
+        "es": "Criterio de aspiración"
+      },
+      "description": {
+        "en": "Allow tabu moves when they improve the global best solution.",
+        "es": "Permite movimientos tabú cuando mejoran la mejor solución global."
+      }
+    }
+  ]
+}

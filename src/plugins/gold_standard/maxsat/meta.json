@@ -1,0 +1,62 @@
+{
+  "id": "maxsat",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nphard-categorical",
+  "domain": "categorical",
+  "shortName": "MaxSAT",
+  "name": {
+    "en": "Planted k-SAT / Max-SAT",
+    "es": "k-SAT / Max-SAT Plantado"
+  },
+  "description": {
+    "en": "Minimize the number of unsatisfied clauses in a random k-CNF Boolean formula constructed with a planted satisfying assignment (optimum 0).",
+    "es": "Minimiza el número de cláusulas insatisfechas en una fórmula booleana k-CNF aleatoria construida con una asignación satisfacible plantada (óptimo 0)."
+  },
+  "tags": [
+    "gold-standard",
+    "nphard",
+    "categorical",
+    "binary",
+    "discrete",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1145/800157.805047",
+      "role": "original",
+      "title": "The complexity of theorem-proving procedures",
+      "authors": [
+        "Stephen A. Cook"
+      ],
+      "year": 1971,
+      "venue": "Proceedings of the third annual ACM symposium on Theory of computing (STOC '71), 151-158"
+    },
+    {
+      "doi": "10.1016/S0022-0000(74)80044-9",
+      "role": "related",
+      "title": "Approximation algorithms for combinatorial problems",
+      "authors": [
+        "David S. Johnson"
+      ],
+      "year": 1974,
+      "venue": "Journal of Computer and System Sciences 9(3), 256-278"
+    },
+    {
+      "doi": "10.1090/dimacs/026/25",
+      "role": "related",
+      "title": "Local Search Strategies for Satisfiability Testing",
+      "authors": [
+        "Bart Selman",
+        "Henry Kautz",
+        "Bram Cohen"
+      ],
+      "year": 1996,
+      "venue": "DIMACS Series in Discrete Mathematics and Theoretical Computer Science 26, 521-531"
+    }
+  ],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": 0,
+  "defaultLimits": null
+}

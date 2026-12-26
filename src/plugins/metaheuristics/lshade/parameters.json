@@ -1,0 +1,122 @@
+{
+  "parameters": [
+    {
+      "name": "iterations",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Iterations", "es": "Iteraciones" },
+      "description": {
+        "en": "Maximum number of iterations to execute.",
+        "es": "Número máximo de iteraciones a ejecutar."
+      }
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "default": 100,
+      "min": 5,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Initial population", "es": "Población inicial" },
+      "description": {
+        "en": "Initial population size NP_init (≈ 18·n in the authors' reference code).",
+        "es": "Tamaño inicial de población NP_init (≈ 18·n en el código de referencia de los autores)."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 42,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Seed", "es": "Semilla" },
+      "description": {
+        "en": "Pseudo-random number generator seed for reproducible runs.",
+        "es": "Semilla del generador de números pseudoaleatorios para ejecuciones reproducibles."
+      }
+    },
+    {
+      "name": "verbose",
+      "type": "boolean",
+      "default": false,
+      "group": "common",
+      "label": { "en": "Verbose", "es": "Detallado" },
+      "description": {
+        "en": "Log progress of every iteration to the console when enabled.",
+        "es": "Registra el progreso de cada iteración en la consola cuando está habilitado."
+      }
+    },
+    {
+      "name": "maxEvaluations",
+      "type": "integer",
+      "default": 0,
+      "min": 0,
+      "step": 100,
+      "group": "common",
+      "label": { "en": "Max evaluations", "es": "Evaluaciones máximas" },
+      "description": {
+        "en": "Maximum number of objective evaluations (0 = unlimited).",
+        "es": "Número máximo de evaluaciones de la función objetivo (0 = ilimitado)."
+      }
+    },
+    {
+      "name": "H",
+      "type": "integer",
+      "default": 6,
+      "min": 2,
+      "max": 20,
+      "step": 1,
+      "group": "algorithm",
+      "label": { "en": "History size (H)", "es": "Tamaño del historial (H)" },
+      "description": {
+        "en": "Number of (F, CR) memory cells used to generate the parameters of each individual.",
+        "es": "Número de celdas de memoria (F, CR) usadas para generar los parámetros de cada individuo."
+      }
+    },
+    {
+      "name": "pBestRate",
+      "type": "float",
+      "default": 0.11,
+      "min": 0.05,
+      "max": 0.5,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": { "en": "p-best rate", "es": "Tasa de p-best" },
+      "description": {
+        "en": "Fraction of the best individuals from which the pbest guide of the mutation is chosen.",
+        "es": "Fracción de los mejores individuos de la que se elige la guía pbest de la mutación."
+      }
+    },
+    {
+      "name": "archiveRate",
+      "type": "float",
+      "default": 1.4,
+      "min": 0,
+      "max": 3,
+      "step": 0.1,
+      "group": "algorithm",
+      "label": { "en": "Archive rate", "es": "Tasa de archivo" },
+      "description": {
+        "en": "Maximum size of the external archive of replaced parents, as a multiple of the current population size.",
+        "es": "Tamaño máximo del archivo externo de padres reemplazados, como múltiplo del tamaño actual de la población."
+      }
+    },
+    {
+      "name": "nMin",
+      "type": "integer",
+      "default": 4,
+      "min": 2,
+      "max": 10,
+      "step": 1,
+      "group": "algorithm",
+      "label": { "en": "Final population (N_min)", "es": "Población final (N_min)" },
+      "description": {
+        "en": "Population size reached at the last iteration by the linear reduction.",
+        "es": "Tamaño de población alcanzado en la última iteración mediante la reducción lineal."
+      }
+    }
+  ]
+}

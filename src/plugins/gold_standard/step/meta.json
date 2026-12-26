@@ -1,0 +1,45 @@
+{
+  "id": "step",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-nd",
+  "domain": "real",
+  "shortName": "Step",
+  "name": {
+    "en": "Step Function (N-D)",
+    "es": "Función Escalón (N-D)"
+  },
+  "description": {
+    "en": "Discontinuous plateau benchmark testing step-size adaptation, with global minimum 0 for |x_i| < 0.5.",
+    "es": "Benchmark discontinuo con mesetas que prueba la adaptación del paso, con mínimo global 0 para |x_i| < 0.5."
+  },
+  "tags": [
+    "gold-standard",
+    "benchmark",
+    "nonlinear",
+    "nd",
+    "real",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1109/4235.771163",
+      "role": "source",
+      "title": "Evolutionary programming made faster",
+      "authors": [
+        "Xin Yao",
+        "Yong Liu",
+        "Guangming Lin"
+      ],
+      "year": 1999,
+      "venue": "IEEE Transactions on Evolutionary Computation 3(2), 82-102"
+    }
+  ],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": 0,
+  "defaultLimits": {
+    "min": -100,
+    "max": 100
+  }
+}

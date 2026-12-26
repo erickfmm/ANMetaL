@@ -1,0 +1,166 @@
+{
+  "parameters": [
+    {
+      "name": "iterations",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Iterations", "es": "Iteraciones" },
+      "description": {
+        "en": "Maximum number of iterations to execute.",
+        "es": "Número máximo de iteraciones a ejecutar."
+      }
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "default": 30,
+      "min": 2,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Ants", "es": "Hormigas" },
+      "description": {
+        "en": "Number of ants constructed per iteration.",
+        "es": "Número de hormigas construidas por iteración."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 42,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Seed", "es": "Semilla" },
+      "description": {
+        "en": "Pseudo-random number generator seed for reproducible runs.",
+        "es": "Semilla del generador de números pseudoaleatorios para ejecuciones reproducibles."
+      }
+    },
+    {
+      "name": "verbose",
+      "type": "boolean",
+      "default": false,
+      "group": "common",
+      "label": { "en": "Verbose", "es": "Detallado" },
+      "description": {
+        "en": "Log progress of every iteration to the console when enabled.",
+        "es": "Registra el progreso de cada iteración en la consola cuando está habilitado."
+      }
+    },
+    {
+      "name": "maxEvaluations",
+      "type": "integer",
+      "default": 0,
+      "min": 0,
+      "step": 100,
+      "group": "common",
+      "label": { "en": "Max evaluations", "es": "Evaluaciones máximas" },
+      "description": {
+        "en": "Maximum number of objective evaluations (0 = unlimited).",
+        "es": "Número máximo de evaluaciones de la función objetivo (0 = ilimitado)."
+      }
+    },
+    {
+      "name": "variant",
+      "type": "select",
+      "default": "acs",
+      "options": [
+        { "value": "acs", "label": { "en": "Ant Colony System (ACS)", "es": "Ant Colony System (ACS)" } },
+        { "value": "as", "label": { "en": "Ant System (AS)", "es": "Ant System (AS)" } },
+        { "value": "mmas", "label": { "en": "MAX–MIN Ant System (MMAS)", "es": "MAX–MIN Ant System (MMAS)" } }
+      ],
+      "group": "algorithm",
+      "label": { "en": "Variant", "es": "Variante" },
+      "description": {
+        "en": "acs = Ant Colony System (pseudo-random proportional rule, local pheromone update); as = Ant System; mmas = MAX–MIN Ant System.",
+        "es": "acs = Ant Colony System (regla pseudoaleatoria proporcional, actualización local de feromonas); as = Ant System; mmas = MAX–MIN Ant System."
+      }
+    },
+    {
+      "name": "alpha",
+      "type": "float",
+      "default": 1,
+      "min": 0,
+      "max": 5,
+      "step": 0.1,
+      "group": "algorithm",
+      "label": { "en": "Pheromone exponent (alpha)", "es": "Exponente de feromona (alfa)" },
+      "description": {
+        "en": "Weight of the pheromone trail in the transition probability.",
+        "es": "Peso del rastro de feromona en la probabilidad de transición."
+      }
+    },
+    {
+      "name": "beta",
+      "type": "float",
+      "default": 2,
+      "min": 0,
+      "max": 6,
+      "step": 0.1,
+      "group": "algorithm",
+      "label": { "en": "Heuristic exponent (beta)", "es": "Exponente heurístico (beta)" },
+      "description": {
+        "en": "Weight of the heuristic desirability 1/distance in the transition probability.",
+        "es": "Peso de la conveniencia heurística 1/distancia en la probabilidad de transición."
+      }
+    },
+    {
+      "name": "evaporationRate",
+      "type": "float",
+      "default": 0.5,
+      "min": 0.01,
+      "max": 0.99,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": { "en": "Evaporation rate (ρ)", "es": "Tasa de evaporación (ρ)" },
+      "description": {
+        "en": "Fraction of pheromone removed from every pair before the global deposit.",
+        "es": "Fracción de feromona eliminada de cada par antes del depósito global."
+      }
+    },
+    {
+      "name": "localEvaporation",
+      "type": "float",
+      "default": 0.1,
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": { "en": "Local evaporation (ξ)", "es": "Evaporación local (ξ)" },
+      "description": {
+        "en": "ACS only: pheromone decay applied to the edges an ant traverses while building its tour.",
+        "es": "Solo ACS: decaimiento de feromona aplicado a las aristas que una hormiga recorre al construir su recorrido."
+      }
+    },
+    {
+      "name": "q0",
+      "type": "float",
+      "default": 0.9,
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": { "en": "Greedy probability (q0)", "es": "Probabilidad greedy (q0)" },
+      "description": {
+        "en": "ACS only: probability of choosing the best candidate deterministically instead of sampling.",
+        "es": "Solo ACS: probabilidad de elegir el mejor candidato de forma determinista en lugar de muestrear."
+      }
+    },
+    {
+      "name": "deposit",
+      "type": "float",
+      "default": 1,
+      "min": 0.01,
+      "max": 100,
+      "step": 0.1,
+      "group": "algorithm",
+      "label": { "en": "Pheromone deposit (Q)", "es": "Depósito de feromona (Q)" },
+      "description": {
+        "en": "Ant System only: numerator of the deposit Q / tour length.",
+        "es": "Solo Ant System: numerador del depósito Q / longitud del recorrido."
+      }
+    }
+  ]
+}

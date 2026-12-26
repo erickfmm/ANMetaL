@@ -1,0 +1,42 @@
+{
+  "id": "labs-real",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nphard-real",
+  "domain": "real",
+  "shortName": "LABS-R",
+  "name": {
+    "en": "Low-Autocorrelation Binary Sequences (Real)",
+    "es": "Secuencias Binarias de Baja Autocorrelación (Real)"
+  },
+  "description": {
+    "en": "Real-encoded LABS mapping coordinates on [-1, 1]^N via sign(x) to ±1 sequences maximizing the Golay merit factor.",
+    "es": "LABS con codificación real mapeando coordenadas en [-1, 1]^N mediante signo a secuencias ±1 maximizando el factor de mérito de Golay."
+  },
+  "tags": [
+    "gold-standard",
+    "nphard",
+    "real",
+    "continuous",
+    "maximization"
+  ],
+  "references": [
+    {
+      "doi": "10.1109/TIT.1977.1055653",
+      "role": "original",
+      "title": "Sieves for low autocorrelation binary sequences",
+      "authors": [
+        "M. Golay"
+      ],
+      "year": 1977,
+      "venue": "IEEE Transactions on Information Theory 23(1), 43-51"
+    }
+  ],
+  "dimensions": "n",
+  "optimizationType": "max",
+  "theoreticalOptimum": null,
+  "defaultLimits": {
+    "min": -1,
+    "max": 1
+  }
+}

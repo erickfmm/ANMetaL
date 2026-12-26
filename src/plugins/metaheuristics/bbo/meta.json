@@ -1,0 +1,37 @@
+{
+  "id": "bbo",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "evolutionary",
+  "domain": "real",
+  "shortName": "BBO",
+  "name": {
+    "en": "Biogeography-Based Optimization (BBO)",
+    "es": "Optimización Basada en Biogeografía (BBO)"
+  },
+  "description": {
+    "en": "Evolutionary algorithm modelling species migration across habitats: poor solutions immigrate coordinates from high-suitability emigrant habitats with rare random mutation.",
+    "es": "Algoritmo evolutivo que modela la migración entre hábitats: las soluciones pobres inmigran coordenadas desde hábitats emigrantes de alta aptitud junto con mutaciones aleatorias poco frecuentes."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "population",
+    "real",
+    "continuous",
+    "evolutionary"
+  ],
+  "references": [
+    {
+      "doi": "10.1109/TEVC.2008.919004",
+      "role": "original",
+      "title": "Biogeography-Based Optimization",
+      "authors": [
+        "David Simon"
+      ],
+      "year": 2008,
+      "venue": "IEEE Transactions on Evolutionary Computation 12(6), 702-713"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": false
+}

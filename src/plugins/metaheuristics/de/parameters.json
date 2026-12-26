@@ -1,0 +1,123 @@
+{
+  "parameters": [
+    {
+      "name": "iterations",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Iterations", "es": "Iteraciones" },
+      "description": {
+        "en": "Maximum number of iterations to execute.",
+        "es": "Número máximo de iteraciones a ejecutar."
+      }
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "default": 50,
+      "min": 4,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Population", "es": "Población" },
+      "description": {
+        "en": "Number of candidate solutions in the population (minimum 6 for rand/2 and best/2).",
+        "es": "Número de soluciones candidatas en la población (mínimo 6 para rand/2 y best/2)."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 42,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Seed", "es": "Semilla" },
+      "description": {
+        "en": "Pseudo-random number generator seed for reproducible runs.",
+        "es": "Semilla del generador de números pseudoaleatorios para ejecuciones reproducibles."
+      }
+    },
+    {
+      "name": "verbose",
+      "type": "boolean",
+      "default": false,
+      "group": "common",
+      "label": { "en": "Verbose", "es": "Detallado" },
+      "description": {
+        "en": "Log progress of every iteration to the console when enabled.",
+        "es": "Registra el progreso de cada iteración en la consola cuando está habilitado."
+      }
+    },
+    {
+      "name": "maxEvaluations",
+      "type": "integer",
+      "default": 0,
+      "min": 0,
+      "step": 100,
+      "group": "common",
+      "label": { "en": "Max evaluations", "es": "Evaluaciones máximas" },
+      "description": {
+        "en": "Maximum number of objective evaluations (0 = unlimited).",
+        "es": "Número máximo de evaluaciones de la función objetivo (0 = ilimitado)."
+      }
+    },
+    {
+      "name": "strategy",
+      "type": "select",
+      "default": "rand/1/bin",
+      "options": [
+        { "value": "rand/1/bin", "label": { "en": "DE/rand/1/bin", "es": "DE/rand/1/bin" } },
+        { "value": "best/1/bin", "label": { "en": "DE/best/1/bin", "es": "DE/best/1/bin" } },
+        { "value": "current-to-best/1/bin", "label": { "en": "DE/current-to-best/1/bin", "es": "DE/current-to-best/1/bin" } },
+        { "value": "rand/2/bin", "label": { "en": "DE/rand/2/bin", "es": "DE/rand/2/bin" } },
+        { "value": "best/2/bin", "label": { "en": "DE/best/2/bin", "es": "DE/best/2/bin" } }
+      ],
+      "group": "algorithm",
+      "label": { "en": "Mutation strategy", "es": "Estrategia de mutación" },
+      "description": {
+        "en": "Trial-vector generation rule: rand/1/bin, best/1/bin, current-to-best/1/bin, rand/2/bin or best/2/bin.",
+        "es": "Regla de generación del vector de prueba: rand/1/bin, best/1/bin, current-to-best/1/bin, rand/2/bin o best/2/bin."
+      }
+    },
+    {
+      "name": "F",
+      "type": "float",
+      "default": 0.5,
+      "min": 0,
+      "max": 2,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": { "en": "Scale factor (F)", "es": "Factor de escala (F)" },
+      "description": {
+        "en": "Weight of the difference vector in the mutation. Typical range 0.4–1.0.",
+        "es": "Peso del vector diferencia en la mutación. Rango típico 0.4–1.0."
+      }
+    },
+    {
+      "name": "CR",
+      "type": "float",
+      "default": 0.9,
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": { "en": "Crossover rate (CR)", "es": "Tasa de cruce (CR)" },
+      "description": {
+        "en": "Probability that a coordinate is inherited from the trial vector. Use 0.1–0.3 for separable functions and 0.9 for rotated or multimodal ones.",
+        "es": "Probabilidad de que una coordenada se herede del vector de prueba. Use 0.1–0.3 para funciones separables y 0.9 para funciones rotadas o multimodales."
+      }
+    },
+    {
+      "name": "dither",
+      "type": "boolean",
+      "default": false,
+      "group": "algorithm",
+      "label": { "en": "Dither F", "es": "Variar F (dither)" },
+      "description": {
+        "en": "When enabled, F is re-drawn uniformly from [0.5, 1] at every generation.",
+        "es": "Cuando está habilitado, F se redibuja uniformemente de [0.5, 1] en cada generación."
+      }
+    }
+  ]
+}

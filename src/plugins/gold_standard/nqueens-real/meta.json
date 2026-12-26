@@ -1,0 +1,54 @@
+{
+  "id": "nqueens-real",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nphard-real",
+  "domain": "real",
+  "shortName": "NQueens-R",
+  "name": {
+    "en": "N-Queens (Random Keys)",
+    "es": "N-Reinas (Claves Aleatorias)"
+  },
+  "description": {
+    "en": "Real-encoded N-Queens decoded into a column permutation via random keys on [0, 1]^N, minimizing diagonal attacks.",
+    "es": "N-Reinas con codificación real decodificada en permutación de columnas por claves aleatorias en [0, 1]^N, minimizando ataques diagonales."
+  },
+  "tags": [
+    "gold-standard",
+    "nphard",
+    "real",
+    "continuous",
+    "permutation",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1016/j.disc.2007.12.043",
+      "role": "source",
+      "title": "A survey of known results and research areas for n-queens",
+      "authors": [
+        "Jordan Bell",
+        "Brett Stevens"
+      ],
+      "year": 2009,
+      "venue": "Discrete Mathematics 309(1), 1-31"
+    },
+    {
+      "doi": "10.1287/ijoc.6.2.154",
+      "role": "source",
+      "title": "Genetic Algorithms and Random Keys for Sequencing and Optimization",
+      "authors": [
+        "James C. Bean"
+      ],
+      "year": 1994,
+      "venue": "ORSA Journal on Computing 6(2), 154-160"
+    }
+  ],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": 0,
+  "defaultLimits": {
+    "min": 0,
+    "max": 1
+  }
+}

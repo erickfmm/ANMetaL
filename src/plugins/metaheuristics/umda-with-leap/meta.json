@@ -1,0 +1,75 @@
+{
+  "id": "umda-with-leap",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "estimation-of-distribution",
+  "domain": "real",
+  "shortName": "UMDAWL",
+  "name": {
+    "en": "Gaussian UMDA with Leap",
+    "es": "UMDA Gaussiana con Salto"
+  },
+  "description": {
+    "en": "Estimation-of-distribution algorithm that selects the best individuals, estimates an independent normal distribution per variable and samples the next population from it, without crossover or mutation. Adds stagnation-triggered random leap reinitialization.",
+    "es": "Algoritmo de estimación de distribuciones que selecciona los mejores individuos, estima una distribución normal independiente por variable y muestrea la siguiente población a partir de ella, sin cruce ni mutación. Añade reinicialización aleatoria por salto ante estancamiento."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "population",
+    "real",
+    "continuous",
+    "estimation-of-distribution",
+    "model-based",
+    "classic",
+    "leap"
+  ],
+  "references": [
+    {
+      "doi": "10.1007/3-540-61723-X_983",
+      "role": "source",
+      "title": "From recombination of genes to the estimation of distributions II. Continuous parameters",
+      "authors": [
+        "H. Mühlenbein",
+        "J. Bendisch",
+        "H.-M. Voigt"
+      ],
+      "year": 1996,
+      "venue": "Parallel Problem Solving from Nature — PPSN IV, Lecture Notes in Computer Science 1141, 188-197"
+    },
+    {
+      "doi": "10.1162/evco.1997.5.3.303",
+      "role": "alternative",
+      "title": "The Equation for Response to Selection and Its Use for Prediction",
+      "authors": [
+        "Heinz Mühlenbein"
+      ],
+      "year": 1997,
+      "venue": "Evolutionary Computation 5(3), 303-346"
+    },
+    {
+      "doi": "10.1007/978-1-4615-1539-5",
+      "role": "source",
+      "title": "Estimation of Distribution Algorithms: A New Tool for Evolutionary Computation",
+      "authors": [
+        "Pedro Larrañaga",
+        "Jose A. Lozano"
+      ],
+      "year": 2002,
+      "venue": "Kluwer Academic Publishers"
+    },
+    {
+      "doi": "10.1023/A:1013500812258",
+      "role": "related",
+      "title": "A Survey of Optimization by Building and Using Probabilistic Models",
+      "authors": [
+        "Martin Pelikan",
+        "David E. Goldberg",
+        "Fernando G. Lobo"
+      ],
+      "year": 2002,
+      "venue": "Computational Optimization and Applications 21(1), 5-20"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": true
+}

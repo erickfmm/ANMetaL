@@ -1,0 +1,44 @@
+{
+  "id": "trid",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-nd",
+  "domain": "real",
+  "shortName": "Trid",
+  "name": {
+    "en": "Trid Function (N-D)",
+    "es": "Función de Trid (N-D)"
+  },
+  "description": {
+    "en": "Unimodal non-separable quadratic benchmark with dimension-dependent bounds [-n², n²] and global minimum -n(n+4)(n-1)/6.",
+    "es": "Benchmark cuadrático unimodal no separable con límites [-n², n²] dependientes de la dimensión y mínimo global -n(n+4)(n-1)/6."
+  },
+  "tags": [
+    "gold-standard",
+    "benchmark",
+    "nonlinear",
+    "nd",
+    "real",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1504/IJMMNO.2013.055204",
+      "role": "source",
+      "title": "A literature survey of benchmark functions for global optimisation problems",
+      "authors": [
+        "Momin Jamil",
+        "Xin-She Yang"
+      ],
+      "year": 2013,
+      "venue": "International Journal of Mathematical Modelling and Numerical Optimisation 4(2), 150-194"
+    }
+  ],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": null,
+  "defaultLimits": {
+    "min": -100,
+    "max": 100
+  }
+}

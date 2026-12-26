@@ -1,0 +1,53 @@
+{
+  "id": "flowshop-real",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nphard-real",
+  "domain": "real",
+  "shortName": "FlowShop-R",
+  "name": {
+    "en": "Permutation Flow-Shop (Random Keys)",
+    "es": "Flow-Shop por Permutación (Claves Aleatorias)"
+  },
+  "description": {
+    "en": "Real-encoded permutation flow-shop scheduling using random-key sorting on [0, 1]^N.",
+    "es": "Planificación flow-shop por permutación con codificación real mediante ordenamiento de claves aleatorias en [0, 1]^N."
+  },
+  "tags": [
+    "gold-standard",
+    "nphard",
+    "real",
+    "continuous",
+    "permutation",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1002/nav.3800010110",
+      "role": "original",
+      "title": "Optimal two- and three-stage production schedules with setup times included",
+      "authors": [
+        "S. M. Johnson"
+      ],
+      "year": 1954,
+      "venue": "Naval Research Logistics Quarterly 1(1), 61-68"
+    },
+    {
+      "doi": "10.1287/ijoc.6.2.154",
+      "role": "source",
+      "title": "Genetic Algorithms and Random Keys for Sequencing and Optimization",
+      "authors": [
+        "James C. Bean"
+      ],
+      "year": 1994,
+      "venue": "ORSA Journal on Computing 6(2), 154-160"
+    }
+  ],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": null,
+  "defaultLimits": {
+    "min": 0,
+    "max": 1
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "hump",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-2d",
+  "domain": "real",
+  "shortName": "Hump",
+  "name": {
+    "en": "Hump Function (2D)",
+    "es": "Función Hump (2D)"
+  },
+  "description": {
+    "en": "Shifted six-hump camel landscape with two symmetric global minima of 0 at (0.089842, -0.712656) and (-0.089842, 0.712656).",
+    "es": "Paisaje camelback desplazado con dos mínimos globales simétricos de 0 en (0.089842, -0.712656) y (-0.089842, 0.712656)."
+  },
+  "tags": [
+    "gold-standard",
+    "benchmark",
+    "nonlinear",
+    "2d",
+    "real",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1504/IJMMNO.2013.055204",
+      "role": "source",
+      "title": "A literature survey of benchmark functions for global optimisation problems",
+      "authors": [
+        "Momin Jamil",
+        "Xin-She Yang"
+      ],
+      "year": 2013,
+      "venue": "International Journal of Mathematical Modelling and Numerical Optimisation 4(2), 150-194"
+    }
+  ],
+  "dimensions": 2,
+  "optimizationType": "min",
+  "theoreticalOptimum": 0,
+  "defaultLimits": {
+    "min": [
+      -5,
+      -5
+    ],
+    "max": [
+      5,
+      5
+    ]
+  }
+}

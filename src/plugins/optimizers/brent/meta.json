@@ -1,0 +1,36 @@
+{
+  "id": "brent",
+  "version": "1.0.0",
+  "category": "optimizer",
+  "subcategory": "root-finding",
+  "domain": "scalar",
+  "shortName": "Brent",
+  "name": {
+    "en": "Brent's Method",
+    "es": "Método de Brent"
+  },
+  "description": {
+    "en": "Hybrid bracketed root finder combining bisection, secant and inverse quadratic interpolation for guaranteed superlinear convergence.",
+    "es": "Buscador híbrido de raíces por acotación que combina bisección, secante e interpolación cuadrática inversa con convergencia superlineal garantizada."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "optimizer",
+    "scalar",
+    "root-finding",
+    "classic"
+  ],
+  "references": [
+    {
+      "doi": "10.1137/1.9781611971200",
+      "role": "related",
+      "title": "Numerical Methods for Unconstrained Optimization and Nonlinear Equations",
+      "authors": [
+        "J. E. Dennis",
+        "Robert B. Schnabel"
+      ],
+      "year": 1996,
+      "venue": "SIAM"
+    }
+  ]
+}

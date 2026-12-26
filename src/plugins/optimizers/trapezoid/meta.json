@@ -1,0 +1,35 @@
+{
+  "id": "trapezoid",
+  "version": "1.0.0",
+  "category": "optimizer",
+  "subcategory": "integration",
+  "domain": "scalar",
+  "shortName": "Trapezoid",
+  "name": {
+    "en": "Composite Trapezoidal Rule",
+    "es": "Regla Compuesta del Trapecio"
+  },
+  "description": {
+    "en": "Second-order numerical quadrature approximating the definite integral of f(x) over [xStart, xEnd].",
+    "es": "Cuadratura numérica de segundo orden que aproxima la integral definida de f(x) en [xStart, xEnd]."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "optimizer",
+    "scalar",
+    "integration",
+    "classic"
+  ],
+  "references": [
+    {
+      "doi": "10.1002/9781119121534",
+      "role": "related",
+      "title": "Numerical Methods for Ordinary Differential Equations",
+      "authors": [
+        "J. C. Butcher"
+      ],
+      "year": 2016,
+      "venue": "John Wiley & Sons (3rd ed.)"
+    }
+  ]
+}

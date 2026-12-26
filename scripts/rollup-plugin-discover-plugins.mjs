@@ -102,6 +102,18 @@ function validateDiscoveredPackage(dir, meta, params) {
     if (!p || typeof p.name !== "string" || !p.name.trim()) {
       throw new Error(`[anmetal-discovery] Invalid parameter entry in ${dir}`);
     }
+    if (p.type === "select") {
+      if (!Array.isArray(p.options) || p.options.length === 0) {
+        throw new Error(`[anmetal-discovery] Select parameter "${p.name}" in ${dir} must have non-empty "options"`);
+      }
+      for (let oi = 0; oi < p.options.length; oi++) {
+        const opt = p.options[oi];
+        if (!opt || typeof opt.value !== "string" || !opt.value) {
+          throw new Error(`[anmetal-discovery] Invalid option[${oi}] for "${p.name}" in ${dir}`);
+        }
+        assertLocalized(opt.label, `${meta.id}.parameters.${p.name}.options[${oi}].label`);
+      }
+    }
     assertLocalized(p.label, `${meta.id}.parameters.${p.name}.label`);
     assertLocalized(p.description, `${meta.id}.parameters.${p.name}.description`);
   }

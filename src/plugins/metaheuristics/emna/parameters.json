@@ -1,0 +1,131 @@
+{
+  "parameters": [
+    {
+      "name": "iterations",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Iterations",
+        "es": "Iteraciones"
+      },
+      "description": {
+        "en": "Maximum number of iterations to execute.",
+        "es": "Número máximo de iteraciones a ejecutar."
+      }
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "default": 50,
+      "min": 4,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Population",
+        "es": "Población"
+      },
+      "description": {
+        "en": "Number of candidate solutions in the population.",
+        "es": "Número de soluciones candidatas en la población."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 42,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Seed",
+        "es": "Semilla"
+      },
+      "description": {
+        "en": "Pseudo-random number generator seed for reproducible runs.",
+        "es": "Semilla del generador de números pseudoaleatorios para ejecuciones reproducibles."
+      }
+    },
+    {
+      "name": "verbose",
+      "type": "boolean",
+      "default": false,
+      "group": "common",
+      "label": {
+        "en": "Verbose",
+        "es": "Detallado"
+      },
+      "description": {
+        "en": "Log progress of every iteration to the console when enabled.",
+        "es": "Registra el progreso de cada iteración en la consola cuando está habilitado."
+      }
+    },
+    {
+      "name": "maxEvaluations",
+      "type": "integer",
+      "default": 0,
+      "min": 0,
+      "step": 100,
+      "group": "common",
+      "label": {
+        "en": "Max evaluations",
+        "es": "Evaluaciones máximas"
+      },
+      "description": {
+        "en": "Maximum number of objective evaluations (0 = unlimited).",
+        "es": "Número máximo de evaluaciones de la función objetivo (0 = ilimitado)."
+      }
+    },
+    {
+      "name": "selectionRatio",
+      "type": "float",
+      "default": 0.5,
+      "min": 0.1,
+      "max": 0.9,
+      "step": 0.05,
+      "group": "algorithm",
+      "label": {
+        "en": "Selection ratio",
+        "es": "Proporción de selección"
+      },
+      "description": {
+        "en": "Fraction of best individuals used to estimate mean and covariance.",
+        "es": "Fracción de mejores individuos usada para estimar la media y covarianza."
+      }
+    },
+    {
+      "name": "eliteCount",
+      "type": "integer",
+      "default": 1,
+      "min": 0,
+      "step": 1,
+      "group": "algorithm",
+      "label": {
+        "en": "Elites",
+        "es": "Élites"
+      },
+      "description": {
+        "en": "Number of best individuals copied unchanged into the next generation.",
+        "es": "Número de mejores individuos copiados sin cambios a la siguiente generación."
+      }
+    },
+    {
+      "name": "regularization",
+      "type": "float",
+      "default": 0.000001,
+      "min": 0,
+      "max": 0.1,
+      "step": 0.000001,
+      "group": "algorithm",
+      "label": {
+        "en": "Covariance regularization",
+        "es": "Regularización de covarianza"
+      },
+      "description": {
+        "en": "Ridge term added to the covariance diagonal to keep it positive definite.",
+        "es": "Término ridge sumado a la diagonal de la covarianza para mantenerla definida positiva."
+      }
+    }
+  ]
+}

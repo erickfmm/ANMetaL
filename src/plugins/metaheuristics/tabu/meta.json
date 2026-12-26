@@ -1,0 +1,61 @@
+{
+  "id": "tabu",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "trajectory",
+  "domain": "real",
+  "shortName": "TS",
+  "name": {
+    "en": "Tabu Search (Continuous)",
+    "es": "Búsqueda Tabú (Continua)"
+  },
+  "description": {
+    "en": "Memory-guided trajectory search that evaluates neighbourhood samples, forbids revisiting recently explored grid regions via a tabu list and supports aspiration overrides.",
+    "es": "Búsqueda trayectorial guiada por memoria que evalúa muestras del vecindario, prohíbe revisitar regiones recientes mediante una lista tabú y admite criterio de aspiración."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "trajectory",
+    "single-solution",
+    "real",
+    "continuous",
+    "local-search",
+    "classic"
+  ],
+  "references": [
+    {
+      "doi": "10.1016/0305-0548(86)90048-1",
+      "role": "original",
+      "title": "Future paths for integer programming and links to artificial intelligence",
+      "authors": [
+        "Fred Glover"
+      ],
+      "year": 1986,
+      "venue": "Computers & Operations Research 13(5), 533-549"
+    },
+    {
+      "doi": "10.1126/science.267.5198.664",
+      "role": "source",
+      "title": "Taboo Search: An Approach to the Multiple Minima Problem",
+      "authors": [
+        "Djurdje Cvijović",
+        "Jacek Klinowski"
+      ],
+      "year": 1995,
+      "venue": "Science 267(5198), 664-666"
+    },
+    {
+      "doi": "10.1287/ijoc.6.2.126",
+      "role": "related",
+      "title": "The Reactive Tabu Search",
+      "authors": [
+        "Roberto Battiti",
+        "Giampietro Tecchiolli"
+      ],
+      "year": 1994,
+      "venue": "ORSA Journal on Computing 6(2), 126-140"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": false
+}

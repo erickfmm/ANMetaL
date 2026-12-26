@@ -1,0 +1,131 @@
+{
+  "parameters": [
+    {
+      "name": "iterations",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Iterations",
+        "es": "Iteraciones"
+      },
+      "description": {
+        "en": "Maximum number of iterations to execute.",
+        "es": "Número máximo de iteraciones a ejecutar."
+      }
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "default": 30,
+      "min": 2,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Population",
+        "es": "Población"
+      },
+      "description": {
+        "en": "Number of candidate solutions in the population.",
+        "es": "Número de soluciones candidatas en la población."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 42,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Seed",
+        "es": "Semilla"
+      },
+      "description": {
+        "en": "Pseudo-random number generator seed for reproducible runs.",
+        "es": "Semilla del generador de números pseudoaleatorios para ejecuciones reproducibles."
+      }
+    },
+    {
+      "name": "verbose",
+      "type": "boolean",
+      "default": false,
+      "group": "common",
+      "label": {
+        "en": "Verbose",
+        "es": "Detallado"
+      },
+      "description": {
+        "en": "Log progress of every iteration to the console when enabled.",
+        "es": "Registra el progreso de cada iteración en la consola cuando está habilitado."
+      }
+    },
+    {
+      "name": "maxEvaluations",
+      "type": "integer",
+      "default": 0,
+      "min": 0,
+      "step": 100,
+      "group": "common",
+      "label": {
+        "en": "Max evaluations",
+        "es": "Evaluaciones máximas"
+      },
+      "description": {
+        "en": "Maximum number of objective evaluations (0 = unlimited).",
+        "es": "Número máximo de evaluaciones de la función objetivo (0 = ilimitado)."
+      }
+    },
+    {
+      "name": "g0",
+      "type": "float",
+      "default": 100,
+      "min": 1,
+      "max": 500,
+      "step": 1,
+      "group": "algorithm",
+      "label": {
+        "en": "Initial gravity (G0)",
+        "es": "Gravedad inicial (G0)"
+      },
+      "description": {
+        "en": "Initial gravitational constant.",
+        "es": "Constante gravitacional inicial."
+      }
+    },
+    {
+      "name": "alpha",
+      "type": "float",
+      "default": 20,
+      "min": 1,
+      "max": 100,
+      "step": 1,
+      "group": "algorithm",
+      "label": {
+        "en": "Decay constant (α)",
+        "es": "Constante de decaimiento (α)"
+      },
+      "description": {
+        "en": "Exponential decay coefficient of the gravitational constant G.",
+        "es": "Coeficiente de decaimiento exponencial de la constante gravitacional G."
+      }
+    },
+    {
+      "name": "kbestFinal",
+      "type": "integer",
+      "default": 2,
+      "min": 1,
+      "step": 1,
+      "group": "algorithm",
+      "label": {
+        "en": "Final Kbest",
+        "es": "Kbest final"
+      },
+      "description": {
+        "en": "Number of heaviest force-applying agents at the end of the run.",
+        "es": "Número de agentes más pesados que ejercen fuerza al final de la ejecución."
+      }
+    }
+  ]
+}

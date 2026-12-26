@@ -1,0 +1,53 @@
+{
+  "parameters": [
+    {
+      "name": "numDims",
+      "type": "integer",
+      "default": 30,
+      "min": 3,
+      "max": 500,
+      "step": 1,
+      "group": "problem",
+      "label": {
+        "en": "Numbers (N)",
+        "es": "Números (N)"
+      },
+      "description": {
+        "en": "Count of numbers to partition.",
+        "es": "Cantidad de números a particionar."
+      }
+    },
+    {
+      "name": "k",
+      "type": "integer",
+      "default": 3,
+      "min": 2,
+      "max": 12,
+      "step": 1,
+      "group": "problem",
+      "label": {
+        "en": "Groups (k)",
+        "es": "Grupos (k)"
+      },
+      "description": {
+        "en": "Number of groups.",
+        "es": "Número de grupos."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 0,
+      "step": 1,
+      "group": "problem",
+      "label": {
+        "en": "Instance seed",
+        "es": "Semilla de instancia"
+      },
+      "description": {
+        "en": "Seed used to generate the random problem instance.",
+        "es": "Semilla usada para generar la instancia aleatoria del problema."
+      }
+    }
+  ]
+}

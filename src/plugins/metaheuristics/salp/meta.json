@@ -1,0 +1,43 @@
+{
+  "id": "salp",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "swarm-intelligence",
+  "domain": "real",
+  "shortName": "SSA",
+  "name": {
+    "en": "Salp Swarm Algorithm (SSA)",
+    "es": "Algoritmo del Enjambre de Salpas (SSA)"
+  },
+  "description": {
+    "en": "Swarm chain where leaders explore around the food source with exponentially decaying range and followers average their position with the preceding salp.",
+    "es": "Cadena de enjambre donde los líderes exploran alrededor de la fuente de alimento con rango decreciente exponencial y los seguidores promedian su posición con la salpa anterior."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "population",
+    "real",
+    "swarm",
+    "continuous",
+    "nature-inspired"
+  ],
+  "references": [
+    {
+      "doi": "10.1016/j.advengsoft.2017.07.002",
+      "role": "original",
+      "title": "Salp Swarm Algorithm: A bio-inspired optimizer for engineering design problems",
+      "authors": [
+        "Seyedali Mirjalili",
+        "Amir H. Gandomi",
+        "Seyedeh Zahra Mirjalili",
+        "Shahrzad Saremi",
+        "Hossam Faris",
+        "Seyed Mohammad Mirjalili"
+      ],
+      "year": 2017,
+      "venue": "Advances in Engineering Software 114, 163-191"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": false
+}

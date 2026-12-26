@@ -1,0 +1,48 @@
+{
+  "id": "fpa",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "nature-inspired",
+  "domain": "real",
+  "shortName": "FPA",
+  "name": {
+    "en": "Flower Pollination Algorithm (FPA)",
+    "es": "Algoritmo de Polinización de Flores (FPA)"
+  },
+  "description": {
+    "en": "Nature-inspired algorithm combining global pollination via Lévy flights toward the best solution with local pollination via random differences between flowers.",
+    "es": "Algoritmo bioinspirado que combina polinización global mediante vuelos de Lévy hacia la mejor solución con polinización local mediante diferencias aleatorias entre flores."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "population",
+    "real",
+    "continuous",
+    "nature-inspired",
+    "levy-flight"
+  ],
+  "references": [
+    {
+      "doi": "10.1007/978-3-642-32894-7_27",
+      "role": "original",
+      "title": "Flower Pollination Algorithm for Global Optimization",
+      "authors": [
+        "Xin-She Yang"
+      ],
+      "year": 2012,
+      "venue": "Unconventional Computation and Natural Computation (UCNC 2012), Lecture Notes in Computer Science 7445, 240-249"
+    },
+    {
+      "doi": "10.1103/PhysRevE.49.4677",
+      "role": "related",
+      "title": "Fast, accurate algorithm for numerical simulation of Lévy stable stochastic processes",
+      "authors": [
+        "Rosario Nunzio Mantegna"
+      ],
+      "year": 1994,
+      "venue": "Physical Review E 49(5), 4677-4683"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": false
+}

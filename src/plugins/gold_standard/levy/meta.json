@@ -1,0 +1,44 @@
+{
+  "id": "levy",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-nd",
+  "domain": "real",
+  "shortName": "Levy",
+  "name": {
+    "en": "Levy Function (N-D)",
+    "es": "Función de Levy (N-D)"
+  },
+  "description": {
+    "en": "Multimodal non-separable N-dimensional benchmark with global minimum 0 at (1, ..., 1).",
+    "es": "Benchmark multimodal no separable N-dimensional con mínimo global 0 en (1, ..., 1)."
+  },
+  "tags": [
+    "gold-standard",
+    "benchmark",
+    "nonlinear",
+    "nd",
+    "real",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1504/IJMMNO.2013.055204",
+      "role": "source",
+      "title": "A literature survey of benchmark functions for global optimisation problems",
+      "authors": [
+        "Momin Jamil",
+        "Xin-She Yang"
+      ],
+      "year": 2013,
+      "venue": "International Journal of Mathematical Modelling and Numerical Optimisation 4(2), 150-194"
+    }
+  ],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": 0,
+  "defaultLimits": {
+    "min": -10,
+    "max": 10
+  }
+}

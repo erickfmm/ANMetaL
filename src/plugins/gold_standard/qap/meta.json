@@ -1,0 +1,66 @@
+{
+  "id": "qap",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nphard-categorical",
+  "domain": "categorical",
+  "shortName": "QAP",
+  "name": {
+    "en": "Quadratic Assignment Problem (QAP)",
+    "es": "Problema de Asignación Cuadrática (QAP)"
+  },
+  "description": {
+    "en": "Assign N facilities to N locations minimizing the sum of pairwise flows multiplied by distances.",
+    "es": "Asigna N instalaciones a N ubicaciones minimizando la suma de flujos por pares multiplicados por distancias."
+  },
+  "tags": [
+    "gold-standard",
+    "nphard",
+    "categorical",
+    "permutation",
+    "discrete",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.2307/1907742",
+      "role": "original",
+      "title": "Assignment Problems and the Location of Economic Activities",
+      "authors": [
+        "Tjalling C. Koopmans",
+        "Martin Beckmann"
+      ],
+      "year": 1957,
+      "venue": "Econometrica 25(1), 53-76"
+    },
+    {
+      "doi": "10.1007/978-1-4613-0303-9_27",
+      "role": "source",
+      "title": "The Quadratic Assignment Problem",
+      "authors": [
+        "Rainer E. Burkard",
+        "Eranda Çela",
+        "Panos M. Pardalos",
+        "Leonidas S. Pitsoulis"
+      ],
+      "year": 1998,
+      "venue": "Handbook of Combinatorial Optimization (Springer), 1713-1809"
+    },
+    {
+      "doi": "10.1023/A:1008293323270",
+      "role": "related",
+      "title": "QAPLIB – A Quadratic Assignment Problem Library",
+      "authors": [
+        "Rainer E. Burkard",
+        "Stefan E. Karisch",
+        "Franz Rendl"
+      ],
+      "year": 1997,
+      "venue": "Journal of Global Optimization 10(4), 391-403"
+    }
+  ],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": null,
+  "defaultLimits": null
+}

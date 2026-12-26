@@ -1,0 +1,53 @@
+{
+  "id": "scatter",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "memetic",
+  "domain": "real",
+  "shortName": "SS",
+  "name": {
+    "en": "Scatter Search (Real-Coded)",
+    "es": "Búsqueda Dispersa (Codificación Real)"
+  },
+  "description": {
+    "en": "Evolutionary memetic framework maintaining a compact reference set of high-quality and diverse solutions, combining all untried pairs and refining offspring with Hooke–Jeeves.",
+    "es": "Marco evolutivo memético que mantiene un conjunto de referencia compacto de soluciones de alta calidad y diversidad, combinando pares nuevos y refinando con Hooke–Jeeves."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "population",
+    "real",
+    "continuous",
+    "memetic",
+    "local-search",
+    "recombination"
+  ],
+  "references": [
+    {
+      "doi": "10.1007/978-1-4615-0337-8",
+      "role": "original",
+      "title": "Scatter Search: Methodology and Implementations in C",
+      "authors": [
+        "Manuel Laguna",
+        "Rafael Martí"
+      ],
+      "year": 2003,
+      "venue": "Kluwer Academic Publishers (Operations Research/Computer Science Interfaces Series, vol. 24)"
+    },
+    {
+      "doi": "10.1007/978-1-4419-1665-5_4",
+      "role": "source",
+      "title": "Scatter Search and Path-Relinking: Fundamentals, Advances, and Applications",
+      "authors": [
+        "Mauricio G. C. Resende",
+        "Celso C. Ribeiro",
+        "Fred Glover",
+        "Rafael Martí"
+      ],
+      "year": 2010,
+      "venue": "Handbook of Metaheuristics, 2nd ed., Springer, 87-107"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": false
+}

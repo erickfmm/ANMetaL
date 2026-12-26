@@ -1,0 +1,41 @@
+{
+  "id": "sa-categorical",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "trajectory",
+  "domain": "categorical",
+  "shortName": "SA-C",
+  "name": {
+    "en": "Simulated Annealing (Categorical)",
+    "es": "Recocido Simulado (Categórico)"
+  },
+  "description": {
+    "en": "Multi-chain simulated annealing for categorical, binary and permutation problems using category flips, swaps or 2-opt inversions with Metropolis acceptance.",
+    "es": "Recocido simulado multicadena para problemas categóricos, binarios y de permutación usando cambios de categoría, intercambios o inversiones 2-opt con aceptación de Metropolis."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "trajectory",
+    "single-solution",
+    "categorical",
+    "discrete",
+    "local-search",
+    "classic"
+  ],
+  "references": [
+    {
+      "doi": "10.1126/science.220.4598.671",
+      "role": "original",
+      "title": "Optimization by Simulated Annealing",
+      "authors": [
+        "S. Kirkpatrick",
+        "C. D. Gelatt",
+        "M. P. Vecchi"
+      ],
+      "year": 1983,
+      "venue": "Science 220(4598), 671-680"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": false
+}

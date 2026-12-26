@@ -1,0 +1,55 @@
+{
+  "id": "tsp-real",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nphard-real",
+  "domain": "real",
+  "shortName": "TSP-R",
+  "name": {
+    "en": "Traveling Salesman Problem (Random Keys)",
+    "es": "Problema del Viajante (Claves Aleatorias)"
+  },
+  "description": {
+    "en": "Real-encoded TSP using Bean's random-key representation on [0, 1]^N so continuous metaheuristics can optimize city tours.",
+    "es": "TSP con codificación real mediante claves aleatorias de Bean en [0, 1]^N para que metaheurísticas continuas optimicen recorridos."
+  },
+  "tags": [
+    "gold-standard",
+    "nphard",
+    "real",
+    "continuous",
+    "permutation",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1287/opre.2.4.393",
+      "role": "original",
+      "title": "Solution of a Large-Scale Traveling-Salesman Problem",
+      "authors": [
+        "G. Dantzig",
+        "R. Fulkerson",
+        "S. Johnson"
+      ],
+      "year": 1954,
+      "venue": "Journal of the Operations Research Society of America 2(4), 393-410"
+    },
+    {
+      "doi": "10.1287/ijoc.6.2.154",
+      "role": "source",
+      "title": "Genetic Algorithms and Random Keys for Sequencing and Optimization",
+      "authors": [
+        "James C. Bean"
+      ],
+      "year": 1994,
+      "venue": "ORSA Journal on Computing 6(2), 154-160"
+    }
+  ],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": null,
+  "defaultLimits": {
+    "min": 0,
+    "max": 1
+  }
+}

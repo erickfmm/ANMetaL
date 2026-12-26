@@ -1,0 +1,39 @@
+{
+  "id": "tlbo",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "human-based",
+  "domain": "real",
+  "shortName": "TLBO",
+  "name": {
+    "en": "Teaching–Learning-Based Optimization (TLBO)",
+    "es": "Optimización Basada en Enseñanza–Aprendizaje (TLBO)"
+  },
+  "description": {
+    "en": "Parameter-free two-phase population optimizer: a teacher phase pulls solutions toward the best relative to the class mean, followed by pairwise peer learning.",
+    "es": "Optimizador poblacional de dos fases sin parámetros propios: una fase de enseñanza acerca las soluciones a la mejor respecto a la media y una fase de aprendizaje entre pares."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "population",
+    "real",
+    "continuous",
+    "human-based"
+  ],
+  "references": [
+    {
+      "doi": "10.1016/j.cad.2010.12.015",
+      "role": "original",
+      "title": "Teaching–learning-based optimization: A novel method for constrained mechanical design and optimization problems",
+      "authors": [
+        "R. V. Rao",
+        "V. J. Savsani",
+        "D. P. Vakharia"
+      ],
+      "year": 2011,
+      "venue": "Computer-Aided Design 43(3), 303-315"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": false
+}

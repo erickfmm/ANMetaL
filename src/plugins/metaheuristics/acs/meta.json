@@ -1,0 +1,62 @@
+{
+  "id": "acs",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "swarm-intelligence",
+  "domain": "categorical",
+  "shortName": "ACS",
+  "name": {
+    "en": "Ant Colony System (permutation problems)",
+    "es": "Sistema de Colonia de Hormigas (problemas de permutación)"
+  },
+  "description": {
+    "en": "Ant colony optimization for permutation-encoded problems: ants build tours following pheromone trails and a distance heuristic; pheromones evaporate and are reinforced on the best tours. Implements the Ant System, Ant Colony System and MAX–MIN Ant System variants.",
+    "es": "Optimización por colonia de hormigas para problemas codificados como permutaciones: las hormigas construyen recorridos siguiendo rastros de feromona y una heurística de distancia; las feromonas se evaporan y se refuerzan en los mejores recorridos. Implementa las variantes Ant System, Ant Colony System y MAX–MIN Ant System."
+  },
+  "author": "Erick Merino",
+  "tags": ["population", "categorical", "discrete", "permutation", "swarm", "classic"],
+  "references": [
+    {
+      "doi": "10.1109/4235.585892",
+      "role": "original",
+      "title": "Ant colony system: a cooperative learning approach to the traveling salesman problem",
+      "authors": ["M. Dorigo", "L. M. Gambardella"],
+      "year": 1997,
+      "venue": "IEEE Transactions on Evolutionary Computation 1(1), 53-66"
+    },
+    {
+      "doi": "10.1109/3477.484436",
+      "role": "alternative",
+      "title": "Ant system: optimization by a colony of cooperating agents",
+      "authors": ["M. Dorigo", "V. Maniezzo", "A. Colorni"],
+      "year": 1996,
+      "venue": "IEEE Transactions on Systems, Man, and Cybernetics, Part B (Cybernetics) 26(1), 29-41"
+    },
+    {
+      "doi": "10.1016/S0167-739X(00)00043-1",
+      "role": "alternative",
+      "title": "MAX–MIN ant system",
+      "authors": ["Thomas Stützle", "Holger H. Hoos"],
+      "year": 2000,
+      "venue": "Future Generation Computer Systems 16(8), 889-914"
+    },
+    {
+      "doi": "10.7551/mitpress/1290.001.0001",
+      "role": "related",
+      "title": "Ant Colony Optimization",
+      "authors": ["Marco Dorigo", "Thomas Stützle"],
+      "year": 2004,
+      "venue": "The MIT Press"
+    },
+    {
+      "doi": "10.1016/j.tcs.2005.05.020",
+      "role": "related",
+      "title": "Ant colony optimization theory: A survey",
+      "authors": ["Marco Dorigo", "Christian Blum"],
+      "year": 2005,
+      "venue": "Theoretical Computer Science 344(2-3), 243-278"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": false
+}

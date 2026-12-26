@@ -1,0 +1,62 @@
+{
+  "parameters": [
+    {
+      "name": "func",
+      "type": "function",
+      "required": true,
+      "group": "problem",
+      "label": {
+        "en": "Integrand f(x)",
+        "es": "Integrando f(x)"
+      },
+      "description": {
+        "en": "Scalar function to integrate.",
+        "es": "Función escalar a integrar."
+      }
+    },
+    {
+      "name": "xStart",
+      "type": "float",
+      "default": 0,
+      "group": "algorithm",
+      "label": {
+        "en": "Lower limit (a)",
+        "es": "Límite inferior (a)"
+      },
+      "description": {
+        "en": "Lower integration bound.",
+        "es": "Límite inferior de integración."
+      }
+    },
+    {
+      "name": "xEnd",
+      "type": "float",
+      "default": 1,
+      "group": "algorithm",
+      "label": {
+        "en": "Upper limit (b)",
+        "es": "Límite superior (b)"
+      },
+      "description": {
+        "en": "Upper integration bound.",
+        "es": "Límite superior de integración."
+      }
+    },
+    {
+      "name": "nSteps",
+      "type": "integer",
+      "default": 100,
+      "min": 2,
+      "step": 2,
+      "group": "algorithm",
+      "label": {
+        "en": "Subintervals (even)",
+        "es": "Subintervalos (par)"
+      },
+      "description": {
+        "en": "Number of subintervals (rounded up to an even integer).",
+        "es": "Número de subintervalos (redondeado al entero par superior)."
+      }
+    }
+  ]
+}

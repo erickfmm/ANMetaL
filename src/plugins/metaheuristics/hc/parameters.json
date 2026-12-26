@@ -1,0 +1,146 @@
+{
+  "parameters": [
+    {
+      "name": "iterations",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Iterations",
+        "es": "Iteraciones"
+      },
+      "description": {
+        "en": "Maximum number of iterations to execute.",
+        "es": "Número máximo de iteraciones a ejecutar."
+      }
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "default": 10,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Population",
+        "es": "Población"
+      },
+      "description": {
+        "en": "Number of independent hill-climbing chains.",
+        "es": "Número de cadenas independientes de ascenso de colinas."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 42,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Seed",
+        "es": "Semilla"
+      },
+      "description": {
+        "en": "Pseudo-random number generator seed for reproducible runs.",
+        "es": "Semilla del generador de números pseudoaleatorios para ejecuciones reproducibles."
+      }
+    },
+    {
+      "name": "verbose",
+      "type": "boolean",
+      "default": false,
+      "group": "common",
+      "label": {
+        "en": "Verbose",
+        "es": "Detallado"
+      },
+      "description": {
+        "en": "Log progress of every iteration to the console when enabled.",
+        "es": "Registra el progreso de cada iteración en la consola cuando está habilitado."
+      }
+    },
+    {
+      "name": "maxEvaluations",
+      "type": "integer",
+      "default": 0,
+      "min": 0,
+      "step": 100,
+      "group": "common",
+      "label": {
+        "en": "Max evaluations",
+        "es": "Evaluaciones máximas"
+      },
+      "description": {
+        "en": "Maximum number of objective evaluations (0 = unlimited).",
+        "es": "Número máximo de evaluaciones de la función objetivo (0 = ilimitado)."
+      }
+    },
+    {
+      "name": "stepSize",
+      "type": "float",
+      "default": 0.1,
+      "min": 0.001,
+      "max": 1,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": {
+        "en": "Step size",
+        "es": "Tamaño de paso"
+      },
+      "description": {
+        "en": "Proposal standard deviation as a fraction of the domain width.",
+        "es": "Desviación estándar de la propuesta como fracción del ancho del dominio."
+      }
+    },
+    {
+      "name": "patience",
+      "type": "integer",
+      "default": 20,
+      "min": 1,
+      "max": 500,
+      "step": 1,
+      "group": "algorithm",
+      "label": {
+        "en": "Patience",
+        "es": "Paciencia"
+      },
+      "description": {
+        "en": "Consecutive rejected moves before restarting from a random point.",
+        "es": "Movimientos rechazados consecutivos antes de reiniciar desde un punto aleatorio."
+      }
+    },
+    {
+      "name": "stepsPerIteration",
+      "type": "integer",
+      "default": 10,
+      "min": 1,
+      "max": 100,
+      "step": 1,
+      "group": "algorithm",
+      "label": {
+        "en": "Steps per iteration",
+        "es": "Pasos por iteración"
+      },
+      "description": {
+        "en": "Local search trials per chain and iteration.",
+        "es": "Ensayos de búsqueda local por cadena e iteración."
+      }
+    },
+    {
+      "name": "adaptive",
+      "type": "boolean",
+      "default": true,
+      "group": "algorithm",
+      "label": {
+        "en": "Adaptive step (1/5 rule)",
+        "es": "Paso adaptativo (regla 1/5)"
+      },
+      "description": {
+        "en": "Adapt step size using the 1/5 success rule.",
+        "es": "Adapta el tamaño de paso mediante la regla de éxito 1/5."
+      }
+    }
+  ]
+}

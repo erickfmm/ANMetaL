@@ -1,0 +1,50 @@
+{
+  "id": "nelder-mead",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "trajectory",
+  "domain": "real",
+  "shortName": "NM",
+  "name": {
+    "en": "Nelder–Mead Simplex",
+    "es": "Simplex de Nelder–Mead"
+  },
+  "description": {
+    "en": "Classic derivative-free direct search evolving an (n+1)-vertex simplex through reflection, expansion, contraction and shrink transformations.",
+    "es": "Búsqueda directa clásica sin derivadas que evoluciona un simplex de (n+1) vértices mediante reflexión, expansión, contracción y encogimiento."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "trajectory",
+    "single-solution",
+    "real",
+    "continuous",
+    "local-search",
+    "classic"
+  ],
+  "references": [
+    {
+      "doi": "10.1093/comjnl/7.4.308",
+      "role": "original",
+      "title": "A Simplex Method for Function Minimization",
+      "authors": [
+        "J. A. Nelder",
+        "R. Mead"
+      ],
+      "year": 1965,
+      "venue": "The Computer Journal 7(4), 308-313"
+    },
+    {
+      "doi": "10.1017/S0962492900002841",
+      "role": "related",
+      "title": "Direct search algorithms for optimization calculations",
+      "authors": [
+        "M. J. D. Powell"
+      ],
+      "year": 1998,
+      "venue": "Acta Numerica 7, 287-336"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": false
+}

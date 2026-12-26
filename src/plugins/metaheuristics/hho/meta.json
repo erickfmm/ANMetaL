@@ -1,0 +1,54 @@
+{
+  "id": "hho",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "swarm-intelligence",
+  "domain": "real",
+  "shortName": "HHO",
+  "name": {
+    "en": "Harris Hawks Optimization (HHO)",
+    "es": "Optimización de Halcones de Harris (HHO)"
+  },
+  "description": {
+    "en": "Swarm optimizer switching between exploration and four besiege exploitation regimes (including Lévy-flight rapid dives) driven by the prey's decaying escaping energy.",
+    "es": "Optimizador de enjambre que alterna entre exploración y cuatro regímenes de explotación de asedio (incluyendo vuelos de Lévy) guiados por la energía decreciente de la presa."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "population",
+    "real",
+    "swarm",
+    "continuous",
+    "nature-inspired",
+    "levy-flight"
+  ],
+  "references": [
+    {
+      "doi": "10.1016/j.future.2019.02.028",
+      "role": "original",
+      "title": "Harris hawks optimization: Algorithm and applications",
+      "authors": [
+        "Ali Asghar Heidari",
+        "Seyedali Mirjalili",
+        "Hossam Faris",
+        "Ibrahim Aljarah",
+        "Majdi Mafarja",
+        "Huiling Chen"
+      ],
+      "year": 2019,
+      "venue": "Future Generation Computer Systems 97, 849-872"
+    },
+    {
+      "doi": "10.1103/PhysRevE.49.4677",
+      "role": "related",
+      "title": "Fast, accurate algorithm for numerical simulation of Lévy stable stochastic processes",
+      "authors": [
+        "Rosario Nunzio Mantegna"
+      ],
+      "year": 1994,
+      "venue": "Physical Review E 49(5), 4677-4683"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": false
+}

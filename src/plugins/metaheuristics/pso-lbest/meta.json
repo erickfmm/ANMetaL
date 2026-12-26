@@ -1,0 +1,54 @@
+{
+  "id": "pso-lbest",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "swarm-intelligence",
+  "domain": "real",
+  "shortName": "LbestPSO",
+  "name": {
+    "en": "Particle Swarm Optimization with local best (lbest PSO)",
+    "es": "Optimización por Enjambre de Partículas con mejor local (lbest PSO)"
+  },
+  "description": {
+    "en": "PSO variant in which the social attraction points to the best personal position found inside each particle's neighbourhood (ring, square grid, random or global topology), slowing down information flow and preserving diversity.",
+    "es": "Variante de PSO en la que la atracción social apunta a la mejor posición personal encontrada dentro del vecindario de cada partícula (anillo, cuadrícula, aleatoria o global), ralentizando el flujo de información y preservando la diversidad."
+  },
+  "author": "Erick Merino",
+  "tags": ["population", "real", "swarm", "continuous"],
+  "references": [
+    {
+      "doi": "10.1109/CEC.2002.1004493",
+      "role": "original",
+      "title": "Population structure and particle swarm performance",
+      "authors": ["J. Kennedy", "R. Mendes"],
+      "year": 2002,
+      "venue": "Proceedings of the 2002 Congress on Evolutionary Computation (CEC'02), 1671-1676"
+    },
+    {
+      "doi": "10.1109/CEC.1999.785509",
+      "role": "alternative",
+      "title": "Small worlds and mega-minds: effects of neighborhood topology on particle swarm performance",
+      "authors": ["J. Kennedy"],
+      "year": 1999,
+      "venue": "Proceedings of the 1999 Congress on Evolutionary Computation, 1931-1938"
+    },
+    {
+      "doi": "10.1109/TEVC.2004.826074",
+      "role": "related",
+      "title": "The Fully Informed Particle Swarm: Simpler, Maybe Better",
+      "authors": ["R. Mendes", "J. Kennedy", "J. Neves"],
+      "year": 2004,
+      "venue": "IEEE Transactions on Evolutionary Computation 8(3), 204-210"
+    },
+    {
+      "doi": "10.1007/s11721-007-0002-0",
+      "role": "related",
+      "title": "Particle swarm optimization: An overview",
+      "authors": ["Riccardo Poli", "James Kennedy", "Tim Blackwell"],
+      "year": 2007,
+      "venue": "Swarm Intelligence 1(1), 33-57"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": false
+}

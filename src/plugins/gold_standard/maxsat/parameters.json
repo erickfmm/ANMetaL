@@ -1,0 +1,85 @@
+{
+  "parameters": [
+    {
+      "name": "numVariables",
+      "type": "integer",
+      "default": 30,
+      "min": 4,
+      "max": 150,
+      "step": 1,
+      "group": "problem",
+      "label": {
+        "en": "Variables",
+        "es": "Variables"
+      },
+      "description": {
+        "en": "Number of Boolean variables.",
+        "es": "Número de variables booleanas."
+      }
+    },
+    {
+      "name": "numClauses",
+      "type": "integer",
+      "default": 129,
+      "min": 4,
+      "max": 1000,
+      "step": 1,
+      "group": "problem",
+      "label": {
+        "en": "Clauses",
+        "es": "Cláusulas"
+      },
+      "description": {
+        "en": "Number of CNF clauses (≈ 4.3 × variables is the 3-SAT phase transition).",
+        "es": "Número de cláusulas CNF (≈ 4.3 × variables es la transición de fase de 3-SAT)."
+      }
+    },
+    {
+      "name": "k",
+      "type": "integer",
+      "default": 3,
+      "min": 2,
+      "max": 5,
+      "step": 1,
+      "group": "problem",
+      "label": {
+        "en": "Literals per clause (k)",
+        "es": "Literales por cláusula (k)"
+      },
+      "description": {
+        "en": "Number of literals in each clause.",
+        "es": "Número de literales en cada cláusula."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 0,
+      "step": 1,
+      "group": "problem",
+      "label": {
+        "en": "Instance seed",
+        "es": "Semilla de instancia"
+      },
+      "description": {
+        "en": "Seed used to generate the random problem instance.",
+        "es": "Semilla usada para generar la instancia aleatoria del problema."
+      }
+    },
+    {
+      "name": "clauses",
+      "type": "matrix",
+      "default": null,
+      "nullable": true,
+      "group": "problem",
+      "label": {
+        "en": "Clauses (DIMACS signed)",
+        "es": "Cláusulas (DIMACS con signo)"
+      },
+      "description": {
+        "en": "Optional matrix of signed 1-based variable indices (+v or -v).",
+        "es": "Matriz opcional de índices de variable con signo basados en 1 (+v o -v)."
+      }
+    }
+  ]
+}

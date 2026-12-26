@@ -1,0 +1,39 @@
+{
+  "id": "cso",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "swarm-intelligence",
+  "domain": "real",
+  "shortName": "CSO",
+  "name": {
+    "en": "Competitive Swarm Optimizer (CSO)",
+    "es": "Optimizador de Enjambre Competitivo (CSO)"
+  },
+  "description": {
+    "en": "Pairwise competition swarm designed for large-scale optimization: in each random pair, only the loser learns from the winner and the swarm mean, halving evaluations per iteration.",
+    "es": "Enjambre competitivo por pares diseñado para optimización a gran escala: en cada par aleatorio solo el perdedor aprende del ganador y de la media, reduciendo a la mitad las evaluaciones por iteración."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "population",
+    "real",
+    "swarm",
+    "continuous",
+    "large-scale"
+  ],
+  "references": [
+    {
+      "doi": "10.1109/TCYB.2014.2322602",
+      "role": "original",
+      "title": "A Competitive Swarm Optimizer for Large Scale Optimization",
+      "authors": [
+        "Ran Cheng",
+        "Yaochu Jin"
+      ],
+      "year": 2015,
+      "venue": "IEEE Transactions on Cybernetics 45(2), 191-204"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": false
+}

@@ -1,0 +1,38 @@
+{
+  "id": "bbbc",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "physics-inspired",
+  "domain": "real",
+  "shortName": "BBBC",
+  "name": {
+    "en": "Big Bang–Big Crunch (BBBC)",
+    "es": "Big Bang–Big Crunch (BBBC)"
+  },
+  "description": {
+    "en": "Physics-inspired method alternating a Big Crunch contraction to the inverse-fitness-weighted centre of mass and a Big Bang normal scatter with shrinking variance.",
+    "es": "Método inspirado en la física que alterna una contracción Big Crunch hacia el centro de masa ponderado por fitness inverso y una dispersión normal Big Bang de varianza decreciente."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "population",
+    "real",
+    "continuous",
+    "physics-inspired"
+  ],
+  "references": [
+    {
+      "doi": "10.1016/j.advengsoft.2005.04.005",
+      "role": "original",
+      "title": "A new optimization method: Big Bang–Big Crunch",
+      "authors": [
+        "Osman K. Erol",
+        "Ibrahim Eksin"
+      ],
+      "year": 2006,
+      "venue": "Advances in Engineering Software 37(2), 106-111"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": false
+}

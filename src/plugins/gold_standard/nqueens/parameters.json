@@ -1,0 +1,21 @@
+{
+  "parameters": [
+    {
+      "name": "n",
+      "type": "integer",
+      "default": 8,
+      "min": 4,
+      "max": 50,
+      "step": 1,
+      "group": "problem",
+      "label": {
+        "en": "Board size (N)",
+        "es": "Tamaño del tablero (N)"
+      },
+      "description": {
+        "en": "Number of queens and board dimension.",
+        "es": "Número de reinas y dimensión del tablero."
+      }
+    }
+  ]
+}

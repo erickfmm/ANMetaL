@@ -1,0 +1,159 @@
+{
+  "parameters": [
+    {
+      "name": "iterations",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Iterations", "es": "Iteraciones" },
+      "description": {
+        "en": "Maximum number of iterations to execute.",
+        "es": "Número máximo de iteraciones a ejecutar."
+      }
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "default": 30,
+      "min": 2,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Population", "es": "Población" },
+      "description": {
+        "en": "Number of binary particles in the swarm.",
+        "es": "Número de partículas binarias en el enjambre."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 42,
+      "step": 1,
+      "group": "common",
+      "label": { "en": "Seed", "es": "Semilla" },
+      "description": {
+        "en": "Pseudo-random number generator seed for reproducible runs.",
+        "es": "Semilla del generador de números pseudoaleatorios para ejecuciones reproducibles."
+      }
+    },
+    {
+      "name": "verbose",
+      "type": "boolean",
+      "default": false,
+      "group": "common",
+      "label": { "en": "Verbose", "es": "Detallado" },
+      "description": {
+        "en": "Log progress of every iteration to the console when enabled.",
+        "es": "Registra el progreso de cada iteración en la consola cuando está habilitado."
+      }
+    },
+    {
+      "name": "maxEvaluations",
+      "type": "integer",
+      "default": 0,
+      "min": 0,
+      "step": 100,
+      "group": "common",
+      "label": { "en": "Max evaluations", "es": "Evaluaciones máximas" },
+      "description": {
+        "en": "Maximum number of objective evaluations (0 = unlimited).",
+        "es": "Número máximo de evaluaciones de la función objetivo (0 = ilimitado)."
+      }
+    },
+    {
+      "name": "transfer",
+      "type": "select",
+      "default": "sigmoid",
+      "options": [
+        { "value": "sigmoid", "label": { "en": "Sigmoid (S2)", "es": "Sigmoide (S2)" } },
+        { "value": "sShape1", "label": { "en": "S-Shape 1", "es": "Forma S 1" } },
+        { "value": "sShape3", "label": { "en": "S-Shape 3", "es": "Forma S 3" } },
+        { "value": "sShape4", "label": { "en": "S-Shape 4", "es": "Forma S 4" } },
+        { "value": "vShape1", "label": { "en": "V-Shape 1", "es": "Forma V 1" } },
+        { "value": "vShape2", "label": { "en": "V-Shape 2", "es": "Forma V 2" } },
+        { "value": "vShape3", "label": { "en": "V-Shape 3", "es": "Forma V 3" } },
+        { "value": "vShape4", "label": { "en": "V-Shape 4", "es": "Forma V 4" } }
+      ],
+      "group": "algorithm",
+      "label": { "en": "Transfer function", "es": "Función de transferencia" },
+      "description": {
+        "en": "Maps velocity to the probability of 1: sigmoid, sShape1, sShape3, sShape4, vShape1, vShape2, vShape3 or vShape4.",
+        "es": "Mapea la velocidad a la probabilidad de 1: sigmoid, sShape1, sShape3, sShape4, vShape1, vShape2, vShape3 o vShape4."
+      }
+    },
+    {
+      "name": "binarizationRule",
+      "type": "select",
+      "default": "standard",
+      "options": [
+        { "value": "standard", "label": { "en": "Standard", "es": "Estándar" } },
+        { "value": "complement", "label": { "en": "Complement", "es": "Complemento" } },
+        { "value": "elitist", "label": { "en": "Elitist", "es": "Elitista" } }
+      ],
+      "group": "algorithm",
+      "label": { "en": "Binarization rule", "es": "Regla de binarización" },
+      "description": {
+        "en": "standard = compare with a uniform random number; complement = second chance with the complement; elitist = biased toward the current bit.",
+        "es": "standard = compara con un número aleatorio uniforme; complement = segunda oportunidad con el complemento; elitist = sesgada hacia el bit actual."
+      }
+    },
+    {
+      "name": "vMax",
+      "type": "float",
+      "default": 4,
+      "min": 0.5,
+      "max": 10,
+      "step": 0.5,
+      "group": "algorithm",
+      "label": { "en": "Maximum velocity", "es": "Velocidad máxima" },
+      "description": {
+        "en": "Clamps |v| so that the sigmoid does not saturate and bits can still flip.",
+        "es": "Acota |v| para que la sigmoide no se sature y los bits aún puedan cambiar."
+      }
+    },
+    {
+      "name": "omega",
+      "type": "float",
+      "default": 0.5,
+      "min": 0,
+      "max": 2,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": { "en": "Inertia weight (Omega)", "es": "Peso de inercia (Omega)" },
+      "description": {
+        "en": "Controls how much of each particle's previous velocity is preserved.",
+        "es": "Controla qué proporción de la velocidad previa de cada partícula se conserva."
+      }
+    },
+    {
+      "name": "phiP",
+      "type": "float",
+      "default": 1,
+      "min": 0,
+      "max": 4,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": { "en": "Cognitive coefficient (Phi P)", "es": "Coeficiente cognitivo (Phi P)" },
+      "description": {
+        "en": "Attraction weight toward each particle's own personal best position.",
+        "es": "Peso de atracción hacia la mejor posición personal de cada partícula."
+      }
+    },
+    {
+      "name": "phiG",
+      "type": "float",
+      "default": 1,
+      "min": 0,
+      "max": 4,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": { "en": "Social coefficient (Phi G)", "es": "Coeficiente social (Phi G)" },
+      "description": {
+        "en": "Attraction weight toward the global best position found by the swarm.",
+        "es": "Peso de atracción hacia la mejor posición global encontrada por el enjambre."
+      }
+    }
+  ]
+}

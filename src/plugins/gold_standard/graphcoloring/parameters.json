@@ -1,0 +1,85 @@
+{
+  "parameters": [
+    {
+      "name": "n",
+      "type": "integer",
+      "default": 30,
+      "min": 4,
+      "max": 100,
+      "step": 1,
+      "group": "problem",
+      "label": {
+        "en": "Vertices (N)",
+        "es": "Vértices (N)"
+      },
+      "description": {
+        "en": "Number of vertices in the graph.",
+        "es": "Número de vértices en el grafo."
+      }
+    },
+    {
+      "name": "k",
+      "type": "integer",
+      "default": 3,
+      "min": 2,
+      "max": 12,
+      "step": 1,
+      "group": "problem",
+      "label": {
+        "en": "Colors (k)",
+        "es": "Colores (k)"
+      },
+      "description": {
+        "en": "Number of available colors.",
+        "es": "Número de colores disponibles."
+      }
+    },
+    {
+      "name": "p",
+      "type": "float",
+      "default": 0.15,
+      "min": 0.01,
+      "max": 0.9,
+      "step": 0.01,
+      "group": "problem",
+      "label": {
+        "en": "Edge probability (p)",
+        "es": "Probabilidad de arista (p)"
+      },
+      "description": {
+        "en": "Erdős–Rényi edge probability.",
+        "es": "Probabilidad de arista de Erdős–Rényi."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 0,
+      "step": 1,
+      "group": "problem",
+      "label": {
+        "en": "Instance seed",
+        "es": "Semilla de instancia"
+      },
+      "description": {
+        "en": "Seed used to generate the random problem instance.",
+        "es": "Semilla usada para generar la instancia aleatoria del problema."
+      }
+    },
+    {
+      "name": "edges",
+      "type": "matrix",
+      "default": null,
+      "nullable": true,
+      "group": "problem",
+      "label": {
+        "en": "Edge list",
+        "es": "Lista de aristas"
+      },
+      "description": {
+        "en": "Optional list of [u, v] edges.",
+        "es": "Lista opcional de aristas [u, v]."
+      }
+    }
+  ]
+}

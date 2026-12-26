@@ -1,0 +1,50 @@
+{
+  "id": "levy13",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-2d",
+  "domain": "real",
+  "shortName": "Levy13",
+  "name": {
+    "en": "Levy N.13 Function (2D)",
+    "es": "Función de Levy N.13 (2D)"
+  },
+  "description": {
+    "en": "Highly multimodal 2D benchmark with many local minima and global minimum 0 at (1, 1).",
+    "es": "Benchmark 2D altamente multimodal con muchos mínimos locales y mínimo global 0 en (1, 1)."
+  },
+  "tags": [
+    "gold-standard",
+    "benchmark",
+    "nonlinear",
+    "2d",
+    "real",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1504/IJMMNO.2013.055204",
+      "role": "source",
+      "title": "A literature survey of benchmark functions for global optimisation problems",
+      "authors": [
+        "Momin Jamil",
+        "Xin-She Yang"
+      ],
+      "year": 2013,
+      "venue": "International Journal of Mathematical Modelling and Numerical Optimisation 4(2), 150-194"
+    }
+  ],
+  "dimensions": 2,
+  "optimizationType": "min",
+  "theoreticalOptimum": 0,
+  "defaultLimits": {
+    "min": [
+      -10,
+      -10
+    ],
+    "max": [
+      10,
+      10
+    ]
+  }
+}

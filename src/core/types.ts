@@ -11,9 +11,15 @@ export type ParameterType =
   | "float"
   | "boolean"
   | "string"
+  | "select"
   | "array"
   | "function"
   | "matrix";
+
+export interface ParameterOption {
+  value: string;
+  label: LocalizedText;
+}
 
 export interface ParameterDefinition {
   name: string;
@@ -24,6 +30,7 @@ export interface ParameterDefinition {
   step?: number;
   nullable?: boolean;
   required?: boolean;
+  options?: ParameterOption[];
   group?: "common" | "algorithm" | "problem";
   label: LocalizedText;
   description: LocalizedText;
@@ -71,41 +78,71 @@ export interface PluginMeta {
   hasLeap?: boolean;
 }
 
+export type SolutionRepresentation = "real" | "binary" | "permutation" | "categorical";
+
 export type YieldResult = {
   iteration: number;
   bestFitness: number;
   bestBinPoint: any[];
   points: any[][];
   fitnesses: number[];
+  evaluations?: number;
+};
+
+export type RunHistoryEntry = {
+  iteration: number;
+  bestFitness: number;
+  evaluations?: number;
+};
+
+export type RunStats = {
+  evaluations: number;
+  iterations: number;
 };
 
 export type RunResult = {
   fitness: number;
   point: any[];
+  evaluations?: number;
+  history?: RunHistoryEntry[];
+  stats?: RunStats;
+  niches?: { point: any[]; fitness: number }[];
 };
 
 export interface MetaheuristicProblemConfig {
   minValue?: number;
   maxValue?: number;
+  lower?: number[];
+  upper?: number[];
   limits?: PluginLimits;
   categorics?: (number | string)[][];
   ndims: number;
   toMax: boolean;
+  representation?: SolutionRepresentation;
+  distances?: number[][];
+  weights?: number[][];
   objectiveFunction: (point: any[]) => number | false;
   repairFunction?: (point: any[]) => any[];
   preprocessFunction?: (point: any[]) => any[];
+  [key: string]: unknown;
 }
 
 export interface NormalizedMetaheuristicProblem {
   minValue: number;
   maxValue: number;
+  lower: number[];
+  upper: number[];
   limits?: PluginLimits;
   categorics?: (number | string)[][];
   ndims: number;
   toMax: boolean;
+  representation?: SolutionRepresentation;
+  distances?: number[][];
+  weights?: number[][];
   objectiveFunction: (point: any[]) => number | false;
   repairFunction: (point: any[]) => any[];
   preprocessFunction: (point: any[]) => any[];
+  [key: string]: unknown;
 }
 
 export interface GoldStandardInstance {
@@ -193,6 +230,11 @@ export interface PluginFilter {
   tag?: string;
 }
 
+export interface LocalizedParameterOption {
+  value: string;
+  label: string;
+}
+
 export interface LocalizedParameterDescription {
   name: string;
   type: ParameterType;
@@ -202,6 +244,7 @@ export interface LocalizedParameterDescription {
   step?: number;
   nullable?: boolean;
   required?: boolean;
+  options?: LocalizedParameterOption[];
   group?: "common" | "algorithm" | "problem";
   label: string;
   description: string;

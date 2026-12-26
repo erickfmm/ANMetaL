@@ -1,0 +1,165 @@
+{
+  "parameters": [
+    {
+      "name": "iterations",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Iterations",
+        "es": "Iteraciones"
+      },
+      "description": {
+        "en": "Maximum number of iterations to execute.",
+        "es": "Número máximo de iteraciones a ejecutar."
+      }
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "default": 30,
+      "min": 2,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Population",
+        "es": "Población"
+      },
+      "description": {
+        "en": "Number of candidate solutions in the population.",
+        "es": "Número de soluciones candidatas en la población."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 42,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Seed",
+        "es": "Semilla"
+      },
+      "description": {
+        "en": "Pseudo-random number generator seed for reproducible runs.",
+        "es": "Semilla del generador de números pseudoaleatorios para ejecuciones reproducibles."
+      }
+    },
+    {
+      "name": "verbose",
+      "type": "boolean",
+      "default": false,
+      "group": "common",
+      "label": {
+        "en": "Verbose",
+        "es": "Detallado"
+      },
+      "description": {
+        "en": "Log progress of every iteration to the console when enabled.",
+        "es": "Registra el progreso de cada iteración en la consola cuando está habilitado."
+      }
+    },
+    {
+      "name": "maxEvaluations",
+      "type": "integer",
+      "default": 0,
+      "min": 0,
+      "step": 100,
+      "group": "common",
+      "label": {
+        "en": "Max evaluations",
+        "es": "Evaluaciones máximas"
+      },
+      "description": {
+        "en": "Maximum number of objective evaluations (0 = unlimited).",
+        "es": "Número máximo de evaluaciones de la función objetivo (0 = ilimitado)."
+      }
+    },
+    {
+      "name": "pModify",
+      "type": "float",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "group": "algorithm",
+      "label": {
+        "en": "Habitat modification probability",
+        "es": "Probabilidad de modificación"
+      },
+      "description": {
+        "en": "Scale factor for the immigration probability.",
+        "es": "Factor de escala para la probabilidad de inmigración."
+      }
+    },
+    {
+      "name": "iMax",
+      "type": "float",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "group": "algorithm",
+      "label": {
+        "en": "Max immigration rate (I)",
+        "es": "Tasa máxima de inmigración (I)"
+      },
+      "description": {
+        "en": "Maximum immigration rate for the worst habitat.",
+        "es": "Tasa máxima de inmigración para el peor hábitat."
+      }
+    },
+    {
+      "name": "eMax",
+      "type": "float",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "step": 0.05,
+      "group": "algorithm",
+      "label": {
+        "en": "Max emigration rate (E)",
+        "es": "Tasa máxima de emigración (E)"
+      },
+      "description": {
+        "en": "Maximum emigration rate for the best habitat.",
+        "es": "Tasa máxima de emigración para el mejor hábitat."
+      }
+    },
+    {
+      "name": "pMutate",
+      "type": "float",
+      "default": 0.005,
+      "min": 0,
+      "max": 0.1,
+      "step": 0.005,
+      "group": "algorithm",
+      "label": {
+        "en": "Mutation rate",
+        "es": "Tasa de mutación"
+      },
+      "description": {
+        "en": "Per-coordinate random reset probability.",
+        "es": "Probabilidad de reinicio aleatorio por coordenada."
+      }
+    },
+    {
+      "name": "eliteCount",
+      "type": "integer",
+      "default": 2,
+      "min": 0,
+      "step": 1,
+      "group": "algorithm",
+      "label": {
+        "en": "Elites",
+        "es": "Élites"
+      },
+      "description": {
+        "en": "Number of best habitats preserved unchanged.",
+        "es": "Número de mejores hábitats conservados sin cambios."
+      }
+    }
+  ]
+}

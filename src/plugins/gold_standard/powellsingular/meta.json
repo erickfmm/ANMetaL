@@ -1,0 +1,54 @@
+{
+  "id": "powellsingular",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-nd",
+  "domain": "real",
+  "shortName": "Powell",
+  "name": {
+    "en": "Powell Singular Function (N-D)",
+    "es": "Función Singular de Powell (N-D)"
+  },
+  "description": {
+    "en": "Unimodal non-separable quartic benchmark with singular Hessian at the origin (dimensions rounded up to a multiple of 4).",
+    "es": "Benchmark cuártico unimodal no separable con hessiana singular en el origen (dimensiones redondeadas a múltiplo de 4)."
+  },
+  "tags": [
+    "gold-standard",
+    "benchmark",
+    "nonlinear",
+    "nd",
+    "real",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1093/comjnl/5.2.147",
+      "role": "original",
+      "title": "An Iterative Method for Finding Stationary Values of a Function of Several Variables",
+      "authors": [
+        "M. J. D. Powell"
+      ],
+      "year": 1962,
+      "venue": "The Computer Journal 5(2), 147-151"
+    },
+    {
+      "doi": "10.1504/IJMMNO.2013.055204",
+      "role": "source",
+      "title": "A literature survey of benchmark functions for global optimisation problems",
+      "authors": [
+        "Momin Jamil",
+        "Xin-She Yang"
+      ],
+      "year": 2013,
+      "venue": "International Journal of Mathematical Modelling and Numerical Optimisation 4(2), 150-194"
+    }
+  ],
+  "dimensions": "n",
+  "optimizationType": "min",
+  "theoreticalOptimum": 0,
+  "defaultLimits": {
+    "min": -4,
+    "max": 5
+  }
+}

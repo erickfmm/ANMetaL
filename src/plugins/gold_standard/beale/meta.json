@@ -1,0 +1,50 @@
+{
+  "id": "beale",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-2d",
+  "domain": "real",
+  "shortName": "Beale",
+  "name": {
+    "en": "Beale Function (2D)",
+    "es": "Función de Beale (2D)"
+  },
+  "description": {
+    "en": "Multimodal 2D benchmark with sharp peaks at the corners and a narrow valley leading to global minimum 0 at (3, 0.5).",
+    "es": "Benchmark 2D multimodal con picos pronunciados en las esquinas y un valle estrecho hacia el mínimo global 0 en (3, 0.5)."
+  },
+  "tags": [
+    "gold-standard",
+    "benchmark",
+    "nonlinear",
+    "2d",
+    "real",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1504/IJMMNO.2013.055204",
+      "role": "source",
+      "title": "A literature survey of benchmark functions for global optimisation problems",
+      "authors": [
+        "Momin Jamil",
+        "Xin-She Yang"
+      ],
+      "year": 2013,
+      "venue": "International Journal of Mathematical Modelling and Numerical Optimisation 4(2), 150-194"
+    }
+  ],
+  "dimensions": 2,
+  "optimizationType": "min",
+  "theoreticalOptimum": 0,
+  "defaultLimits": {
+    "min": [
+      -4.5,
+      -4.5
+    ],
+    "max": [
+      4.5,
+      4.5
+    ]
+  }
+}

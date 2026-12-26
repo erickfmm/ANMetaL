@@ -1,0 +1,49 @@
+{
+  "id": "branin",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-2d",
+  "domain": "real",
+  "shortName": "Branin",
+  "name": {
+    "en": "Branin–Hoo Function (2D)",
+    "es": "Función de Branin–Hoo (2D)"
+  },
+  "description": {
+    "en": "Smooth 2D benchmark with three global minima of value ≈ 0.397887 over [-5, 10] × [0, 15].",
+    "es": "Benchmark suave 2D con tres mínimos globales de valor ≈ 0.397887 en [-5, 10] × [0, 15]."
+  },
+  "tags": [
+    "gold-standard",
+    "benchmark",
+    "nonlinear",
+    "2d",
+    "real",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1147/rd.165.0504",
+      "role": "original",
+      "title": "Widely Convergent Method for Finding Multiple Solutions of Simultaneous Nonlinear Equations",
+      "authors": [
+        "F. H. Branin"
+      ],
+      "year": 1972,
+      "venue": "IBM Journal of Research and Development 16(5), 504-522"
+    }
+  ],
+  "dimensions": 2,
+  "optimizationType": "min",
+  "theoreticalOptimum": 0.397887,
+  "defaultLimits": {
+    "min": [
+      -5,
+      0
+    ],
+    "max": [
+      10,
+      15
+    ]
+  }
+}

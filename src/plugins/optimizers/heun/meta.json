@@ -1,0 +1,47 @@
+{
+  "id": "heun",
+  "version": "1.0.0",
+  "category": "optimizer",
+  "subcategory": "ode-solver",
+  "domain": "scalar",
+  "shortName": "Heun",
+  "name": {
+    "en": "Heun's Method (RK2)",
+    "es": "Método de Heun (RK2)"
+  },
+  "description": {
+    "en": "Second-order explicit predictor–corrector Runge–Kutta solver for scalar ODEs.",
+    "es": "Resolvedor explícito predictor–corrector de Runge–Kutta de segundo orden para EDOs escalares."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "optimizer",
+    "scalar",
+    "ode",
+    "classic"
+  ],
+  "references": [
+    {
+      "doi": "10.1007/978-3-540-78862-1",
+      "role": "source",
+      "title": "Solving Ordinary Differential Equations I: Nonstiff Problems",
+      "authors": [
+        "Ernst Hairer",
+        "Syvert P. Nørsett",
+        "Gerhard Wanner"
+      ],
+      "year": 1993,
+      "venue": "Springer Series in Computational Mathematics"
+    },
+    {
+      "doi": "10.1002/9781119121534",
+      "role": "related",
+      "title": "Numerical Methods for Ordinary Differential Equations",
+      "authors": [
+        "J. C. Butcher"
+      ],
+      "year": 2016,
+      "venue": "John Wiley & Sons (3rd ed.)"
+    }
+  ]
+}

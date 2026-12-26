@@ -1,0 +1,55 @@
+{
+  "id": "gwo-with-leap",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "swarm-intelligence",
+  "domain": "real",
+  "shortName": "GWOWL",
+  "name": {
+    "en": "Grey Wolf Optimizer with Leap",
+    "es": "Optimizador del Lobo Gris con Salto"
+  },
+  "description": {
+    "en": "Swarm intelligence metaheuristic inspired by the leadership hierarchy of grey wolf packs: the three best solutions (alpha, beta, delta) guide every candidate towards their average position with random coefficients that shrink over the run. Adds stagnation-triggered random leap reinitialization.",
+    "es": "Metaheurística de inteligencia de enjambre inspirada en la jerarquía de liderazgo de las manadas de lobos grises: las tres mejores soluciones (alfa, beta, delta) guían a cada candidato hacia su posición promedio con coeficientes aleatorios que se reducen durante la ejecución. Añade reinicialización aleatoria por salto ante estancamiento."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "population",
+    "real",
+    "swarm",
+    "continuous",
+    "nature-inspired",
+    "leap"
+  ],
+  "references": [
+    {
+      "doi": "10.1016/j.advengsoft.2013.12.007",
+      "role": "source",
+      "title": "Grey Wolf Optimizer",
+      "authors": [
+        "Seyedali Mirjalili",
+        "Seyed Mohammad Mirjalili",
+        "Andrew Lewis"
+      ],
+      "year": 2014,
+      "venue": "Advances in Engineering Software 69, 46-61"
+    },
+    {
+      "doi": "10.1016/j.swevo.2023.101248",
+      "role": "related",
+      "title": "Performance assessment and exhaustive listing of 500+ nature inspired metaheuristic algorithms",
+      "authors": [
+        "Zhongqiang Ma",
+        "Guohua Wu",
+        "Ponnuthurai Nagaratnam Suganthan",
+        "Aijuan Song",
+        "Qizhang Luo"
+      ],
+      "year": 2023,
+      "venue": "Swarm and Evolutionary Computation 77, 101248"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": true
+}

@@ -1,0 +1,54 @@
+{
+  "id": "woa-with-leap",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "swarm-intelligence",
+  "domain": "real",
+  "shortName": "WOAWL",
+  "name": {
+    "en": "Whale Optimization Algorithm with Leap",
+    "es": "Algoritmo de la Ballena con Salto"
+  },
+  "description": {
+    "en": "Nature-inspired metaheuristic that mimics the bubble-net hunting of humpback whales: candidates encircle the best solution, follow a shrinking logarithmic spiral around it, or move towards a random whale to explore. Adds stagnation-triggered random leap reinitialization.",
+    "es": "Metaheurística bioinspirada que imita la caza con red de burbujas de las ballenas jorobadas: los candidatos rodean la mejor solución, siguen una espiral logarítmica que se contrae alrededor de ella o se mueven hacia una ballena aleatoria para explorar. Añade reinicialización aleatoria por salto ante estancamiento."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "population",
+    "real",
+    "swarm",
+    "continuous",
+    "nature-inspired",
+    "leap"
+  ],
+  "references": [
+    {
+      "doi": "10.1016/j.advengsoft.2016.01.008",
+      "role": "source",
+      "title": "The Whale Optimization Algorithm",
+      "authors": [
+        "Seyedali Mirjalili",
+        "Andrew Lewis"
+      ],
+      "year": 2016,
+      "venue": "Advances in Engineering Software 95, 51-67"
+    },
+    {
+      "doi": "10.1016/j.swevo.2023.101248",
+      "role": "related",
+      "title": "Performance assessment and exhaustive listing of 500+ nature inspired metaheuristic algorithms",
+      "authors": [
+        "Zhongqiang Ma",
+        "Guohua Wu",
+        "Ponnuthurai Nagaratnam Suganthan",
+        "Aijuan Song",
+        "Qizhang Luo"
+      ],
+      "year": 2023,
+      "venue": "Swarm and Evolutionary Computation 77, 101248"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": true
+}

@@ -1,0 +1,62 @@
+{
+  "id": "ga-real",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "evolutionary",
+  "domain": "real",
+  "shortName": "RCGA",
+  "name": {
+    "en": "Real-Coded Genetic Algorithm",
+    "es": "Algoritmo Genético de Codificación Real"
+  },
+  "description": {
+    "en": "Generational genetic algorithm working directly on real vectors: tournament or rank selection, real-parameter crossover (simulated binary, blend-α, uniform or arithmetic), polynomial mutation and elitism.",
+    "es": "Algoritmo genético generacional que trabaja directamente sobre vectores reales: selección por torneo o por rango, cruce para parámetros reales (binario simulado, mezcla-α, uniforme o aritmético), mutación polinomial y elitismo."
+  },
+  "author": "Erick Merino",
+  "tags": ["population", "real", "continuous", "evolutionary", "genetic-algorithm", "recombination", "classic"],
+  "references": [
+    {
+      "doi": "10.7551/mitpress/1090.001.0001",
+      "role": "original",
+      "title": "Adaptation in Natural and Artificial Systems",
+      "authors": ["John H. Holland"],
+      "year": 1992,
+      "venue": "The MIT Press"
+    },
+    {
+      "doi": "10.1162/106365601750190406",
+      "role": "source",
+      "title": "Self-Adaptive Genetic Algorithms with Simulated Binary Crossover",
+      "authors": ["Kalyanmoy Deb", "Hans-Georg Beyer"],
+      "year": 2001,
+      "venue": "Evolutionary Computation 9(2), 197-221"
+    },
+    {
+      "doi": "10.1016/B978-0-08-094832-4.50018-0",
+      "role": "alternative",
+      "title": "Real-Coded Genetic Algorithms and Interval-Schemata",
+      "authors": ["Larry J. Eshelman", "J. David Schaffer"],
+      "year": 1993,
+      "venue": "Foundations of Genetic Algorithms 2 (FOGA 1992), Elsevier, 187-202"
+    },
+    {
+      "doi": "10.1002/int.10091",
+      "role": "related",
+      "title": "A taxonomy for the crossover operator for real-coded genetic algorithms: An experimental study",
+      "authors": ["F. Herrera", "M. Lozano", "A. M. Sánchez"],
+      "year": 2003,
+      "venue": "International Journal of Intelligent Systems 18(3), 309-338"
+    },
+    {
+      "doi": "10.1016/B978-0-08-050684-5.50008-2",
+      "role": "related",
+      "title": "A Comparative Analysis of Selection Schemes Used in Genetic Algorithms",
+      "authors": ["David E. Goldberg", "Kalyanmoy Deb"],
+      "year": 1991,
+      "venue": "Foundations of Genetic Algorithms (FOGA 1990), Morgan Kaufmann, 69-93"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": false
+}

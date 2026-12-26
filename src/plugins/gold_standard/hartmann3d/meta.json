@@ -1,0 +1,51 @@
+{
+  "id": "hartmann3d",
+  "version": "1.0.0",
+  "category": "gold_standard",
+  "subcategory": "nonlinear-fixed",
+  "domain": "real",
+  "shortName": "Hartmann3D",
+  "name": {
+    "en": "Hartmann 3D Function",
+    "es": "Función de Hartmann 3D"
+  },
+  "description": {
+    "en": "Multimodal 3D benchmark on [0, 1]³ with four local minima and global minimum ≈ -3.86278.",
+    "es": "Benchmark multimodal 3D en [0, 1]³ con cuatro mínimos locales y mínimo global ≈ -3.86278."
+  },
+  "tags": [
+    "gold-standard",
+    "benchmark",
+    "nonlinear",
+    "3d",
+    "real",
+    "minimization"
+  ],
+  "references": [
+    {
+      "doi": "10.1002/nav.3800200316",
+      "role": "original",
+      "title": "Some experiments in global optimization",
+      "authors": [
+        "James K. Hartman"
+      ],
+      "year": 1973,
+      "venue": "Naval Research Logistics Quarterly 20(3), 569-576"
+    }
+  ],
+  "dimensions": 3,
+  "optimizationType": "min",
+  "theoreticalOptimum": -3.86278,
+  "defaultLimits": {
+    "min": [
+      0,
+      0,
+      0
+    ],
+    "max": [
+      1,
+      1,
+      1
+    ]
+  }
+}

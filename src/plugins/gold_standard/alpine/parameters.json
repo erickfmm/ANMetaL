@@ -1,0 +1,37 @@
+{
+  "parameters": [
+    {
+      "name": "dimensions",
+      "type": "integer",
+      "default": 2,
+      "min": 1,
+      "step": 1,
+      "group": "problem",
+      "label": {
+        "en": "Dimensions",
+        "es": "Dimensiones"
+      },
+      "description": {
+        "en": "Number of input dimensions for the N-dimensional search space.",
+        "es": "Número de dimensiones de entrada para el espacio de búsqueda N-dimensional."
+      }
+    },
+    {
+      "name": "shift",
+      "type": "float",
+      "default": 0,
+      "min": -0.5,
+      "max": 0.5,
+      "step": 0.05,
+      "group": "problem",
+      "label": {
+        "en": "Optimum shift",
+        "es": "Desplazamiento del óptimo"
+      },
+      "description": {
+        "en": "Shifts the objective optimum by shift * (upper - lower) per coordinate to test centre-bias resistance.",
+        "es": "Desplaza el óptimo de la función objetivo en shift * (superior - inferior) por coordenada para probar resistencia al sesgo central."
+      }
+    }
+  ]
+}

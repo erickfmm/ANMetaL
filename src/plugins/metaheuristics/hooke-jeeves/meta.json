@@ -1,0 +1,61 @@
+{
+  "id": "hooke-jeeves",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "trajectory",
+  "domain": "real",
+  "shortName": "HJ",
+  "name": {
+    "en": "Hooke–Jeeves Pattern Search",
+    "es": "Búsqueda por Patrones de Hooke–Jeeves"
+  },
+  "description": {
+    "en": "Derivative-free direct search alternating coordinate-wise exploratory moves with accelerating pattern moves and geometric step shrinkage.",
+    "es": "Búsqueda directa sin derivadas que alterna movimientos exploratorios por coordenada con movimientos de patrón aceleradores y reducción geométrica del paso."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "trajectory",
+    "single-solution",
+    "real",
+    "continuous",
+    "local-search",
+    "classic"
+  ],
+  "references": [
+    {
+      "doi": "10.1145/321062.321069",
+      "role": "original",
+      "title": "\"Direct Search\" Solution of Numerical and Statistical Problems",
+      "authors": [
+        "Robert Hooke",
+        "T. A. Jeeves"
+      ],
+      "year": 1961,
+      "venue": "Journal of the ACM 8(2), 212-229"
+    },
+    {
+      "doi": "10.1093/comjnl/7.2.155",
+      "role": "related",
+      "title": "An efficient method for finding the minimum of a function of several variables without calculating derivatives",
+      "authors": [
+        "M. J. D. Powell"
+      ],
+      "year": 1964,
+      "venue": "The Computer Journal 7(2), 155-162"
+    },
+    {
+      "doi": "10.1137/S1052623496300507",
+      "role": "related",
+      "title": "Pattern Search Algorithms for Bound Constrained Minimization",
+      "authors": [
+        "Robert Michael Lewis",
+        "Virginia Torczon"
+      ],
+      "year": 1999,
+      "venue": "SIAM Journal on Optimization 9(4), 1082-1099"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": false
+}

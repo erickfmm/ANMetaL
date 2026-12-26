@@ -1,0 +1,183 @@
+{
+  "parameters": [
+    {
+      "name": "iterations",
+      "type": "integer",
+      "default": 100,
+      "min": 1,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Iterations",
+        "es": "Iteraciones"
+      },
+      "description": {
+        "en": "Maximum number of iterations to execute.",
+        "es": "Número máximo de iteraciones a ejecutar."
+      }
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "default": 30,
+      "min": 2,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Population",
+        "es": "Población"
+      },
+      "description": {
+        "en": "Number of candidate solutions in the population.",
+        "es": "Número de soluciones candidatas en la población."
+      }
+    },
+    {
+      "name": "seed",
+      "type": "integer",
+      "default": 42,
+      "step": 1,
+      "group": "common",
+      "label": {
+        "en": "Seed",
+        "es": "Semilla"
+      },
+      "description": {
+        "en": "Pseudo-random number generator seed for reproducible runs.",
+        "es": "Semilla del generador de números pseudoaleatorios para ejecuciones reproducibles."
+      }
+    },
+    {
+      "name": "verbose",
+      "type": "boolean",
+      "default": false,
+      "group": "common",
+      "label": {
+        "en": "Verbose",
+        "es": "Detallado"
+      },
+      "description": {
+        "en": "Log progress of every iteration to the console when enabled.",
+        "es": "Registra el progreso de cada iteración en la consola cuando está habilitado."
+      }
+    },
+    {
+      "name": "maxEvaluations",
+      "type": "integer",
+      "default": 0,
+      "min": 0,
+      "step": 100,
+      "group": "common",
+      "label": {
+        "en": "Max evaluations",
+        "es": "Evaluaciones máximas"
+      },
+      "description": {
+        "en": "Maximum number of objective evaluations (0 = unlimited).",
+        "es": "Número máximo de evaluaciones de la función objetivo (0 = ilimitado)."
+      }
+    },
+    {
+      "name": "learningProbMin",
+      "type": "float",
+      "default": 0.05,
+      "min": 0,
+      "max": 0.5,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": {
+        "en": "Min learning probability",
+        "es": "Probabilidad mínima de aprendizaje"
+      },
+      "description": {
+        "en": "Lower bound of the per-particle exemplar learning probability.",
+        "es": "Límite inferior de la probabilidad de aprendizaje por partícula."
+      }
+    },
+    {
+      "name": "learningProbMax",
+      "type": "float",
+      "default": 0.5,
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": {
+        "en": "Max learning probability",
+        "es": "Probabilidad máxima de aprendizaje"
+      },
+      "description": {
+        "en": "Upper bound of the per-particle exemplar learning probability.",
+        "es": "Límite superior de la probabilidad de aprendizaje por partícula."
+      }
+    },
+    {
+      "name": "refreshingGap",
+      "type": "integer",
+      "default": 7,
+      "min": 1,
+      "max": 50,
+      "step": 1,
+      "group": "algorithm",
+      "label": {
+        "en": "Refreshing gap",
+        "es": "Intervalo de renovación"
+      },
+      "description": {
+        "en": "Non-improving generations before reselecting a particle's exemplars.",
+        "es": "Generaciones sin mejora antes de reseleccionar los ejemplares de una partícula."
+      }
+    },
+    {
+      "name": "omegaStart",
+      "type": "float",
+      "default": 0.9,
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": {
+        "en": "Initial inertia (ω_start)",
+        "es": "Inercia inicial (ω_start)"
+      },
+      "description": {
+        "en": "Initial inertia weight linearly decreased over the run.",
+        "es": "Peso de inercia inicial que decrece linealmente durante la ejecución."
+      }
+    },
+    {
+      "name": "omegaEnd",
+      "type": "float",
+      "default": 0.4,
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": {
+        "en": "Final inertia (ω_end)",
+        "es": "Inercia final (ω_end)"
+      },
+      "description": {
+        "en": "Final inertia weight at the end of the run.",
+        "es": "Peso de inercia final al término de la ejecución."
+      }
+    },
+    {
+      "name": "c",
+      "type": "float",
+      "default": 1.49445,
+      "min": 0,
+      "max": 4,
+      "step": 0.01,
+      "group": "algorithm",
+      "label": {
+        "en": "Acceleration (c)",
+        "es": "Aceleración (c)"
+      },
+      "description": {
+        "en": "Acceleration coefficient toward each dimension's exemplar.",
+        "es": "Coeficiente de aceleración hacia el ejemplar de cada dimensión."
+      }
+    }
+  ]
+}

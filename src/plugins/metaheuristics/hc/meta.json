@@ -1,0 +1,40 @@
+{
+  "id": "hc",
+  "version": "1.0.0",
+  "category": "metaheuristic",
+  "subcategory": "trajectory",
+  "domain": "real",
+  "shortName": "HC",
+  "name": {
+    "en": "Stochastic Hill Climbing (Random Restarts)",
+    "es": "Ascenso de Colinas Estocástico (Reinicios Aleatorios)"
+  },
+  "description": {
+    "en": "Local-search baseline that accepts improving Gaussian steps, adapts step size via the 1/5 rule and restarts randomly after patience consecutive failures.",
+    "es": "Línea base de búsqueda local que acepta pasos gaussianos de mejora, adapta el tamaño de paso con la regla 1/5 y reinicia aleatoriamente tras patience fallos consecutivos."
+  },
+  "author": "Erick Merino",
+  "tags": [
+    "trajectory",
+    "single-solution",
+    "real",
+    "continuous",
+    "local-search",
+    "baseline",
+    "classic"
+  ],
+  "references": [
+    {
+      "doi": "10.1287/opre.6.2.244",
+      "role": "related",
+      "title": "A Discussion of Random Methods for Seeking Maxima",
+      "authors": [
+        "Samuel H. Brooks"
+      ],
+      "year": 1958,
+      "venue": "Operations Research 6(2), 244-251"
+    }
+  ],
+  "supportsYielded": true,
+  "hasLeap": false
+}
